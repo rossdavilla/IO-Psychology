@@ -27,12 +27,14 @@ look clearly drawn (see Figure 1.5 below).
 that might be fair use in a classroom: the book is CC BY-NC-SA, which tells readers they may copy
 and adapt everything in it. Make an original that makes the same point instead. Chapter 1's
 call-center cartoon (Figure 1.6) replaced a Dilbert strip printed with "Redistribution in whole or
-in part prohibited." Two related cases:
+in part prohibited." A real organization's **logo** may be shown to identify that organization; credit it as the
+organization's registered trademark (Figure 1.3, SIOP).
 
-- A real organization's **logo** may be shown to identify that organization; say in the caption
-  that it is the organization's registered trademark (Figure 1.3, SIOP).
-- A **photorealistic AI image** starts its caption with *AI-generated illustration.* so no one
-  takes it for a photo of real people (Figure 1.4, Target employees).
+**Image Credits.** Every chapter ends with an Image Credits section after the References, listing
+each figure and how it was made ("Created with ChatGPT.", "AI-generated illustration.", or a
+trademark or license credit). Captions stay free of credits. In the converter it is the `CREDITS`
+list, keyed by image file so figure numbers fill in automatically.
+
 
 ## 2. House style
 

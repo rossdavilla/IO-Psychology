@@ -266,7 +266,7 @@ EXTRA_FIGS = [
          src="img/target-greeting.webp", cls="",
          alt="Illustration of two smiling retail employees in red shirts and name lanyards laughing at a store "
              "checkout, with a coworker in the background.",
-         cap="*AI-generated illustration.* Under Target's \"10-4\" program, smiling at shoppers is part of the job. "
+         cap="Under Target's \"10-4\" program, smiling at shoppers is part of the job. "
              "So are these employees friendly, or just following the rules?"),
     dict(where="after", para="Examples like this turn up in businesses everywhere.",
          src="img/call-time-cartoon.webp", cls="",
@@ -466,6 +466,31 @@ rf = ['  <!-- ─── REFERENCES ─── -->',
 rf += [f"      <li>{ref_html(r)}</li>" for r in ref_lines]
 rf += ["    </ol>", "  </section>"]
 
+# Image credits (after References). Figure numbers follow page order, so list by file and look up numbers.
+CREDITS = [
+    ("img/hero-banner.webp", "Chapter banner", "Created with ChatGPT."),
+    ("img/i-and-o.webp", None, "Created with ChatGPT."),
+    ("img/io-vs-hr.webp", None, "Created with ChatGPT from a design by Ross Avilla."),
+    ("img/siop-logo.webp", None, "Logo of the Society for Industrial and Organizational Psychology (SIOP), a registered trademark of SIOP; not covered by this book's CC license."),
+    ("img/target-greeting.webp", None, "AI-generated illustration."),
+    ("img/hawthorne-relay-room.webp", None, "Created with ChatGPT."),
+    ("img/call-time-cartoon.webp", None, "Created with ChatGPT."),
+    ("img/hanoi-rat-bounty.webp", None, "Created with ChatGPT."),
+    ("img/five-step-process.webp", None, "Created with ChatGPT."),
+    ("img/io-timeline.webp", None, "Created with ChatGPT."),
+]
+cr = ['  <!-- ─── IMAGE CREDITS ─── -->',
+      '  <section class="references-section image-credits" id="image-credits" aria-label="Image Credits">',
+      '    <h2 class="references-title">Image Credits</h2>',
+      '    <ul class="references-list">']
+for src, label, text in CREDITS:
+    if label is None:
+        m = re.search(r'<img src="' + re.escape(src) + r'"[^>]*>\s*<figcaption><strong>(Figure [\d.]+?)\.</strong>', "\n".join(out))
+        assert m, src
+        label = m.group(1)
+    cr.append(f"      <li><strong>{label}.</strong> {esc(text)}</li>")
+cr += ["    </ul>", "  </section>"]
+
 toc.append('    <li><a href="#study-guide">Study Guide</a></li>')
 toc.append('    <li><a href="#glossary">Key Terms</a></li>')
 
@@ -542,6 +567,8 @@ page = f'''<!DOCTYPE html>
 {chr(10).join(gl)}
 
 {chr(10).join(rf)}
+
+{chr(10).join(cr)}
 
 </main>
 
