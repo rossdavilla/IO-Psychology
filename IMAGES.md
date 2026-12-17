@@ -12,10 +12,27 @@ The manuscript marks each figure with a placeholder and a caption written by Ros
 generated to fit the caption, not the other way around. Every chapter also gets one uncaptioned
 **hero banner** (`img/hero-banner.webp`) at the top of the page.
 
+Figures can also be added that the manuscript doesn't mark. Chapter 1 gained four after the
+manuscript was final (Figures 1.2, 1.3, 1.4 and 1.6 on the page). They go in the converter's
+`EXTRA_FIGS` list (see `CLAUDE.md`), with captions written for the page for Ross to review. All
+figures are numbered in page order, so Chapter 1's page numbers no longer match the manuscript's
+placeholder numbers.
+
 Prefer a generated illustration over a stock photo. Use a real photo only if it is public domain
 or openly licensed and its source and license go in the caption. Never use a generated image that
 could pass for a real historical photograph: when a figure shows a real event or person, it must
-look clearly drawn (see Figure 1.2 below).
+look clearly drawn (see Figure 1.5 below).
+
+**Third-party images.** Don't use copyrighted comics, cartoons, or news and stock photos, even ones
+that might be fair use in a classroom: the book is CC BY-NC-SA, which tells readers they may copy
+and adapt everything in it. Make an original that makes the same point instead. Chapter 1's
+call-center cartoon (Figure 1.6) replaced a Dilbert strip printed with "Redistribution in whole or
+in part prohibited." Two related cases:
+
+- A real organization's **logo** may be shown to identify that organization; say in the caption
+  that it is the organization's registered trademark (Figure 1.3, SIOP).
+- A **photorealistic AI image** starts its caption with *AI-generated illustration.* so no one
+  takes it for a photo of real people (Figure 1.4, Target employees).
 
 ## 2. House style
 
@@ -45,17 +62,22 @@ These rules held up in Chapter 1:
 
 ## 3. Chapter 1's prompts
 
-All six came from a single ChatGPT conversation that began with the house-style paragraph above.
-They are kept here as models for later chapters.
+Images 1 to 8 came from a single ChatGPT conversation that began with the house-style paragraph
+above. They are kept here as models for later chapters. Figure numbers are the page's.
+Ross supplied three more: `siop-logo.webp` (a clean copy of SIOP's wordmark, trimmed of white space
+and saved at quality 90, 800 px wide), `target-greeting.webp` (an AI-generated image), and the
+original of `io-vs-hr.webp`, which Image 7 corrected.
 
 | File | Figure | Prompt (after the house-style opener) |
 | --- | --- | --- |
 | `hero-banner.webp` | banner | Image 1 (wide landscape, 3:2): the chapter banner for Chapter 1, "What Is I/O Psychology?" Show a lively side-by-side cross-section of different workplaces: an office worker at a laptop, a warehouse worker scanning a package, a barista behind a coffee counter, and a small team meeting at a whiteboard. Floating above them: a stopwatch, a bar chart, a clipboard with a checklist, and a magnifying glass, hinting at measuring work. No text, no words, no logos anywhere in the image. |
 | `i-and-o.webp` | 1.1 | Image 2 (wide landscape, 3:2): a clean two-column infographic in the same style on a white background. Title across the top: "The I and the O". Left column, with a navy header bar reading "Industrial (Personnel)", lists three items, each with a simple icon: "Selection" (magnifying glass over a resume), "Training" (presentation board), "Performance evaluation" (clipboard with star rating). Right column, with a teal header bar reading "Organizational", lists five items, each with a simple icon: "Motivation" (rocket), "Satisfaction" (smiling face), "Leadership" (person holding a flag), "Teams" (three people), "Decision making" (branching arrows). Use exactly these words, spelled exactly as written, and no other text. |
-| `hawthorne-relay-room.webp` | 1.2 | Image 3 (wide landscape, 3:2) is for a section on the 1920s Hawthorne studies at Western Electric's Hawthorne Works near Chicago. For this one only, switch to a vintage look: a hand-drawn illustration in sepia ink and soft watercolor wash, like a 1920s magazine illustration. It must look clearly drawn, not like a photograph. Show five women in late-1920s work dresses seated in a row at a long wooden workbench, each assembling small telephone relays from trays of tiny metal parts, in a bright factory test room with tall windows. A man in a 1920s suit stands to one side with a clipboard, watching and taking notes. Calm, focused mood. No text anywhere in the image. |
-| `hanoi-rat-bounty.webp` | 1.3 | Image 4 (wide landscape, 3:2): back to the original flat navy-and-teal house style, as a humorous cartoon. A smug, self-satisfied rat with no tail (just a tiny bandage where the tail used to be) strolls confidently along a street in early-1900s French colonial Hanoi, with shuttered colonial buildings in the background. On the wall beside it hangs a bounty poster that reads exactly "1 CENT PER RAT TAIL" above a simple drawing of a rat tail. Friendly, witty tone, nothing gross. The poster text is the only text in the image, spelled exactly. |
-| `five-step-process.webp` | 1.4 | Image 5 (wide landscape, 3:2): a clean flowchart infographic in the flat navy-and-teal house style on a white background. Five rounded boxes connected left to right by arrows. Each box has a number badge, a simple icon, and a label, spelled exactly: box 1 "Identify the problem" (magnifying glass); box 2 "Collect data" (bar chart); box 3 "Develop solutions" with a smaller second line "with an implementation plan" (lightbulb); box 4 "Implement and collect more data" (gear with a chart); box 5 "Present to the company" (presentation screen). A large curved arrow loops from box 5 back around to box 1 to show the cycle repeats. No title and no other text. |
-| `io-timeline.webp` | 1.5 | Image 6 (wide landscape, 3:2), the last one: a horizontal timeline infographic in the flat navy-and-teal house style on a white background. Title at the top: "A Century of I/O Psychology". A navy timeline runs left to right with 13 teal dots. Each dot has a short label, alternating above and below the line, with the date in bold and a tiny icon. Use exactly these 13 labels, in this order, spelled exactly, and no other text: 1911: Taylor's Principles of Scientific Management / 1917-1918: Army Alpha and Beta tests / 1921: Edison's questionnaire / 1924-1932: Hawthorne studies / 1940s: OSS spy assessment / 1945: APA industrial psychology division / 1964: Civil Rights Act / 1971: Griggs v. Duke Power / 1978: Uniform Guidelines / 1982: SIOP named / 2000s: Online testing and e-learning / 2020: COVID-19 and remote work / 2023: NYC AI hiring law (one label per line in the actual prompt) |
+| `hawthorne-relay-room.webp` | 1.5 | Image 3 (wide landscape, 3:2) is for a section on the 1920s Hawthorne studies at Western Electric's Hawthorne Works near Chicago. For this one only, switch to a vintage look: a hand-drawn illustration in sepia ink and soft watercolor wash, like a 1920s magazine illustration. It must look clearly drawn, not like a photograph. Show five women in late-1920s work dresses seated in a row at a long wooden workbench, each assembling small telephone relays from trays of tiny metal parts, in a bright factory test room with tall windows. A man in a 1920s suit stands to one side with a clipboard, watching and taking notes. Calm, focused mood. No text anywhere in the image. |
+| `hanoi-rat-bounty.webp` | 1.7 | Image 4 (wide landscape, 3:2): back to the original flat navy-and-teal house style, as a humorous cartoon. A smug, self-satisfied rat with no tail (just a tiny bandage where the tail used to be) strolls confidently along a street in early-1900s French colonial Hanoi, with shuttered colonial buildings in the background. On the wall beside it hangs a bounty poster that reads exactly "1 CENT PER RAT TAIL" above a simple drawing of a rat tail. Friendly, witty tone, nothing gross. The poster text is the only text in the image, spelled exactly. |
+| `five-step-process.webp` | 1.8 | Image 5 (wide landscape, 3:2): a clean flowchart infographic in the flat navy-and-teal house style on a white background. Five rounded boxes connected left to right by arrows. Each box has a number badge, a simple icon, and a label, spelled exactly: box 1 "Identify the problem" (magnifying glass); box 2 "Collect data" (bar chart); box 3 "Develop solutions" with a smaller second line "with an implementation plan" (lightbulb); box 4 "Implement and collect more data" (gear with a chart); box 5 "Present to the company" (presentation screen). A large curved arrow loops from box 5 back around to box 1 to show the cycle repeats. No title and no other text. |
+| `io-timeline.webp` | 1.9 | Image 6 (wide landscape, 3:2), the last one: a horizontal timeline infographic in the flat navy-and-teal house style on a white background. Title at the top: "A Century of I/O Psychology". A navy timeline runs left to right with 13 teal dots. Each dot has a short label, alternating above and below the line, with the date in bold and a tiny icon. Use exactly these 13 labels, in this order, spelled exactly, and no other text: 1911: Taylor's Principles of Scientific Management / 1917-1918: Army Alpha and Beta tests / 1921: Edison's questionnaire / 1924-1932: Hawthorne studies / 1940s: OSS spy assessment / 1945: APA industrial psychology division / 1964: Civil Rights Act / 1971: Griggs v. Duke Power / 1978: Uniform Guidelines / 1982: SIOP named / 2000s: Online testing and e-learning / 2020: COVID-19 and remote work / 2023: NYC AI hiring law (one label per line in the actual prompt) |
+| `io-vs-hr.webp` | 1.2 | (Ross's infographic attached) Image 7: I've attached an infographic comparing I-O psychology and human resources. Please recreate it as a new portrait image with the same layout, the same blue and orange color scheme, the same icons, and the same wording, with only these two fixes: 1. Write "I/O" with a slash instead of "I-O": the top-left banner reads "I/O PSYCHOLOGY" and the bottom-left box reads "I/O PSYCHOLOGIST". 2. Remove the two column header bars that currently read "FOCUS" and "HR". Instead, label the first row with a small centered navy badge reading "FOCUS", exactly like the "ROLE", "SKILLS", and "GOAL" badges on the other rows. Keep every other word exactly as it is in the original, spelled exactly, and add no other text. |
+| `call-time-cartoon.webp` | 1.6 | Image 8 (wide landscape, 3:2): back to the original flat navy-and-teal house style, as a single-panel humorous cartoon. In a busy call center, a cheerful agent wearing a headset presses the hang-up button on her desk phone while a caller's speech bubble coming from the phone gets cut off mid-sentence: "Hi, my internet keeps...". On the wall behind her, a big dashboard screen shows a line chart plunging downward under the heading "AVG CALL TIME". A beaming manager stands beside her cubicle giving a thumbs-up and pinning up a gold ribbon that reads "TOP PERFORMER". Friendly, witty tone. The only words in the image are "Hi, my internet keeps...", "AVG CALL TIME", and "TOP PERFORMER", spelled exactly. |
 
 ## 4. Downloading
 
@@ -67,7 +89,12 @@ chapter's `img/` folder.
 Claude Code note: the Claude desktop app's built-in browser pane can generate images in ChatGPT
 but cannot save them (its save dialog writes no file, and copying the image is blocked). Generate
 and download through Claude in Chrome instead, then move the files from wherever Chrome saved
-them.
+them. Two more things learned there:
+
+- Type each prompt as one paragraph. A line break in typed text presses Enter, which sends the
+  first line to ChatGPT on its own.
+- To attach an image (to have ChatGPT correct it), upload the file to ChatGPT's "Attach photos"
+  file input with Claude in Chrome's file-upload tool rather than clicking the button.
 
 ## 5. Converting to WebP
 
@@ -88,8 +115,13 @@ Add `:photo` after a web name (`=hawthorne-photo:photo`) for photo-like images, 
 82. It is safe to re-run: an original already in `img/Original/` is read from there.
 
 Name web files in lowercase kebab-case after what the image shows (`hanoi-rat-bounty`), not after
-the figure number, so renumbering figures never means renaming files. Chapter 1's six images come
-to about 1 MB in all; the sepia Hawthorne illustration is the largest at about 400 KB.
+the figure number, so renumbering figures never means renaming files. Chapter 1's ten images come
+to about 1.4 MB in all; the sepia Hawthorne illustration is the largest at about 400 KB.
+
+Images added later were converted the same way:
+`"I_O Psychology vs Human Resources Infographic.png=io-vs-hr"`,
+`"Top Performer_ The Quickest Call.png=call-time-cartoon"`, and
+`"target employee smiling.webp=target-greeting:photo"`.
 
 ## 6. Alt text
 

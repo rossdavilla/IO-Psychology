@@ -291,6 +291,9 @@ caption { font-size: 13px; color: #6B7280; font-style: italic; margin-bottom: 8p
   margin-top: 10px; max-width: 640px; margin-left: auto; margin-right: auto;
 }
 
+/* Portrait figures (tall infographics): centered, narrower than the column so they aren't huge */
+.textbook-figure.figure-portrait { max-width: 560px; }
+
 /* ── FLOAT-RIGHT / FLOAT-LEFT FIGURES (portrait / inline, ~40% width) ── */
 .textbook-figure.figure-right {
   float: right;

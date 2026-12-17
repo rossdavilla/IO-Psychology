@@ -63,7 +63,8 @@ These follow the folder Ross set up for Chapter 1, which differs from Human Sexu
   the page, top-level sections become **chapter.section** (`<span class="section-num">1.3</span>`
   for Chapter 1's section 3) and subsection numbers are dropped, as in Human Sexuality. The
   Conclusion keeps its number (Chapter 1's is 1.6).
-- Figures numbered `Figure N.M.` within the chapter, matching the manuscript's placeholders.
+- Figures numbered `Figure N.M.` in page order. Chapter 1's page has nine: the manuscript's five
+  placeholders plus four figures added later, so its page numbers no longer match the manuscript's.
 - Image files: lowercase kebab-case `.webp` (`hanoi-rat-bounty.webp`); see `IMAGES.md`.
 
 ## 4. Chapter HTML structure
@@ -99,9 +100,14 @@ Figure (from a manuscript placeholder; the placeholder's caption becomes the `fi
 ```html
 <figure class="textbook-figure">
   <img src="img/hanoi-rat-bounty.webp" alt="Descriptive alt text.">
-  <figcaption><strong>Figure 1.3.</strong> Caption text.</figcaption>
+  <figcaption><strong>Figure 1.7.</strong> Caption text.</figcaption>
 </figure>
 ```
+
+Two figure variants: `textbook-figure figure-right` floats a small image (40% wide) beside the
+text, as for Chapter 1's SIOP logo; place it just before the paragraph it belongs beside.
+`textbook-figure figure-portrait` caps a tall infographic at 560 px wide (`io-vs-hr.webp`). Both go
+full width on phones.
 
 Callout (`> **Callout: Title.** text` in the manuscript):
 
@@ -150,8 +156,10 @@ word. For a new chapter:
 2. Copy the script to `tools/build_chapterNN.py` and update its per-chapter tables: `CH`,
    `CH_TITLE`, `SUBTITLE`, `REF_PREFIX` (a unique opening of each reference → a key), `CITES` (each
    citation exactly as written in the text → its reference keys), `SUBIDS` (subsection title → id),
-   `FIGS` and `HERO` (image paths and alt text), and `GROUPS` (which Review Questions go under which
-   section).
+   `FIGS` and `HERO` (image paths and alt text), `EXTRA_FIGS` (figures the manuscript doesn't mark,
+   each anchored to the opening words of a paragraph and placed before or after it, with a class,
+   alt text and caption), and `GROUPS` (which Review Questions go under which section). Figure
+   numbers are assigned in page order.
 3. Write `MCQ/chapterNN-mcqs.json` (fields: `n`, `after` = subsection id, `stem`, `options`,
    `answer`, `explanation`).
 4. Run `python3 tools/build_chapterNN.py /tmp/chN.md chapterN-slug/chapterNN.html chapterN-slug/MCQ/chapterNN-mcqs.json`.

@@ -242,11 +242,59 @@ HERO = ("img/hero-banner.webp",
         "scanning a package, a barista making coffee, and a team at a whiteboard, beneath icons of a stopwatch, "
         "a rising bar chart, a checklist, and a magnifying glass.")
 
-def figure_html(num, caption_md):
-    src, alt = FIGS[num]
+# Figures added after the manuscript (Dec 17, 2026), anchored to the opening words of a paragraph
+# and placed "before" or "after" it. Captions were written for the page; Ross to review.
+EXTRA_FIGS = [
+    dict(where="before", para="Notice that making the organization more effective is only one item",
+         src="img/siop-logo.webp", cls="figure-right",
+         alt="SIOP logo: the letters S, I, O, P in dark gray, with red bars and a rising red arrow inside the O.",
+         cap="The logo of the Society for Industrial and Organizational Psychology (SIOP). "
+             "The SIOP logo is a registered trademark of SIOP."),
+    dict(where="after", para="If we were to follow an HR manager and an I/O psychologist for a day",
+         src="img/io-vs-hr.webp", cls="figure-portrait",
+         alt="Infographic titled I/O Psychology versus Human Resources. I/O psychology, the science of workplace "
+             "behavior, focuses on employee well-being, does behavioral assessment and workplace interventions, "
+             "draws on psychology, research, and data analysis, and aims to enhance productivity and mental health. "
+             "Human resources, managing employee relations, focuses on staffing, policies, and compliance, handles "
+             "recruitment and employee relations, draws on HR policies, payroll, and benefits, and aims to ensure "
+             "policy compliance and staffing. A banner reads Working Together: Bridging Science and Strategy, above "
+             "boxes for the I/O psychologist, improving wellness and culture, and the HR professional, managing "
+             "people and processes.",
+         cap="HR and I/O psychology often work side by side. HR keeps the people and processes running, while "
+             "I/O psychology asks which of those processes actually work."),
+    dict(where="after", para="The department store, Target, ran into exactly this problem.",
+         src="img/target-greeting.webp", cls="",
+         alt="Illustration of two smiling retail employees in red shirts and name lanyards laughing at a store "
+             "checkout, with a coworker in the background.",
+         cap="*AI-generated illustration.* Under Target's \"10-4\" program, smiling at shoppers is part of the job. "
+             "So are these employees friendly, or just following the rules?"),
+    dict(where="after", para="Examples like this turn up in businesses everywhere.",
+         src="img/call-time-cartoon.webp", cls="",
+         alt="Cartoon of a call-center agent happily hanging up on a caller who is saying, Hi, my internet keeps. "
+             "Behind her, a wall screen shows average call time plunging, and her grinning manager gives a "
+             "thumbs-up while pinning a Top Performer ribbon to her cubicle.",
+         cap="When a call center grades its agents on average call time, the quickest way to a great number is "
+             "to stop helping people."),
+]
+
+# Figures are numbered in page order (manuscript placeholders and EXTRA_FIGS together), so the page's
+# figure numbers no longer match the manuscript's placeholder numbers.
+fig_count = 0
+
+def figure_html(src, alt, caption_md, cls=""):
+    global fig_count
+    fig_count += 1
     cap = inline(caption_md)
-    return (f'    <figure class="textbook-figure">\n      <img src="{src}" alt="{esc(alt)}">\n'
-            f'      <figcaption><strong>Figure {num}.</strong> {cap}</figcaption>\n    </figure>')
+    klass = f"textbook-figure {cls}".strip()
+    return (f'    <figure class="{klass}">\n      <img src="{src}" alt="{esc(alt)}">\n'
+            f'      <figcaption><strong>Figure {CH}.{fig_count}.</strong> {cap}</figcaption>\n    </figure>')
+
+def extra_figs(where, para, ind):
+    for f in [f for f in EXTRA_FIGS if f["where"] == where and para.startswith(f["para"])]:
+        EXTRA_FIGS.remove(f)
+        out.append(figure_html(f["src"], f["alt"], f["cap"], f["cls"]).replace("\n    ", "\n" + ind)
+                   .replace("    <figure", ind + "<figure", 1))
+        out.append("")
 
 MCQS = json.load(open(sys.argv[3], encoding="utf-8"))   # list of dicts
 MCQ_AFTER = {}
@@ -361,7 +409,8 @@ for b in blocks:
         if fm:
             cap = next(l for l in lines if l.startswith("*Caption:*"))
             cap = cap[len("*Caption:*"):].strip()
-            out.append(figure_html(fm.group(1), cap).replace("\n    ", "\n" + ind).replace("    <figure", ind + "<figure", 1))
+            src, alt = FIGS[fm.group(1)]
+            out.append(figure_html(src, alt, cap).replace("\n    ", "\n" + ind).replace("    <figure", ind + "<figure", 1))
             out.append("")
             continue
         cm = re.match(r"\*\*Callout: (.+?)\*\*\s*(.*)", " ".join(l for l in lines if l))
@@ -372,10 +421,13 @@ for b in blocks:
             out.append("")
             continue
         raise SystemExit(f"unhandled blockquote: {first[:60]}")
+    extra_figs("before", b, ind)
     out.append(f"{ind}<p>{inline(b)}</p>")
     out.append("")
+    extra_figs("after", b, ind)
 close_sec()
 assert not MCQ_AFTER, f"MCQs not placed: {list(MCQ_AFTER)}"
+assert not EXTRA_FIGS, f"extra figures not placed: {[f['src'] for f in EXTRA_FIGS]}"
 
 # ───────────────────────── back matter ─────────────────────────
 rq = re.findall(r"^\d+\.\s+(.+)$", review_md, re.M)
@@ -518,5 +570,5 @@ plain = re.sub(r'<span class="citation".*?</span></span>', "", page.split("<!-- 
 plain = re.sub(r'<span class="key-term".*?</span></span>', "", plain, flags=re.S)
 left = re.findall(r"\([^()<>]*\b(?:1[89]\d\d|20\d\d|n\.d\.)[^()<>]*\)", plain)
 print("unlinked year parentheticals:", left)
-print("figures:", page.count('class="textbook-figure"'), " mcqs:", page.count('class="question-block"'),
+print("figures:", page.count('<figure class="textbook-figure'), " mcqs:", page.count('class="question-block"'),
       " key terms:", page.count('class="key-term"'), " citations:", page.count('class="citation"'))
