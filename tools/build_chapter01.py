@@ -248,8 +248,9 @@ EXTRA_FIGS = [
     dict(where="before", para="Notice that making the organization more effective is only one item",
          src="img/siop-logo.webp", cls="figure-right",
          alt="SIOP logo: the letters S, I, O, P in dark gray, with red bars and a rising red arrow inside the O.",
-         cap="The logo of the Society for Industrial and Organizational Psychology (SIOP). "
-             "The SIOP logo is a registered trademark of SIOP."),
+         cap="The Society for Industrial and Organizational Psychology (SIOP) is the main professional "
+             "organization for I/O psychologists in the United States. It began as a division of the American "
+             "Psychological Association in 1945 and took its current name in 1982."),
     dict(where="after", para="If we were to follow an HR manager and an I/O psychologist for a day",
          src="img/io-vs-hr.webp", cls="figure-portrait",
          alt="Infographic titled I/O Psychology versus Human Resources. I/O psychology, the science of workplace "
