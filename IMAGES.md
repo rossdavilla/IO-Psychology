@@ -1,0 +1,109 @@
+# IMAGES.md: Making a Chapter's Figures
+
+How Chapter 1's figures were made, so later chapters match. The short version: write one prompt
+per figure in ChatGPT, in one conversation, in the house style below. Download each image as a PNG
+into the chapter's `img/` folder, convert it to WebP with `tools/optimize_images.py`, write alt
+text, and check that every image loads.
+
+## 1. Where figures come from
+
+The manuscript marks each figure with a placeholder and a caption written by Ross (see
+`CHAPTER-PRODUCTION.md`). The caption goes on the page unchanged as the `figcaption`. The image is
+generated to fit the caption, not the other way around. Every chapter also gets one uncaptioned
+**hero banner** (`img/hero-banner.webp`) at the top of the page.
+
+Prefer a generated illustration over a stock photo. Use a real photo only if it is public domain
+or openly licensed and its source and license go in the caption. Never use a generated image that
+could pass for a real historical photograph: when a figure shows a real event or person, it must
+look clearly drawn (see Figure 1.2 below).
+
+## 2. House style
+
+Open every chapter's image conversation with the house style, then ask for the images one at a
+time:
+
+> I'm illustrating a free college textbook on Industrial/Organizational (I/O) Psychology. Please
+> create a set of images in one consistent house style: clean, modern flat editorial vector
+> illustration, a deep navy (#1E3A6E) and teal (#14B8A6) palette with small warm amber accents,
+> soft shadows, plenty of white space, and diverse, friendly-looking people. I'll ask for six
+> images one at a time.
+
+These rules held up in Chapter 1:
+
+- **Wide landscape, 3:2.** ChatGPT returns 1536×1024, which fills the figure column without being
+  too tall on a phone.
+- **Say what text you want, word for word, or say "No text."** For infographics, list every label
+  in quotes, add "Use exactly these words, spelled exactly as written, and no other text", and
+  then proofread every word in the result. Ask ChatGPT to regenerate if any word is wrong.
+- **Keep labels short.** Long labels come back misspelled or crowded. A timeline with 13 short
+  labels worked; full sentences would not have.
+- **Historical scenes** get a vintage look in place of the flat style ("a hand-drawn illustration
+  in sepia ink and soft watercolor wash, like a 1920s magazine illustration. It must look clearly
+  drawn, not like a photograph").
+- **Humor is welcome** where the prose is funny (the rat in Figure 1.3), as long as it is "witty,
+  nothing gross."
+
+## 3. Chapter 1's prompts
+
+All six came from a single ChatGPT conversation that began with the house-style paragraph above.
+They are kept here as models for later chapters.
+
+| File | Figure | Prompt (after the house-style opener) |
+| --- | --- | --- |
+| `hero-banner.webp` | banner | Image 1 (wide landscape, 3:2): the chapter banner for Chapter 1, "What Is I/O Psychology?" Show a lively side-by-side cross-section of different workplaces: an office worker at a laptop, a warehouse worker scanning a package, a barista behind a coffee counter, and a small team meeting at a whiteboard. Floating above them: a stopwatch, a bar chart, a clipboard with a checklist, and a magnifying glass, hinting at measuring work. No text, no words, no logos anywhere in the image. |
+| `i-and-o.webp` | 1.1 | Image 2 (wide landscape, 3:2): a clean two-column infographic in the same style on a white background. Title across the top: "The I and the O". Left column, with a navy header bar reading "Industrial (Personnel)", lists three items, each with a simple icon: "Selection" (magnifying glass over a resume), "Training" (presentation board), "Performance evaluation" (clipboard with star rating). Right column, with a teal header bar reading "Organizational", lists five items, each with a simple icon: "Motivation" (rocket), "Satisfaction" (smiling face), "Leadership" (person holding a flag), "Teams" (three people), "Decision making" (branching arrows). Use exactly these words, spelled exactly as written, and no other text. |
+| `hawthorne-relay-room.webp` | 1.2 | Image 3 (wide landscape, 3:2) is for a section on the 1920s Hawthorne studies at Western Electric's Hawthorne Works near Chicago. For this one only, switch to a vintage look: a hand-drawn illustration in sepia ink and soft watercolor wash, like a 1920s magazine illustration. It must look clearly drawn, not like a photograph. Show five women in late-1920s work dresses seated in a row at a long wooden workbench, each assembling small telephone relays from trays of tiny metal parts, in a bright factory test room with tall windows. A man in a 1920s suit stands to one side with a clipboard, watching and taking notes. Calm, focused mood. No text anywhere in the image. |
+| `hanoi-rat-bounty.webp` | 1.3 | Image 4 (wide landscape, 3:2): back to the original flat navy-and-teal house style, as a humorous cartoon. A smug, self-satisfied rat with no tail (just a tiny bandage where the tail used to be) strolls confidently along a street in early-1900s French colonial Hanoi, with shuttered colonial buildings in the background. On the wall beside it hangs a bounty poster that reads exactly "1 CENT PER RAT TAIL" above a simple drawing of a rat tail. Friendly, witty tone, nothing gross. The poster text is the only text in the image, spelled exactly. |
+| `five-step-process.webp` | 1.4 | Image 5 (wide landscape, 3:2): a clean flowchart infographic in the flat navy-and-teal house style on a white background. Five rounded boxes connected left to right by arrows. Each box has a number badge, a simple icon, and a label, spelled exactly: box 1 "Identify the problem" (magnifying glass); box 2 "Collect data" (bar chart); box 3 "Develop solutions" with a smaller second line "with an implementation plan" (lightbulb); box 4 "Implement and collect more data" (gear with a chart); box 5 "Present to the company" (presentation screen). A large curved arrow loops from box 5 back around to box 1 to show the cycle repeats. No title and no other text. |
+| `io-timeline.webp` | 1.5 | Image 6 (wide landscape, 3:2), the last one: a horizontal timeline infographic in the flat navy-and-teal house style on a white background. Title at the top: "A Century of I/O Psychology". A navy timeline runs left to right with 13 teal dots. Each dot has a short label, alternating above and below the line, with the date in bold and a tiny icon. Use exactly these 13 labels, in this order, spelled exactly, and no other text: 1911: Taylor's Principles of Scientific Management / 1917-1918: Army Alpha and Beta tests / 1921: Edison's questionnaire / 1924-1932: Hawthorne studies / 1940s: OSS spy assessment / 1945: APA industrial psychology division / 1964: Civil Rights Act / 1971: Griggs v. Duke Power / 1978: Uniform Guidelines / 1982: SIOP named / 2000s: Online testing and e-learning / 2020: COVID-19 and remote work / 2023: NYC AI hiring law (one label per line in the actual prompt) |
+
+## 4. Downloading
+
+Download from ChatGPT in a normal browser (Chrome): open the image, click its download button,
+and it saves a PNG to `~/Downloads` (or `~/Desktop`, depending on Chrome's settings) named after
+ChatGPT's title for the image, such as `Smug Rat’s Hanoi Street Stroll.png`. Move the PNGs into the
+chapter's `img/` folder.
+
+Claude Code note: the Claude desktop app's built-in browser pane can generate images in ChatGPT
+but cannot save them (its save dialog writes no file, and copying the image is blocked). Generate
+and download through Claude in Chrome instead, then move the files from wherever Chrome saved
+them.
+
+## 5. Converting to WebP
+
+```bash
+python3 tools/optimize_images.py chapter1-what-is-i-o-psychology/img \
+  "Modern Workplaces in Harmony.png=hero-banner" \
+  "The I and the O Infographic.png=i-and-o" \
+  "1920s Electrical Assembly Workshop.png=hawthorne-relay-room" \
+  "Smug Rat’s Hanoi Street Stroll.png=hanoi-rat-bounty" \
+  "Five-Step Problem-Solving Cycle.png=five-step-process" \
+  "A Century of Workplace Psychology.png=io-timeline"
+```
+
+Each argument maps an original file name to a web name. The script moves the original into
+`img/Original/`, which is gitignored, so the large PNGs stay on Ross's machine and out of the repo.
+It then writes `img/<web-name>.webp`: longest edge capped at 1600 px (never upscaled), quality 85.
+Add `:photo` after a web name (`=hawthorne-photo:photo`) for photo-like images, which get quality
+82. It is safe to re-run: an original already in `img/Original/` is read from there.
+
+Name web files in lowercase kebab-case after what the image shows (`hanoi-rat-bounty`), not after
+the figure number, so renumbering figures never means renaming files. Chapter 1's six images come
+to about 1 MB in all; the sepia Hawthorne illustration is the largest at about 400 KB.
+
+## 6. Alt text
+
+Write alt text from the finished image, not from the prompt: describe what is actually there,
+including any words in an infographic (screen readers can't read text inside an image), in one
+to three sentences. Don't repeat the caption, which is read anyway. For the converter, alt text
+lives in the `FIGS` and `HERO` tables in `tools/build_chapterNN.py`; after a chapter's HTML is
+hand-edited, edit the `alt` attribute directly.
+
+## 7. Check before publishing
+
+1. Proofread every word inside every generated image.
+2. Confirm every `src` in the chapter exists (the snippet in `CLAUDE.md`, section 7).
+3. Serve the site and check in the browser console that no image is broken:
+   `[...document.querySelectorAll('main img')].filter(i => !i.complete || i.naturalWidth === 0)`
+   should return `[]`. Click a figure's enlarge button to check the lightbox, and look at the page
+   at 375 px wide.

@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chapter 1 — What Is I/O Psychology? · Industrial/Organizational Psychology</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="icon" type="image/x-icon" href="../assets/img/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/img/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="../assets/img/favicon/site.webmanifest">
+</head>
+<body>
+
+<div class="nav-overlay" id="navOverlay" onclick="closeNav()"></div>
+
+<nav class="nav-panel" id="navPanel" aria-label="Chapter navigation">
+  <div class="nav-book-title">Industrial/Organizational Psychology</div>
+  <div class="nav-chapter-label">Ch. 1 · What Is I/O Psychology?</div>
+  <a href="../index.html" class="nav-btn home">⌂ Back to Home</a>
+  <div class="nav-btn-row">
+    <a href="../toc.html" class="nav-btn">☰ Full TOC</a>
+    <a href="../author.html" class="nav-btn">👤 Author</a>
+  </div>
+  <div class="nav-btn-row">
+    <a href="#" class="nav-btn">← Prev Chapter</a>
+    <a href="#" class="nav-btn primary">Next Chapter →</a>
+  </div>
+  <hr class="nav-divider">
+  <div class="nav-section-label">In This Chapter</div>
+  <ul class="nav-toc" id="tocList">
+    <li><a href="#section1">1.1 What Is I/O Psychology?</a></li>
+    <li><a href="#s1-io" class="sub">The "I" and the "O"</a></li>
+    <li><a href="#s1-hr" class="sub">Isn't This Just HR?</a></li>
+    <li><a href="#section2">1.2 The Scientist-Practitioner Model</a></li>
+    <li><a href="#s2-hats" class="sub">Two Hats</a></li>
+    <li><a href="#s2-gap" class="sub">When Science and Practice Don't Talk</a></li>
+    <li><a href="#section3">1.3 The Hardest Part of I/O: Measurement</a></li>
+    <li><a href="#s3-hard" class="sub">Why Measuring People Is Hard</a></li>
+    <li><a href="#s3-hawthorne" class="sub">The Hawthorne Studies</a></li>
+    <li><a href="#s3-goodhart" class="sub">Goodhart's Law: When a Measure Becomes a Target</a></li>
+    <li><a href="#section4">1.4 I/O Psychology in Action</a></li>
+    <li><a href="#s4-process" class="sub">How an I/O Psychologist Fixes a Problem</a></li>
+    <li><a href="#section5">1.5 A Brief History of I/O Psychology</a></li>
+    <li><a href="#s5-taylor" class="sub">The Beginning: Stopwatches and Scientific Management</a></li>
+    <li><a href="#s5-wwi" class="sub">World War I: Testing a Million Recruits</a></li>
+    <li><a href="#s5-human-relations" class="sub">The 1930s: Hawthorne and the Human Relations Movement</a></li>
+    <li><a href="#s5-wwii" class="sub">World War II: Spy School</a></li>
+    <li><a href="#s5-civil-rights" class="sub">Civil Rights Changes Everything</a></li>
+    <li><a href="#s5-decades" class="sub">Decade by Decade</a></li>
+    <li><a href="#section6">1.6 Conclusion: Back to Your Best Job</a></li>
+    <li><a href="#study-guide">Study Guide</a></li>
+    <li><a href="#glossary">Key Terms</a></li>
+  </ul>
+  <hr class="nav-divider">
+  <div class="nav-utility-row">
+    <button onclick="window.print()" class="nav-btn" style="flex:1">🖨 Print</button>
+    <button onclick="downloadPDF()" class="nav-btn" style="flex:1">⬇ PDF</button>
+  </div>
+</nav>
+
+<button class="menu-btn" id="menuBtn" onclick="toggleNav()" aria-label="Open navigation menu">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+    <line x1="3" y1="6" x2="21" y2="6"/>
+    <line x1="3" y1="12" x2="21" y2="12"/>
+    <line x1="3" y1="18" x2="21" y2="18"/>
+  </svg>
+</button>
+
+<main class="content-wrapper">
+
+  <div class="title-bar"><span class="tb-full">Industrial/<wbr>Organizational Psychology</span><span class="tb-short">I/O Psychology</span></div>
+
+  <header class="chapter-hero">
+    <div class="hero-chapter-num">Chapter 1</div>
+    <h1 class="chapter-title">What Is I/O Psychology?</h1>
+    <p class="chapter-subtitle">Why are some jobs miserable and others great, and how do you measure what people actually do at work?</p>
+  </header>
+
+  <nav class="chapter-resources" aria-label="Chapter resources"><a class="resource-link" href="#study-guide">📝 Study Guide</a><a class="resource-link" href="#glossary">🔑 Key Terms</a></nav>
+
+  <figure class="textbook-figure">
+    <img src="img/hero-banner.webp" alt="Illustrated banner of four workplaces side by side: an office worker at a laptop, a warehouse worker scanning a package, a barista making coffee, and a team at a whiteboard, beneath icons of a stopwatch, a rising bar chart, a checklist, and a magnifying glass.">
+  </figure>
+
+  <!-- ─── INTRODUCTION ─── -->
+  <p>What's the worst job you've ever had?</p>
+
+  <p>Mine was working as a line cook at a fast-food restaurant. Every night I came home coated in a thick layer of fryer grease. My car smelled like a week-old chicken nugget, and no amount of scented pine trees hanging off my rearview mirror could fix it.</p>
+
+  <p>And then there was the screen. About six months into the job, the franchise owner mounted a monitor above the grill that tracked "ticket times," the number of seconds between a customer placing an order and a cook marking it complete. Under three minutes, your ticket glowed a calm green. Over three minutes, it turned yellow. Over five, it flashed an angry red, and every red ticket landed on a weekly report with my name on it.</p>
+
+  <p>It took my coworkers and me about two weeks to notice something important. The screen had no idea whether the food was actually done. It only knew when someone tapped the "complete" button. So we just started tapping it early. Our "productivity" and "efficiency" suddenly skyrocketed. The owner was thrilled. Customers, meanwhile, waited at the counter exactly as long as before, except now they got to stare at a screen announcing that their burger was ready when it was still sizzling on the grill.</p>
+
+  <p>Now think about the best job you've ever had. Maybe it was a summer job with a manager who actually remembered your name, a campus job where your coworkers became your closest friends, or an internship where someone finally trusted you with real work.</p>
+
+  <p>This comparison is the reason this field exists. Why are some jobs miserable and others great? Why does the same paycheck feel fair for one job but insulting for another? And why did a screen that was supposed to make my restaurant faster end up just incentivizing employees to cheat the system? In this chapter, we'll find out what industrial/organizational psychology is, how it got started, and why the people who practice it are a little obsessed with one deceptively simple question: How do you measure what people actually do at work?</p>
+
+  <!-- ─── SECTION 1: WHAT IS I/O PSYCHOLOGY? ─── -->
+  <section id="section1">
+    <h1><span class="section-num">1.1</span> What Is I/O Psychology?</h1>
+
+    <p><span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Industrial/organizational (I/O) psychology<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Industrial/organizational (I/O) psychology</strong>The scientific study of human behavior in organizations and the workplace, along with the use of that science to improve work.<a class="glossary-link" href="#term-industrial-organizational-i-o-psychology" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> is the scientific study of human behavior in organizations and the workplace, along with the use of that science to improve work <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(American Psychological Association, n.d.)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>American Psychological Association. (n.d.). <em>Industrial and organizational psychology</em>. Retrieved December 15, 2026, from https://www.apa.org/ed/graduate/specialize/industrial</span></span>. Put more simply, I/O psychology is the study of behavior in the workplace.</p>
+
+    <p>That definition sounds simple, but notice how much it covers. Your worst job and your best job both count as "behavior in the workplace," and I/O psychology has two goals that mirror the two questions from the start of this chapter. When work is bad, I/O psychologists figure out why and try to fix it. A hiring process that keeps picking the wrong people, a training program nobody remembers, a team that can't stop fighting, a manager who communicates exclusively through passive-aggressive sticky notes: those are problems to solve. On the other hand, when work is going well (a store where nobody quits, or a supervisor whom employees would follow anywhere), I/O psychologists want to understand why, so they can copy it across other jobs.</p>
+
+    <p>Why should you care? According to the <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">U.S. Bureau of Labor Statistics (2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>U.S. Bureau of Labor Statistics. (2026, June 25). <em>American time use survey: 2025 results</em> [News release]. https://www.bls.gov/news.release/atus.nr0.htm</span></span>, full-time workers in the United States put in an average of 8.1 hours on the days they work. The same survey found that Americans average about 5.2 hours of leisure per day, and half of that goes to watching TV. Other than sleeping, you will probably spend more of your adult life working than doing anything else. And work has a way of following you home. Someone who's unhappy for eight hours a day doesn't magically cheer up at 5:01 p.m. How people feel about their jobs is tied to how satisfied they are with their lives as a whole, and the connection runs in both directions <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Judge &amp; Watanabe, 1993)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Judge, T. A., &amp; Watanabe, S. (1993). Another look at the job satisfaction–life satisfaction relationship. <em>Journal of Applied Psychology, 78</em>(6), 939–948.</span></span>. Improve someone's job, and you improve a big chunk of their life.</p>
+
+    <section id="s1-io">
+      <h2>The "I" and the "O"</h2>
+
+      <p>What's the difference between "industrial" and "organizational" psychology, and why do we often lump them together? Think about what any job needs to go well. First, you need the right people with the right skills. Second, you need an environment where those people actually want to do good work. The two halves of I/O line up with those two needs.</p>
+
+      <p><span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Industrial psychology<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Industrial psychology</strong>The side of I/O psychology that focuses on personnel issues, such as analyzing jobs, selecting employees, training them, and evaluating their performance; also called personnel psychology.<a class="glossary-link" href="#term-industrial-psychology" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, also called personnel or human resource (HR) psychology, focuses on personnel issues: figuring out what skills a job requires, hiring people who have those skills, training them, and evaluating how well they perform. Industrial psychologists work on questions like these:</p>
+
+      <ul>
+        <li><strong>Employee selection.</strong> Out of 200 applicants for one opening, how do you pick the person who'll actually be good at the job?</li>
+        <li><strong>Job training.</strong> How do you teach a new hire to do the job well, and how do you know the training worked?</li>
+        <li><strong>Performance evaluation.</strong> How do you measure, fairly, whether someone is doing a good job?</li>
+      </ul>
+      <p><span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Organizational psychology<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Organizational psychology</strong>The side of I/O psychology that focuses on psychological influences on behavior at work, such as motivation, job satisfaction, leadership, communication, and group processes.<a class="glossary-link" href="#term-organizational-psychology" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> focuses on the psychological influences on how people behave at work, such as motivation, job satisfaction, communication, leadership, conflict, decision making, and how groups function. If industrial psychology asks, "Did we hire the right person?" organizational psychology asks, "Why is our right person underperforming at this job?" Organizational psychologists work on questions like these:</p>
+
+      <ul>
+        <li><strong>Motivation.</strong> What drives employees to do their best work?</li>
+        <li><strong>Leadership.</strong> How can leaders properly train and supervise employees without "micromanaging" them?</li>
+        <li><strong>Conflict management.</strong> Why do certain personality types clash when working together?</li>
+      </ul>
+      <p>Organizational psychologists often survey employees about their attitudes, diagnose what's going wrong, and recommend changes. Low job satisfaction might improve if employees get a say in certain decisions, for example, and poor communication might improve with an employee suggestion system.</p>
+
+      <p>A close cousin to I/O psychology is <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">human factors<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Human factors</strong>A field, closely related to I/O psychology, that studies how people interact with machines, tools, and physical work environments; also called ergonomics.<a class="glossary-link" href="#term-human-factors" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> psychology (sometimes called ergonomics), which studies how people interact with machines, tools, and physical workspaces. Human factors psychologists have worked on problems like designing the most comfortable chair, drawing the clearest possible map, and laying out airplane cockpits so pilots don't grab the wrong lever <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Meister, 1999)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Meister, D. (1999). <em>The history of human factors and ergonomics</em>. Lawrence Erlbaum.</span></span>. Today human factors is mostly its own field, but it grew up alongside I/O, and the two still share a lot of common themes.</p>
+
+      <figure class="textbook-figure">
+        <img src="img/i-and-o.webp" alt="Two-column graphic titled The I and the O. The Industrial (Personnel) column lists selection, training, and performance evaluation. The Organizational column lists motivation, satisfaction, leadership, teams, and decision making.">
+        <figcaption><strong>Figure 1.1.</strong> The "I" gets the right people into the job. The "O" makes them want to stick around. Most real workplace problems need both.</figcaption>
+      </figure>
+
+      <p>This split also works as a rough map of the rest of this book. The early chapters lean toward the "I" side (job analysis, recruitment and selection, employee evaluation, and training), and later chapters move toward the "O" side (motivation, engagement, stress, communication, persuasion, groups, leadership, and culture).</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 1">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">A grocery chain calls in an I/O psychologist. Its cashiers were carefully hired and well trained, but they seem unmotivated and keep clashing with one another. Which side of I/O psychology does this problem fall under most directly?</p>
+        <div class="mcq-options" id="q1">
+        <div class="answer-option" onclick="selectMCQ(this,'q1')" role="button" tabindex="0"><span class="answer-letter">A</span><span>Industrial psychology, because the cashiers have already been hired</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q1')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Organizational psychology, because it concerns motivation and conflict at work</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q1')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Human factors, because cashiers use checkout machines</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q1')" role="button" tabindex="0"><span class="answer-letter">D</span><span>Human resource management, because store managers are involved</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q1','B','Organizational psychology studies the psychological influences on work behavior, such as motivation, conflict, and how groups function. Industrial psychology focuses on hiring, training, and evaluating, which the scenario says are already going well.')">Submit</button>
+        <div class="explanation-box" id="q1-exp"></div>
+      </div>
+    </section>
+    <section id="s1-hr">
+      <h2>Isn't This Just HR?</h2>
+
+      <p>With I/O psychology's focus on the workforce and workplace behavior, many people wonder, "How is this different from HR?" Open a human resource management (HRM) textbook and you'll also find chapters on hiring, training, and performance reviews. The difference is in how decisions get made and why. HR is mostly about following processes and managing a workforce, while I/O focuses more on discovering why some practices work better than others and finding ways to manipulate workplace behavior.</p>
+
+      <p>If we were to follow an HR manager and an I/O psychologist for a day, we would find they do very different things, even if they're working at the same company. An HR manager is likely to spend much of his day answering emails about employee concerns, meeting with prospective hires to do interviews or training, and managing corporate paperwork pertaining to hiring, firing, or ongoing lawsuits the company is dealing with. An I/O psychologist will likely be collecting data on employee behavior (productivity, satisfaction), using science-based approaches to conduct small experiments at the company (called "pilot programs"), and reporting her findings to the CEO and company directors.</p>
+
+      <p>I/O psychologists are also distinct from business managers. While both have a focus on the people within an organization, business managers spend much of their time on accounting, finance, marketing, and the economics of the company. I/O psychologists aren't therapists, either. They don't counsel individual employees about personal problems. Organizations sometimes hire psychologists to help employees with problems like substance abuse, but those professionals are licensed counselors, not I/O psychologists.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 2">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">Jamal and Priya work at the same company. Jamal spends his day answering employee emails, interviewing applicants, and handling hiring paperwork. Priya spends hers running a small pilot program on employee productivity and preparing a report for the company directors. Based on the chapter, which is most likely true?</p>
+        <div class="mcq-options" id="q2">
+        <div class="answer-option" onclick="selectMCQ(this,'q2')" role="button" tabindex="0"><span class="answer-letter">A</span><span>Jamal is an I/O psychologist and Priya is an HR manager</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q2')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Both are licensed counselors who help employees with personal problems</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q2')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Jamal is an HR manager and Priya is an I/O psychologist</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q2')" role="button" tabindex="0"><span class="answer-letter">D</span><span>Both are business managers who focus on finance and marketing</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q2','C','The chapter describes HR managers as handling employee concerns, interviews, and paperwork, while I/O psychologists collect data on employee behavior, run pilot programs, and report their findings to company leaders.')">Submit</button>
+        <div class="explanation-box" id="q2-exp"></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ─── SECTION 2: THE SCIENTIST-PRACTITIONER MODEL ─── -->
+  <section id="section2">
+    <h1><span class="section-num">1.2</span> The Scientist-Practitioner Model</h1>
+
+    <section id="s2-hats">
+      <h2>Two Hats</h2>
+
+      <p>Take two people who both want to speed up a fast-food drive-thru. The first is a researcher. She runs a careful study at 40 restaurants, randomly assigns half of them to try a new two-window system (one for payment and one for food delivery), compares the results, and publishes her findings in a journal two years later. The second is a franchise manager. He hears about a trick from another manager, tries it on Tuesday, and decides by Friday whether he likes it.</p>
+
+      <p>The researcher has greater evidence but doesn't have an immediate impact on actual business practices. The manager can impact his business quickly, but often has little to no evidence to go on.</p>
+
+      <p>I/O psychology wears both of these hats at once. The job of an I/O psychologist is to conduct research to better understand how people behave at work, and to apply that knowledge to improve work behavior in the real world. I/O psychologists are trained under the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">scientist-practitioner model<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Scientist-practitioner model</strong>A training approach in which I/O psychologists act as scientists when they conduct research and as practitioners when they work with organizations, using research to guide their practice.<a class="glossary-link" href="#term-scientist-practitioner-model" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, in which they act as scientists in conducting research and as practitioners when they work with real organizations, using research findings to guide their practice <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Society for Industrial and Organizational Psychology [SIOP], 2016)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Society for Industrial and Organizational Psychology. (2016). <em>Guidelines for education and training in industrial-organizational psychology</em>. https://www.siop.org/Portals/84/docs/SIOP_ET_Guidelines_2017.pdf</span></span>. Some I/O psychologists spend most of their careers on the science side as professors and researchers. Others spend most of their time on the practice side as consultants, HR leaders, or in-house experts. Regardless of specialty, the best practitioners stay grounded in the science <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Briner &amp; Rousseau, 2011)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Briner, R. B., &amp; Rousseau, D. M. (2011). Evidence-based I-O psychology: Not there yet. <em>Industrial and Organizational Psychology, 4</em>(1), 3–22.</span></span>.</p>
+
+      <p><span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Campbell and Wilmot (2018)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Campbell, J. P., &amp; Wilmot, M. P. (2018). The functioning of theory in industrial, work and organizational psychology (IWOP). In D. S. Ones, N. Anderson, C. Viswesvaran, &amp; H. K. Sinangil (Eds.), <em>The SAGE handbook of industrial, work and organizational psychology</em> (2nd ed., Vol. 1, pp. 3–38). SAGE.</span></span> argue that I/O research and practice should serve a few big goals at once:</p>
+
+      <ul>
+        <li>Making organizations more effective</li>
+        <li>Improving the well-being of the people who work in them (as judged by the workers themselves, not by the company)</li>
+        <li>Contributing to the broader common good, such as better health care, better education, and less poverty</li>
+      </ul>
+      <p>Notice that making the organization more effective is only one item on that list. By I/O psychology's standards, a job that runs efficiently while grinding its employees into dust isn't a success. The <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Society for Industrial and Organizational Psychology (SIOP)<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Society for Industrial and Organizational Psychology (SIOP)</strong>The main professional organization for I/O psychologists in the United States, originally formed as a division of the American Psychological Association in 1945.<a class="glossary-link" href="#term-society-for-industrial-and-organizational-psychology-siop" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, the main professional organization for I/O psychologists in the United States, puts both goals right in its mission: "to enhance human well-being and performance in organizational and work settings" by promoting the science, practice, and teaching of I/O psychology <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(SIOP, n.d.)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Society for Industrial and Organizational Psychology. (n.d.). <em>SIOP mission, vision, and values</em>. Retrieved December 10, 2026, from https://www.siop.org/about-siop/siop-mission-vision-values/</span></span>.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 3">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">An I/O psychologist reads the research on employee scheduling, uses it to design a new scheduling system for a hospital, and then measures whether nurse burnout drops. Which idea does this best illustrate?</p>
+        <div class="mcq-options" id="q3">
+        <div class="answer-option" onclick="selectMCQ(this,'q3')" role="button" tabindex="0"><span class="answer-letter">A</span><span>The Hawthorne effect</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q3')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Scientific management</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q3')" role="button" tabindex="0"><span class="answer-letter">C</span><span>The research-practice gap</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q3')" role="button" tabindex="0"><span class="answer-letter">D</span><span>The scientist-practitioner model</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q3','D','Under the scientist-practitioner model, I/O psychologists use research to guide their work with real organizations and act as scientists by measuring the results. The research-practice gap is the opposite problem: practice that ignores research.')">Submit</button>
+        <div class="explanation-box" id="q3-exp"></div>
+      </div>
+    </section>
+    <section id="s2-gap">
+      <h2>When Science and Practice Don't Talk</h2>
+
+      <p>Even though I/O psychology is built on connecting research to practice, the two sides often barely speak. Researchers have complained for decades that managers and HR professionals rarely use what the research has found, a problem known as the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">research-practice gap<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Research-practice gap</strong>The distance between what research shows works and what organizations actually do.<a class="glossary-link" href="#term-research-practice-gap" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Rynes et al., 2007)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Rynes, S. L., Giluk, T. L., &amp; Brown, K. G. (2007). The very separate worlds of academic and practitioner periodicals in human resource management: Implications for evidence-based management. <em>Academy of Management Journal, 50</em>(5), 987–1008.</span></span>.</p>
+
+      <p>How wide is the gap? <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Rynes, Colbert, and Brown (2002)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Rynes, S. L., Colbert, A. E., &amp; Brown, K. G. (2002). HR professionals' beliefs about effective human resource practices: Correspondence between research and practice. <em>Human Resource Management, 41</em>(2), 149–174.</span></span> wanted to find out what HR professionals actually believed about their own field. They surveyed 959 of them and quizzed them on research findings about common HR practices. The results were downright alarming. Fewer than 1% said they usually read the field's top research journals. Most also failed in basic knowledge about workplace psychology. For example, it's been well established for decades that intelligence predicts job performance better than an employee's personal values or personality. However, fewer than 20% of HR professionals got this answer right. The people doing the hiring were, in many cases, working from beliefs the research had already disproved.</p>
+
+      <p>Why does this happen? According to <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Campbell and Wilmot (2018)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Campbell, J. P., &amp; Wilmot, M. P. (2018). The functioning of theory in industrial, work and organizational psychology (IWOP). In D. S. Ones, N. Anderson, C. Viswesvaran, &amp; H. K. Sinangil (Eds.), <em>The SAGE handbook of industrial, work and organizational psychology</em> (2nd ed., Vol. 1, pp. 3–38). SAGE.</span></span>:</p>
+
+      <ul>
+        <li><strong>Useful research often never gets translated.</strong> Academic journals are written for other academics. A busy store manager isn't going to curl up with a 40-page article full of statistics on the weekend.</li>
+        <li><strong>Researchers and practitioners don't speak the same language.</strong> They have different goals, different deadlines, and different ideas about what even counts as a "problem." Not to mention scientists often use jargon and statistical methods that HR professionals aren't familiar with.</li>
+        <li><strong>Some practitioners don't trust research.</strong> Many believe success comes from experience rather than studies, and their companies rarely reward them for using evidence anyway.</li>
+        <li><strong>The academic side has its own incentive problem.</strong> Professors get promoted for publishing lots of articles in prestigious journals, not for having a real-world impact on actual jobs. <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Campbell and Wilmot (2018)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Campbell, J. P., &amp; Wilmot, M. P. (2018). The functioning of theory in industrial, work and organizational psychology (IWOP). In D. S. Ones, N. Anderson, C. Viswesvaran, &amp; H. K. Sinangil (Eds.), <em>The SAGE handbook of industrial, work and organizational psychology</em> (2nd ed., Vol. 1, pp. 3–38). SAGE.</span></span> go so far as to call the chase for publications and citations "destructive" to the field. (As a professor myself, I second that!)</li>
+      </ul>
+      <aside class="fact-box">
+        <p><strong class="fact-label">Be your own scientist-practitioner.</strong> The next time a manager, a professor, or a LinkedIn influencer with a podcast mic tells you that something "always works," ask two questions: "How do you know?" and "Compared to what?" You'll be amazed how often the honest answer is "Well, it worked for me once."</p>
+      </aside>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 4">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">Rynes, Colbert, and Brown (2002) surveyed 959 HR professionals. Which of their findings best illustrates the research-practice gap?</p>
+        <div class="mcq-options" id="q4">
+        <div class="answer-option" onclick="selectMCQ(this,'q4')" role="button" tabindex="0"><span class="answer-letter">A</span><span>Fewer than 20% knew that intelligence predicts job performance better than values or personality</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q4')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Most HR professionals said they read the top research journals every month</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q4')" role="button" tabindex="0"><span class="answer-letter">C</span><span>HR professionals predicted job performance more accurately than researchers did</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q4')" role="button" tabindex="0"><span class="answer-letter">D</span><span>Most HR professionals refused to take part in the survey</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q4','A','Fewer than 1% said they usually read the top journals, and fewer than 20% answered the intelligence question correctly. Many of the people doing the hiring were working from beliefs the research had already disproved.')">Submit</button>
+        <div class="explanation-box" id="q4-exp"></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ─── SECTION 3: THE HARDEST PART OF I/O: MEASUREMENT ─── -->
+  <section id="section3">
+    <h1><span class="section-num">1.3</span> The Hardest Part of I/O: Measurement</h1>
+
+    <p>To know whether something works, you have to measure it. However, measuring human behavior turns out to be a slippery, sneaky, occasionally hilarious business.</p>
+
+    <section id="s3-hard">
+      <h2>Why Measuring People Is Hard</h2>
+
+      <p>You can weigh a truck. You can time a sprinter. But how do you measure "good customer service"?</p>
+
+      <p>The department store, Target, ran into exactly this problem. In November 2025, the company rolled out what it called the "10-4" program for store employees. When a shopper comes within 10 feet, employees are supposed to smile, make eye contact, and say hello or wave. Within 4 feet, they're supposed to ask how the shopper's day is going or whether they need help <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Bloomberg News, 2025)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Bloomberg News. (2025, November 7). Target mandates worker smiles, friendliness to boost sales. <em>The Spokesman-Review</em>. https://www.spokesman.com/stories/2025/nov/07/target-mandates-worker-smiles-friendliness-to-boos/</span></span>. In May 2026, news broke that Target would start factoring how employees engage with customers into their performance assessments <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Duren, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Duren, J. R. (2026, May 27). Target will soon grade its employees on how friendly they are with the customers. <em>The Independent</em>.</span></span>.</p>
+
+      <p>If you were in charge of grading Target employees on friendliness, how would you do it? Count the number of greetings per shift? Send in secret shoppers? Each option measures something, but none of them measures friendliness directly. A greeting counter measures greetings, while a secret shopper measures how someone acted during one visit.</p>
+
+      <p>That's the first reason measurement is hard: most of what we care about at work isn't directly visible. Friendliness, motivation, and job satisfaction all live inside people's heads and relationships. Often, we can only measure things we can see and hope they line up with the things we can't.</p>
+
+      <p>Another challenge is that the very act of monitoring behavior can end up changing it. Once a greeting counts toward your performance review, it stops being a simple sign of how friendly you are. An employee who knows a supervisor is keeping score has every reason to wave at anyone within 10 feet, and no particular reason to keep waving after the supervisor heads to the stockroom. The greeting now measures how well employees <em>perform</em> friendliness for an audience. Target's sales did climb in early 2026, with sales up 5.6%, its biggest jump since early 2022 <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Duren, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Duren, J. R. (2026, May 27). Target will soon grade its employees on how friendly they are with the customers. <em>The Independent</em>.</span></span>. Whether shoppers met friendlier employees, or just employees who knew they were being watched, is much harder to say.</p>
+
+      <p>Psychologists have been wrestling with this problem for over a century. It first showed up at a factory outside Chicago in the 1920s, where a group of researchers tried to measure the effect of light bulbs and accidentally discovered something much bigger.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 5">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">A store decides to grade employees on friendliness by counting how many customers each employee greets per shift. According to the chapter, what is the main problem with this measure?</p>
+        <div class="mcq-options" id="q5">
+        <div class="answer-option" onclick="selectMCQ(this,'q5')" role="button" tabindex="0"><span class="answer-letter">A</span><span>Supervisors cannot count greetings reliably</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q5')" role="button" tabindex="0"><span class="answer-letter">B</span><span>It measures greetings rather than friendliness, and employees may greet more only when they know they are being watched</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q5')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Friendliness has no effect on sales, so it is not worth measuring</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q5')" role="button" tabindex="0"><span class="answer-letter">D</span><span>Counting greetings violates Title VII</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q5','B','Friendliness is not directly visible, so the store has to measure a stand-in such as greetings. And once greetings count toward a review, the number reflects how well employees perform friendliness for an audience.')">Submit</button>
+        <div class="explanation-box" id="q5-exp"></div>
+      </div>
+    </section>
+    <section id="s3-hawthorne">
+      <h2>The Hawthorne Studies</h2>
+
+      <p>In the 1920s, the Western Electric Company ran an enormous factory called the Hawthorne Works on the outskirts of Chicago, where tens of thousands of workers built telephone equipment. Starting in 1924, researchers there set out to answer what seemed like a simple question: How much light do workers need to be as productive as possible <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Levitt &amp; List, 2011)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Levitt, S. D., &amp; List, J. A. (2011). Was there really a Hawthorne effect at the Hawthorne plant? An analysis of the original illumination experiments. <em>American Economic Journal: Applied Economics, 3</em>(1), 224–238.</span></span>? The plan was straightforward. Change the lighting, measure the output, and find the sweet spot.</p>
+
+      <p>However, the results they gathered made no sense. When the researchers turned the lights up, productivity went up. When they turned the lights up even more, productivity went up again. Then they turned the lights down, and productivity still went up. In one version of the study, two women assembling parts kept up their output even after the light was dimmed so much it was like working outside at night <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Roethlisberger &amp; Dickson, 1939)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Roethlisberger, F. J., &amp; Dickson, W. J. (1939). <em>Management and the worker</em>. Harvard University Press.</span></span>.</p>
+
+      <p>Puzzled, the company kept experimenting and brought in researchers from Harvard, including Elton Mayo, who helped run and interpret a series of studies at the plant. In the most famous of these, a small group of women who assembled electrical relays was moved into a separate test room so their output could be tracked precisely. The researchers then tinkered with their working conditions. They added rest breaks, took them away, made the breaks longer, made them shorter, and changed the length of the workday. Longer breaks, shorter breaks, more breaks, fewer breaks: output kept climbing no matter what they did <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Mayo, 1933; Roethlisberger &amp; Dickson, 1939)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>References</strong>Mayo, E. (1933). <em>The human problems of an industrial civilization</em>. Harvard University Press. | Roethlisberger, F. J., &amp; Dickson, W. J. (1939). <em>Management and the worker</em>. Harvard University Press.</span></span>. What could explain these contradictory results?</p>
+
+      <p>Mayo concluded that the physical changes weren't driving the results at all. The workers knew they were being studied. They were getting special attention, they believed the researchers were trying to improve their working conditions, and that <em>attention</em> pushed their output up <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Mayo, 1933)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Mayo, E. (1933). <em>The human problems of an industrial civilization</em>. Harvard University Press.</span></span>. This became known as the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Hawthorne effect<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Hawthorne effect</strong>A change in behavior that happens simply because people know they are being observed.<a class="glossary-link" href="#term-hawthorne-effect" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, which is when people's behavior changes simply because they know they're being observed <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Landsberger, 1958)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Landsberger, H. A. (1958). <em>Hawthorne revisited: Management and the worker, its critics, and developments in human relations in industry</em>. Cornell University.</span></span>.</p>
+
+      <p>This effect doesn't always push productivity up, though. In another Hawthorne study, researchers observed a group of men who wired telephone switching equipment. These workers suspected that if they looked too productive, management would simply raise their quotas. When they were being watched, they deliberately slowed down their work. The group directly pressured anyone who worked too fast, calling them a "rate-buster" <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Roethlisberger &amp; Dickson, 1939)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Roethlisberger, F. J., &amp; Dickson, W. J. (1939). <em>Management and the worker</em>. Harvard University Press.</span></span>. Being measured changed their behavior too, but in the opposite direction.</p>
+
+      <figure class="textbook-figure">
+        <img src="img/hawthorne-relay-room.webp" alt="Sepia ink-and-wash illustration of five women in 1920s dresses assembling telephone relays at a long workbench in a factory test room, while a man in a suit watches and takes notes on a clipboard.">
+        <figcaption><strong>Figure 1.2.</strong> These women became some of the most famous research participants in history. Their reward? Decades of psychology students arguing about why they worked so hard.</figcaption>
+      </figure>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 6">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">In one Hawthorne study, men who wired telephone equipment slowed down on purpose when they were being watched and pressured anyone who worked too fast, calling them a "rate-buster." What does this show?</p>
+        <div class="mcq-options" id="q6">
+        <div class="answer-option" onclick="selectMCQ(this,'q6')" role="button" tabindex="0"><span class="answer-letter">A</span><span>The Hawthorne effect only happens with women</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q6')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Better lighting lowers productivity</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q6')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Workers always produce more when they get special attention</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q6')" role="button" tabindex="0"><span class="answer-letter">D</span><span>Being observed can change behavior in either direction, not just upward</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q6','D','The men feared that looking too productive would lead management to raise their quotas, so being watched pushed their output down. The Hawthorne effect is any change in behavior caused by knowing you are being observed, and it does not always raise productivity.')">Submit</button>
+        <div class="explanation-box" id="q6-exp"></div>
+      </div>
+    </section>
+    <section id="s3-goodhart">
+      <h2>Goodhart's Law: When a Measure Becomes a Target</h2>
+
+      <p>Watching people changes their behavior. Something even more dramatic happens when you reward or punish them based on what you measure.</p>
+
+      <p>Remember my ticket-time screen at the beginning of the chapter? It started as a reasonable idea: Record how much time it takes customers to get their food and make sure orders are filled within five minutes. But as soon as our names showed up on a weekly report, the goal changed. We stopped trying to make food faster and started trying to make the numbers <em>look</em> faster. Those are two very different jobs, and tapping a button early is a lot easier than making food faster.</p>
+
+      <p>Examples like this turn up in businesses everywhere. The pattern was arguably first spotted in 1975, when British economist Charles Goodhart noticed that whenever the government picked an economic statistic and started using it as a target, that statistic stopped behaving the way it used to <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Goodhart, 1975)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Goodhart, C. A. E. (1975). Problems of monetary management: The U.K. experience. In <em>Papers in monetary economics</em> (Vol. 1). Reserve Bank of Australia.</span></span>. Anthropologist Marilyn Strathern later boiled the idea down to a single line: "When a measure becomes a target, it ceases to be a good measure" <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Strathern, 1997, p. 308)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Strathern, M. (1997). "Improving ratings": Audit in the British university system. <em>European Review, 5</em>(3), 305–321.</span></span>. This principle is now known as <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Goodhart's law<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Goodhart's law</strong>The principle that once a measure is used as a target, people change their behavior to hit the number, so the number stops reflecting what it was supposed to measure.<a class="glossary-link" href="#term-goodharts-law" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>. Put enough pressure on a number, and people will find a way to move the number without changing the behavior you care about.</p>
+
+      <p>Some of the best examples come from history. In 1902, the French colonial government in Hanoi, in what is now Vietnam, was battling a plague of rats in the city's new sewer system. Officials offered residents a bounty of one cent per rat. To collect, you didn't have to bring in the whole dead rat. You just had to turn in the tail. Soon, people around Hanoi began noticing rats running around with no tails. Rat catchers had figured out that a live, tailless rat could keep breeding and produce more tails in the future. Health inspectors later found people on the outskirts of the city raising rats on purpose <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Vann, 2003)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Vann, M. G. (2003). Of rats, rice, and race: The Great Hanoi Rat Massacre, an episode in French colonial history. <em>French Colonial History, 4</em>, 191–203.</span></span>. The city was measuring tails, so city officials got tails. They did not get fewer rats, and the program was eventually cancelled.</p>
+
+      <p>More recently, the bank Wells Fargo put on an extremely costly display of Goodhart's law. In the 2010s, the bank pushed an internal goal to increase the number of financial products it sold to each customer <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Pilcher, 2016)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Pilcher, J. (2016, September 12). Wells Fargo bank axes 5,300 employees in massive cross-selling scam. <em>The Financial Brand</em>. https://thefinancialbrand.com/news/bank-cross-selling/wells-fargo-bank-cross-selling-60947</span></span>. Managers put heavy pressure on branch employees to sign customers up for new accounts and credit cards. Sign-ups boomed. Between 2011 and 2015, employees opened roughly 1.5 million deposit accounts and submitted about 565,000 credit card applications! However, it turned out that many of these accounts were opened without the customers' knowledge <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Consumer Financial Protection Bureau [CFPB], 2016)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Consumer Financial Protection Bureau. (2016, September 8). <em>Consumer Financial Protection Bureau fines Wells Fargo $100 million for widespread illegal practice of secretly opening unauthorized accounts</em> [Press release]. https://www.consumerfinance.gov/about-us/newsroom/consumer-financial-protection-bureau-fines-wells-fargo-100-million-widespread-illegal-practice-secretly-opening-unauthorized-accounts/</span></span>. Some employees even changed customers' contact information so they wouldn't find out about the new accounts in their names <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(U.S. Department of Justice, 2020)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>U.S. Department of Justice. (2020, February 21). <em>Wells Fargo agrees to pay $3 billion to resolve criminal and civil investigations into sales practices involving the opening of millions of accounts without customer authorization</em> [Press release]. https://www.justice.gov/archives/opa/pr/wells-fargo-agrees-pay-3-billion-resolve-criminal-and-civil-investigations-sales-practices</span></span>. Federal regulators eventually caught on, and the bank had to pay more than $3 billion in fines and settlements.</p>
+
+      <p>You've probably been on the receiving end of Goodhart's law as a customer, too. Many fast-food chains time their drive-thrus with sensors that track how long each car spends in line, and stores get judged on those times. The next time an employee asks you to "pull forward and we'll bring it right out," there's a decent chance they're moving your car out of the sensor's view to stop the clock <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Wilson, 2023)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Wilson, M. (2023, August 30). Here's why fast food employees really ask you to pull forward while waiting. <em>Mashed</em>. https://www.mashed.com/1378243/why-fast-food-employees-ask-pull-forward/</span></span>. Your food isn't arriving any faster. The timer just stopped counting you.</p>
+
+      <figure class="textbook-figure">
+        <img src="img/hanoi-rat-bounty.webp" alt="Cartoon of a smug rat with a bandaged stub instead of a tail strolling down a street in colonial Hanoi past a poster that reads 1 cent per rat tail.">
+        <figcaption><strong>Figure 1.3.</strong> The city of Hanoi wanted fewer rats. It measured rat tails. Guess which one it got.</figcaption>
+      </figure>
+
+      <p>Does Goodhart's law mean we should stop measuring things? Not at all. Without measurement, we're back to the manager's "really good feeling.". The answer is to measure smarter. I/O psychologists use a few rules of thumb:</p>
+
+      <ul>
+        <li><strong>Use more than one measure.</strong> It's much harder to game five numbers at once than one. Social scientists have recommended exactly this for decades, arguing for several different indicators instead of a single one <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Campbell, 1979)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Campbell, D. T. (1979). Assessing the impact of planned social change. <em>Evaluation and Program Planning, 2</em>(1), 67–90.</span></span>.</li>
+        <li><strong>Measure what you actually care about, even if it's harder.</strong> Ticket times are easy to count. Whether customers got hot, correct food quickly is harder to measure, and much more useful.</li>
+        <li><strong>Watch for weird side effects.</strong> If a number suddenly gets amazing, celebrate for a moment, and then find out how it got amazing.</li>
+        <li><strong>Involve the people being measured.</strong> Employees usually know exactly how a metric can be gamed, because they're the ones who would game it. Ask them before you roll it out.</li>
+      </ul>
+
+      <div class="question-block" role="region" aria-label="Practice question 7">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">A call center starts ranking employees by how short their calls are. Within a month, average call time drops sharply, but complaints about unsolved problems double. Which principle best explains what happened?</p>
+        <div class="mcq-options" id="q7">
+        <div class="answer-option" onclick="selectMCQ(this,'q7')" role="button" tabindex="0"><span class="answer-letter">A</span><span>The Hawthorne effect</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q7')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Scientific management</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q7')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Goodhart's law</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q7')" role="button" tabindex="0"><span class="answer-letter">D</span><span>The human relations movement</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q7','C','Once call length became a target, employees found a way to move the number (ending calls quickly) without improving what the company cared about (solving customers\' problems). When a measure becomes a target, it stops being a good measure.')">Submit</button>
+        <div class="explanation-box" id="q7-exp"></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ─── SECTION 4: I/O PSYCHOLOGY IN ACTION ─── -->
+  <section id="section4">
+    <h1><span class="section-num">1.4</span> I/O Psychology in Action</h1>
+
+    <section id="s4-process">
+      <h2>How an I/O Psychologist Fixes a Problem</h2>
+
+      <p>When an organization calls an I/O psychologist for help, the details change from project to project, but most projects follow the same five steps. Take Grounds for Concern, a (fictional) coffee shop on a college campus, staffed almost entirely by student baristas. Its baristas keep quitting. The manager is exhausted from constantly hiring and training new people, and she's convinced the answer is to stop hiring students. Before she does that, she calls in an I/O psychologist.</p>
+
+      <p><strong>Step 1: Identify the problem.</strong> This sounds obvious, but it's where a lot of projects go wrong. "People keep quitting" is a symptom. The real question is why they're quitting. How many baristas left last semester? When did they leave? Were they new hires or veterans? A well-defined problem might look like this: "Over the past year, about half of our baristas quit within their first semester, and most of them left in the middle of the term."</p>
+
+      <p><strong>Step 2: Collect data.</strong> The I/O psychologist pulls the shop's turnover and scheduling records, interviews current baristas, and tries to reach baristas who already quit. She surveys them anonymously, so baristas are more willing to answer questions honestly.</p>
+
+      <p>Let's say the data point somewhere unexpected. What comes up, over and over, is the schedule. Shifts are posted on Sunday night for the week starting Monday, so students can't plan around exams, and most of the quitting happens right around midterms. The baristas actually like the job. What they hate is finding out on Sunday night that they're closing the night before their organic chemistry exam. That finding fits a large body of research on retail and food service workers, which links last-minute, unpredictable schedules to poor sleep, psychological distress, and burnout <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Schneider &amp; Harknett, 2019)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Schneider, D., &amp; Harknett, K. (2019). Consequences of routine work-schedule instability for worker health and well-being. <em>American Sociological Review, 84</em>(1), 82–114.</span></span>.</p>
+
+      <p><strong>Step 3: Develop solutions.</strong> Now the I/O psychologist works with the manager (and, ideally, the baristas themselves) to brainstorm fixes that target the actual problem. Maybe the shop posts schedules two weeks in advance, uses a shift-swapping app, and lets students block off their exam days at the start of each semester. Each solution needs an <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">implementation plan<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Implementation plan</strong>The part of a proposed solution that spells out the steps, who is responsible for each one, and how its success will be measured.<a class="glossary-link" href="#term-implementation-plan" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, which spells out the steps, who is responsible for each one, and how everyone will know whether it worked.</p>
+
+      <p><strong>Step 4: Implement and collect more data.</strong> Here's where the scientist side of the scientist-practitioner model shows up. The I/O psychologist rolls out the new scheduling system at one location first while a similar location keeps the old system, so there's something to compare against. It's the same logic scientists use when they compare an experimental group with a "control group." Then the data collection starts all over again. During the next semester, was turnover lower at the shop with the new schedule? Did anything unexpected happen, like baristas gaming the shift-swap app?</p>
+
+      <p><strong>Step 5: Present to the company.</strong> Finally, the I/O psychologist reports back and presents her findings to the company owners. Good I/O psychologists are scientists, but they also have to be good storytellers. If the new schedule really worked, the I/O psychologist will need to convince the owners that it's worth rolling out across all of their shops.</p>
+
+      <figure class="textbook-figure">
+        <img src="img/five-step-process.webp" alt="Flowchart of five steps: identify the problem, collect data, develop solutions with an implementation plan, implement and collect more data, and present to the company, with an arrow looping from the last step back to the first.">
+        <figcaption><strong>Figure 1.4.</strong> The process rarely ends at Step 5. The new data usually reveal the next problem, and the loop starts over.</figcaption>
+      </figure>
+
+      <p>In 2022, 61 companies across the UK used this approach to answer a simple question: Do people need to work a five-day week to be as productive as possible? For six months, about 2,900 employees worked 20% fewer hours for the same pay, and most of their employers still expected the same amount of work to get done <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Lewis et al., 2023)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Lewis, K., Stronge, W., Kellam, J., Kikuchi, L., Schor, J., Fan, W., Kelly, O., Gu, G., Frayne, D., Burchell, B., Bridson Hubbard, N., White, J., Kamarāde, D., &amp; Mullens, F. (2023). <em>The results are in: The UK's four-day week pilot</em>. Autonomy. https://autonomy.work/portfolio/uk4dwpilotresults/</span></span>. Researchers combined company records, employee surveys, and interviews, and checked in at the beginning, middle, and end of the trial. The results were striking. Burnout dropped for 71% of employees, sick days fell by about two-thirds, and revenue held steady even though work hours were cut. When the six months were up, 56 of the 61 companies chose to keep the four-day week. A year later, 54 of them were still using it <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Autonomy, 2024)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Autonomy. (2024). <em>Making it stick: The UK four-day week pilot one year on</em>. https://autonomy.work/2024/02/21/make-it-stick/</span></span>, and many other companies have since followed suit. That's the scientist-practitioner model at work: Ask a clear question, measure carefully, and let the data make the case.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 8">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">In the Grounds for Concern example, the I/O psychologist rolls out the new scheduling system at one coffee shop while a similar shop keeps the old system. Why?</p>
+        <div class="mcq-options" id="q8">
+        <div class="answer-option" onclick="selectMCQ(this,'q8')" role="button" tabindex="0"><span class="answer-letter">A</span><span>To save money by changing only one shop</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q8')" role="button" tabindex="0"><span class="answer-letter">B</span><span>To create a comparison, like a control group, so she can tell whether the new schedule made a difference</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q8')" role="button" tabindex="0"><span class="answer-letter">C</span><span>To reward the baristas at the first shop</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q8')" role="button" tabindex="0"><span class="answer-letter">D</span><span>Because federal law requires companies to test changes at one location first</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q8','B','In Step 4, comparing a shop with the new system to a similar shop with the old one works like an experimental group and a control group, so a drop in turnover can be credited to the new schedule.')">Submit</button>
+        <div class="explanation-box" id="q8-exp"></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ─── SECTION 5: A BRIEF HISTORY OF I/O PSYCHOLOGY ─── -->
+  <section id="section5">
+    <h1><span class="section-num">1.5</span> A Brief History of I/O Psychology</h1>
+
+    <p>I/O psychology has only been around for a little over a century. In that time, it has gone from a handful of professors studying advertising to a field that shapes how millions of people are hired, trained, and supported at work.</p>
+
+    <section id="s5-taylor">
+      <h2>The Beginning: Stopwatches and Scientific Management</h2>
+
+      <p>Nobody agrees on exactly when I/O psychology was born, but one of its early founders was Frederick W. Taylor. Taylor believed there was "one best way" to do any job, and that science could find it. He broke jobs down into tiny movements, timed each one with a stopwatch, and redesigned the work to eliminate wasted motion, an approach called <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">time-and-motion studies<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Time-and-motion studies</strong>Procedures that break work tasks into simple movements and time each one to develop a more efficient way of doing the task.<a class="glossary-link" href="#term-time-and-motion-studies" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>. His most famous example involved workers at Bethlehem Steel who loaded heavy bars of iron onto railroad cars. Taylor claimed that by redesigning the work and the rest breaks, he raised the amount each man loaded from about 12.5 tons a day to about 47 tons <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Taylor, 1911)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Taylor, F. W. (1911). <em>The principles of scientific management</em>. Harper &amp; Brothers.</span></span>. Decades later, historians digging through Taylor's own records concluded that his famous iron-loading story had been heavily embellished <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Wrege &amp; Perroni, 1974)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Wrege, C. D., &amp; Perroni, A. G. (1974). Taylor's pig-tale: A historical analysis of Frederick W. Taylor's pig-iron experiments. <em>Academy of Management Journal, 17</em>(1), 6–27.</span></span>. Even so, his work sparked the idea that science and careful measurement could be used to improve worker productivity.</p>
+
+      <p>This grew into a new field called <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">scientific management<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Scientific management</strong>A method, begun by Frederick Taylor, of using scientific principles to improve the efficiency and productivity of jobs.<a class="glossary-link" href="#term-scientific-management" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, which included choosing workers based on their abilities and giving them the right tools to complete jobs as efficiently as possible. Time-and-motion procedures produced enormous gains in productivity in jobs like bricklaying and concrete manufacturing <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Gilbreth, 1911; Lowry et al., 1940)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>References</strong>Gilbreth, F. B. (1911). <em>Motion study: A method for increasing the efficiency of the workman</em>. D. Van Nostrand. | Lowry, S. M., Maynard, H. B., &amp; Stegemerten, G. J. (Eds.). (1940). <em>Time and motion study and formulas for wage incentives</em> (3rd ed.). McGraw-Hill.</span></span>. But the approach had a big blind spot. It treated workers a lot like parts in a machine. That worked fine for simple, physical jobs, but there is probably no single "best way" to write software, design an ad campaign, or manage a company. Today, I/O psychology looks beyond basic efficiency to how work affects the people doing it.</p>
+
+    </section>
+    <section id="s5-wwi">
+      <h2>World War I: Testing a Million Recruits</h2>
+
+      <p>When the United States entered World War I in 1917, the Army had a massive problem. It needed to sort huge numbers of new recruits into jobs extremely quickly. Robert Yerkes, then president of the American Psychological Association, led a group of psychologists to create intelligence tests designed to do just that. The <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Army Alpha<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Army Alpha</strong>A written intelligence test developed during World War I and used by the Army to place recruits who could read.<a class="glossary-link" href="#term-army-alpha" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> was a written intelligence test for recruits who could read, and the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Army Beta<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Army Beta</strong>A picture-based intelligence test developed during World War I for recruits who could not read or did not speak English well.<a class="glossary-link" href="#term-army-beta" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> was a picture-based test for recruits who couldn't read or didn't speak English well. By the end of the war, more than 1.7 million men had been tested <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Yerkes, 1921)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Yerkes, R. M. (Ed.). (1921). <em>Psychological examining in the United States Army</em> (Memoirs of the National Academy of Sciences, Vol. 15). U.S. Government Printing Office.</span></span>. It was the first mass testing program in history, and it set the stage for the employee testing that is still a big part of I/O psychology today.</p>
+
+      <p>After the war, industrial psychology took off as companies and government agencies began using tests to make hiring decisions. Even famous inventor Thomas Edison got in on the act. In 1921, he gave job applicants a general-knowledge questionnaire of about 150 questions, and fewer than 1 in 10 passed. When the newspapers got hold of the questions, Edison's test set off a national quiz craze <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Dennis, 1984)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Dennis, P. M. (1984). The Edison questionnaire. <em>Journal of the History of the Behavioral Sciences, 20</em>(1), 23–37.</span></span>. Soon, other industrialists and business leaders were coming up with their own quizzes, and for a time, trying to answer these tricky questions became a national pastime. This led to popular quiz gameshows on the radio, which were the forbearers to later shows like <em>Jeopardy</em> and <em>Who Wants to Be a Millionaire</em>.</p>
+
+    </section>
+    <section id="s5-human-relations">
+      <h2>The 1930s: Hawthorne and the Human Relations Movement</h2>
+
+      <p>Taylor had treated people like machines that could be fine-tuned. However, the Hawthorne researchers concluded that people at work respond to attention, relationships, and how they're treated. Their findings gave rise to the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">human relations movement<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Human relations movement</strong>A movement, based on the Hawthorne studies, that emphasized social factors such as relationships and worker morale as drivers of work performance.<a class="glossary-link" href="#term-human-relations-movement" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, which emphasized social factors, like the relationships between workers and supervisors and "worker morale," as drivers of work performance <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Roethlisberger &amp; Dickson, 1939)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Roethlisberger, F. J., &amp; Dickson, W. J. (1939). <em>Management and the worker</em>. Harvard University Press.</span></span>. <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Mayo (1933)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Mayo, E. (1933). <em>The human problems of an industrial civilization</em>. Harvard University Press.</span></span> argued that workers stuck in boring, repetitive jobs would turn to the social side of work for satisfaction. If you've ever stayed at a mediocre job because you loved your coworkers, Mayo would say, "Told you so."</p>
+
+    </section>
+    <section id="s5-wwii">
+      <h2>World War II: Spy School</h2>
+
+      <p>World War II brought psychologists back into military testing on an even bigger scale. The Army created the Army General Classification Test, a pencil-and-paper test used to sort millions of recruits by how quickly they could learn military duties <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Harrell, 1992)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Harrell, T. W. (1992). Some history of the Army General Classification Test. <em>Journal of Applied Psychology, 77</em>(6), 875–878.</span></span>. The war's increasingly complicated machinery also pushed psychologists to study how people operate equipment. Pilots kept crashing planes because important controls looked nearly identical, while their layout changed from one model of plane to the next. Fixing those designs helped launch human factors psychology <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Meister, 1999)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Meister, D. (1999). <em>The history of human factors and ergonomics</em>. Lawrence Erlbaum.</span></span>.</p>
+
+      <p>The most dramatic testing, though, happened at the Office of Strategic Services (OSS), the forerunner of today's CIA. Psychologists helped the OSS pick spies, and they did it by putting candidates through deliberately stressful situations, often imitating what a spy might go through on the job. In one test, candidates had to pretend that they'd just been caught going through secret government files, and they were given 12 minutes to come up with a convincing cover story. Then they walked into a dark room, were blinded by a spotlight, and were grilled by interrogators who tried to "break" them. At the end, the interrogators announced that the candidate had failed, simply to see how they would handle the bad news <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(OSS Assessment Staff, 1948)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>OSS Assessment Staff. (1948). <em>Assessment of men: Selection of personnel for the Office of Strategic Services</em>. Rinehart.</span></span>. These techniques helped give birth to the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">assessment center<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Assessment center</strong>A selection method in which job candidates complete a series of live exercises that simulate the job while trained observers rate their performance.<a class="glossary-link" href="#term-assessment-center" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, in which job candidates prove their skills in live, "in vivo" simulations of the job while trained observers rate how they do <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Thornton &amp; Byham, 1982)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Thornton, G. C., III, &amp; Byham, W. C. (1982). <em>Assessment centers and managerial performance</em>. Academic Press.</span></span>.</p>
+
+      <p>I/O psychology really blossomed after World War II. The defense industry of the Cold War years fueled the growth of engineering psychology, while social psychologists and sociologists began studying work organizations in depth. The profession organized, too. A division for industrial and business psychology formed within the American Psychological Association in 1945 with 130 members. In 1982, it became the Society for Industrial and Organizational Psychology (SIOP; <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Vinchur &amp; Koppes, 2011)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Vinchur, A. J., &amp; Koppes, L. L. (2011). A historical survey of research and practice in industrial and organizational psychology. In S. Zedeck (Ed.), <em>APA handbook of industrial and organizational psychology</em> (Vol. 1, pp. 3–36). American Psychological Association.</span></span>.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 9">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">A police department picks sergeants by having candidates handle a simulated crisis call while trained officers watch and rate them. This approach traces back most directly to which part of I/O history?</p>
+        <div class="mcq-options" id="q9">
+        <div class="answer-option" onclick="selectMCQ(this,'q9')" role="button" tabindex="0"><span class="answer-letter">A</span><span>The OSS methods for selecting spies in World War II</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q9')" role="button" tabindex="0"><span class="answer-letter">B</span><span>The Army Alpha and Army Beta tests of World War I</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q9')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Taylor's time-and-motion studies</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q9')" role="button" tabindex="0"><span class="answer-letter">D</span><span>The Hawthorne lighting studies</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q9','A','The OSS put spy candidates through stressful, realistic simulations while observers rated them. These techniques helped give birth to the assessment center, where candidates show their skills in live simulations of the job.')">Submit</button>
+        <div class="explanation-box" id="q9-exp"></div>
+      </div>
+    </section>
+    <section id="s5-civil-rights">
+      <h2>Civil Rights Changes Everything</h2>
+
+      <p>Then came a law that changed I/O psychology as much as both world wars. <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Title VII<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Title VII</strong>The section of the Civil Rights Act of 1964 that bans employment discrimination based on race, color, religion, sex, or national origin.<a class="glossary-link" href="#term-title-vii" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> of the Civil Rights Act of 1964 made it illegal for employers to discriminate based on race, color, religion, sex, or national origin. Other federal laws added more protections, including the Equal Pay Act of 1963 (equal pay for equal work) and the Age Discrimination in Employment Act of 1967 (which protects workers age 40 and older). In a landmark 1971 decision, the Supreme Court ruled that if a hiring requirement screens out one group much more than another, the company has to show that the requirement is related to actual job performance <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(<em>Griggs v. Duke Power Co.</em>, 1971)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong><em>Griggs v. Duke Power Co.</em>, 401 U.S. 424 (1971).</span></span>. This was meant to keep companies from discriminating against certain groups, such as restricting Black employees to certain low-paying departments.</p>
+
+      <p>Suddenly, employers couldn't just use any test that seemed reasonable. They had to prove their tests measured skills that mattered for the job. The people who knew how to build and check that kind of measure were I/O psychologists. Federal agencies spelled out the rules in the <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Uniform Guidelines on Employee Selection Procedures (1978)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Uniform Guidelines on Employee Selection Procedures, 29 C.F.R. § 1607 (1978).</span></span>, and the "I" side of I/O has been heavily shaped by employment law ever since. When a test decides who gets a job, a bad measure is more than bad science. It can be illegal.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 10">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">A company requires warehouse applicants to pass a general-knowledge quiz. The quiz screens out one racial group much more often than others, and the company has never checked whether quiz scores relate to warehouse work. Under <em>Griggs v. Duke Power Co.</em> (1971), what must the company do?</p>
+        <div class="mcq-options" id="q10">
+        <div class="answer-option" onclick="selectMCQ(this,'q10')" role="button" tabindex="0"><span class="answer-letter">A</span><span>Nothing, because every applicant takes the same quiz</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q10')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Replace the quiz with an interview, because interviews are exempt</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q10')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Give the quiz only to applicants over age 40</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q10')" role="button" tabindex="0"><span class="answer-letter">D</span><span>Show that the quiz is related to actual job performance</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q10','D','Griggs ruled that when a hiring requirement screens out one group much more than another, the employer has to show the requirement is related to actual job performance. That ruling made careful measurement central to I/O psychology.')">Submit</button>
+        <div class="explanation-box" id="q10-exp"></div>
+      </div>
+    </section>
+    <section id="s5-decades">
+      <h2>Decade by Decade</h2>
+
+      <ul>
+        <li><strong>The 1970s:</strong> Research exploded on job satisfaction and motivation. B. F. Skinner's book <em>Beyond Freedom and Dignity</em> <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(1971)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Skinner, B. F. (1971). <em>Beyond freedom and dignity</em>. Knopf.</span></span> helped popularize behavior modification, which involves rewarding the behavior you want to see more of. Psychologists were soon finding that simple changes in reinforcement, such as giving workers daily feedback and praise, led to substantial gains in productivity. A review of two decades of these workplace studies found that they raised performance by an average of 17% <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Stajkovic &amp; Luthans, 1997)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Stajkovic, A. D., &amp; Luthans, F. (1997). A meta-analysis of the effects of organizational behavior modification on task performance, 1975–95. <em>Academy of Management Journal, 40</em>(5), 1122–1149.</span></span>.</li>
+        <li><strong>The 1980s and 1990s:</strong> The cognitive revolution in psychology led I/O researchers to study the thought processes behind workplace decisions, such as how managers evaluate employees <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Landy &amp; Farr, 1980)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Landy, F. J., &amp; Farr, J. L. (1980). Performance rating. <em>Psychological Bulletin, 87</em>(1), 72–107.</span></span>. Others studied how work stress spills into family life <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Greenhaus &amp; Beutell, 1985)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Greenhaus, J. H., &amp; Beutell, N. J. (1985). Sources of conflict between work and family roles. <em>Academy of Management Review, 10</em>(1), 76–88.</span></span>. A wave of large-scale research summaries confirmed which hiring tools actually predict job performance, with cognitive ability tests, structured interviews, and conscientiousness near the top of the list <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Barrick &amp; Mount, 1991; Schmidt &amp; Hunter, 1998)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>References</strong>Barrick, M. R., &amp; Mount, M. K. (1991). The Big Five personality dimensions and job performance: A meta-analysis. <em>Personnel Psychology, 44</em>(1), 1–26. | Schmidt, F. L., &amp; Hunter, J. E. (1998). The validity and utility of selection methods in personnel psychology: Practical and theoretical implications of 85 years of research findings. <em>Psychological Bulletin, 124</em>(2), 262–274.</span></span>. All of these findings will be discussed in more detail within future chapters.</li>
+        <li><strong>The 2000s:</strong> Technology took over. Companies began recruiting and testing applicants online. This raised new questions, like how to tell whether the applicant taking an unproctored test at home is the same one who will show up for the job <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Tippins et al., 2006)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Tippins, N. T., Beaty, J., Drasgow, F., Gibson, W. M., Pearlman, K., Segall, D. O., &amp; Shepherd, W. (2006). Unproctored internet testing in employment settings. <em>Personnel Psychology, 59</em>(1), 189–225.</span></span>. Training moved to e-learning, and meetings moved from conference rooms to screens.</li>
+        <li><strong>The 2020s:</strong> The COVID-19 pandemic turned the whole workforce into one giant experiment. Before 2020, only about 5% to 7% of paid workdays in the United States were worked from home. During the spring 2020 lockdowns, that share shot up to about 60% <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Barrero et al., 2023)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Barrero, J. M., Bloom, N., &amp; Davis, S. J. (2023). The evolution of work from home. <em>Journal of Economic Perspectives, 37</em>(4), 23–50.</span></span>. I/O psychologists suddenly had to answer questions nobody had faced at this scale: How do you build trust on a team that never meets in person? How do you fairly evaluate someone you only see on a screen? And who gets to work from home in the first place? Most workers said they wanted to keep working from home, but highly educated, higher-paid workers had far more chances to actually do it.</li>
+        <li><strong>And beyond:</strong> Artificial intelligence (AI) is now moving into the hiring process. Companies use algorithms to screen résumés, score video interviews, and rank applicants. SIOP argued that AI-based hiring tools should face the same scrutiny and meet the same standards as traditional employment tests. In practice, that means the scores should be related to the job, consistent, fair and unbiased, and accurate at predicting future performance <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(SIOP, 2023)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Society for Industrial and Organizational Psychology. (2023). <em>Considerations and recommendations for the validation and use of AI-based assessments for employee selection</em>. https://www.siop.org/Portals/84/SIOP-AI%20Guidelines-Final-010323.pdf</span></span>. Lawmakers started paying attention too. Starting July 5, 2023, New York City required employers to have any automated hiring tool independently audited for bias within the year before using it, one of the first laws written specifically to regulate AI in hiring <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(New York City Department of Consumer and Worker Protection [DCWP], 2023)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>New York City Department of Consumer and Worker Protection. (2023). <em>Automated employment decision tools (AEDT)</em>. Retrieved December 16, 2026, from https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page</span></span>. In a way, it's the 1960s all over again: new technology brings back the old question of whether hiring practices treat people fairly.</li>
+      </ul>
+      <figure class="textbook-figure">
+        <img src="img/io-timeline.webp" alt="Horizontal timeline titled A Century of I/O Psychology, with 13 milestones from Taylor's Principles of Scientific Management in 1911 to New York City's AI hiring law in 2023.">
+        <figcaption><strong>Figure 1.5.</strong> More than a century of I/O psychology on one line. Notice how many of the turning points came from wars and courtrooms.</figcaption>
+      </figure>
+
+    </section>
+  </section>
+
+  <!-- ─── SECTION 6: CONCLUSION: BACK TO YOUR BEST JOB ─── -->
+  <section id="section6">
+    <h1><span class="section-num">1.6</span> Conclusion: Back to Your Best Job</h1>
+
+    <p>Recall, once again, the best job you've ever had. Chances are, the things that made it great are things I/O psychologists study. A manager who treated you fairly. A schedule that worked with you instead of against you. A work environment that helped you feel productive and appreciated. None of that happened by accident. These came from deliberate decisions, many of them decades in the making. I/O psychology has played an outsized role in shaping those decisions, and it will keep doing so in the future.</p>
+
+  </section>
+
+  <!-- ─── STUDY GUIDE ─── -->
+  <section class="study-guide-section" id="study-guide">
+    <h2 class="study-guide-title">Study Guide</h2>
+    <p class="study-guide-intro">After reading this chapter, you should be able to answer each of the questions below. Use your own words where possible, and support your answers with examples from the chapter.</p>
+
+    <h3><span class="section-num">1.1</span> What Is I/O Psychology?</h3>
+    <ol class="study-guide-list">
+      <li>In your own words, define industrial/organizational psychology. How does the field address both the "worst job" and the "best job" questions from the start of this chapter?</li>
+      <li>What is the difference between industrial psychology and organizational psychology? Give one example of a workplace problem that each side would study.</li>
+      <li>How is an I/O psychologist's typical day different from an HR manager's? How are I/O psychologists different from business managers and therapists?</li>
+    </ol>
+
+    <h3><span class="section-num">1.2</span> The Scientist-Practitioner Model</h3>
+    <ol class="study-guide-list" start="4">
+      <li>Describe the scientist-practitioner model. Why do most I/O psychologists believe the best practitioners stay grounded in research?</li>
+      <li>What is the research-practice gap, and what are two reasons it exists?</li>
+    </ol>
+
+    <h3><span class="section-num">1.3</span> The Hardest Part of I/O: Measurement</h3>
+    <ol class="study-guide-list" start="6">
+      <li>Using Target's "10-4" program as an example, explain two reasons it is hard to measure behavior at work.</li>
+      <li>Describe the Hawthorne studies and the Hawthorne effect. How did the telephone wirers show that being observed doesn't always push productivity up?</li>
+      <li>What is Goodhart's law? Using the Wells Fargo case or the Hanoi rat bounty, explain how a measure that becomes a target can stop measuring what it was meant to measure. Then describe two strategies I/O psychologists use to avoid this problem.</li>
+    </ol>
+
+    <h3><span class="section-num">1.4</span> I/O Psychology in Action</h3>
+    <ol class="study-guide-list" start="9">
+      <li>List the five steps an I/O psychologist follows when solving a workplace problem. In the Grounds for Concern example, why did the I/O psychologist collect data before the manager stopped hiring students, and what did the data reveal?</li>
+    </ol>
+
+    <h3><span class="section-num">1.5</span> A Brief History of I/O Psychology</h3>
+    <ol class="study-guide-list" start="10">
+      <li>How did World War I, World War II, and the Civil Rights Act of 1964 each shape I/O psychology? Explain why <em>Griggs v. Duke Power Co.</em> (1971) made measurement so important to the field.</li>
+    </ol>
+  </section>
+
+  <!-- ─── KEY TERMS ─── -->
+  <section class="glossary-section" id="glossary">
+    <h2 class="glossary-title">Key Terms</h2>
+    <dl class="glossary-list">
+      <div class="g-term"><dt id="term-army-alpha">Army Alpha</dt><dd>A written intelligence test developed during World War I and used by the Army to place recruits who could read.</dd></div>
+      <div class="g-term"><dt id="term-army-beta">Army Beta</dt><dd>A picture-based intelligence test developed during World War I for recruits who could not read or did not speak English well.</dd></div>
+      <div class="g-term"><dt id="term-assessment-center">Assessment center</dt><dd>A selection method in which job candidates complete a series of live exercises that simulate the job while trained observers rate their performance.</dd></div>
+      <div class="g-term"><dt id="term-goodharts-law">Goodhart's law</dt><dd>The principle that once a measure is used as a target, people change their behavior to hit the number, so the number stops reflecting what it was supposed to measure.</dd></div>
+      <div class="g-term"><dt id="term-hawthorne-effect">Hawthorne effect</dt><dd>A change in behavior that happens simply because people know they are being observed.</dd></div>
+      <div class="g-term"><dt id="term-human-factors">Human factors</dt><dd>A field, closely related to I/O psychology, that studies how people interact with machines, tools, and physical work environments; also called ergonomics.</dd></div>
+      <div class="g-term"><dt id="term-human-relations-movement">Human relations movement</dt><dd>A movement, based on the Hawthorne studies, that emphasized social factors such as relationships and worker morale as drivers of work performance.</dd></div>
+      <div class="g-term"><dt id="term-implementation-plan">Implementation plan</dt><dd>The part of a proposed solution that spells out the steps, who is responsible for each one, and how its success will be measured.</dd></div>
+      <div class="g-term"><dt id="term-industrial-psychology">Industrial psychology</dt><dd>The side of I/O psychology that focuses on personnel issues, such as analyzing jobs, selecting employees, training them, and evaluating their performance; also called personnel psychology.</dd></div>
+      <div class="g-term"><dt id="term-industrial-organizational-i-o-psychology">Industrial/organizational (I/O) psychology</dt><dd>The scientific study of human behavior in organizations and the workplace, along with the use of that science to improve work.</dd></div>
+      <div class="g-term"><dt id="term-organizational-psychology">Organizational psychology</dt><dd>The side of I/O psychology that focuses on psychological influences on behavior at work, such as motivation, job satisfaction, leadership, communication, and group processes.</dd></div>
+      <div class="g-term"><dt id="term-research-practice-gap">Research-practice gap</dt><dd>The distance between what research shows works and what organizations actually do.</dd></div>
+      <div class="g-term"><dt id="term-scientific-management">Scientific management</dt><dd>A method, begun by Frederick Taylor, of using scientific principles to improve the efficiency and productivity of jobs.</dd></div>
+      <div class="g-term"><dt id="term-scientist-practitioner-model">Scientist-practitioner model</dt><dd>A training approach in which I/O psychologists act as scientists when they conduct research and as practitioners when they work with organizations, using research to guide their practice.</dd></div>
+      <div class="g-term"><dt id="term-society-for-industrial-and-organizational-psychology-siop">Society for Industrial and Organizational Psychology (SIOP)</dt><dd>The main professional organization for I/O psychologists in the United States, originally formed as a division of the American Psychological Association in 1945.</dd></div>
+      <div class="g-term"><dt id="term-time-and-motion-studies">Time-and-motion studies</dt><dd>Procedures that break work tasks into simple movements and time each one to develop a more efficient way of doing the task.</dd></div>
+      <div class="g-term"><dt id="term-title-vii">Title VII</dt><dd>The section of the Civil Rights Act of 1964 that bans employment discrimination based on race, color, religion, sex, or national origin.</dd></div>
+    </dl>
+  </section>
+
+  <!-- ─── REFERENCES ─── -->
+  <section class="references-section" aria-label="References">
+    <h2 class="references-title">References</h2>
+    <ol class="references-list">
+      <li>American Psychological Association. (n.d.). <em>Industrial and organizational psychology</em>. Retrieved December 15, 2026, from https://www.apa.org/ed/graduate/specialize/industrial</li>
+      <li>Autonomy. (2024). <em>Making it stick: The UK four-day week pilot one year on</em>. https://autonomy.work/2024/02/21/make-it-stick/</li>
+      <li>Barrero, J. M., Bloom, N., &amp; Davis, S. J. (2023). The evolution of work from home. <em>Journal of Economic Perspectives, 37</em>(4), 23–50. https://doi.org/10.1257/jep.37.4.23</li>
+      <li>Barrick, M. R., &amp; Mount, M. K. (1991). The Big Five personality dimensions and job performance: A meta-analysis. <em>Personnel Psychology, 44</em>(1), 1–26. https://doi.org/10.1111/j.1744-6570.1991.tb00688.x</li>
+      <li>Bloomberg News. (2025, November 7). Target mandates worker smiles, friendliness to boost sales. <em>The Spokesman-Review</em>. https://www.spokesman.com/stories/2025/nov/07/target-mandates-worker-smiles-friendliness-to-boos/</li>
+      <li>Briner, R. B., &amp; Rousseau, D. M. (2011). Evidence-based I-O psychology: Not there yet. <em>Industrial and Organizational Psychology, 4</em>(1), 3–22.</li>
+      <li>Campbell, D. T. (1979). Assessing the impact of planned social change. <em>Evaluation and Program Planning, 2</em>(1), 67–90. https://doi.org/10.1016/0149-7189(79)90048-X</li>
+      <li>Campbell, J. P., &amp; Wilmot, M. P. (2018). The functioning of theory in industrial, work and organizational psychology (IWOP). In D. S. Ones, N. Anderson, C. Viswesvaran, &amp; H. K. Sinangil (Eds.), <em>The SAGE handbook of industrial, work and organizational psychology</em> (2nd ed., Vol. 1, pp. 3–38). SAGE.</li>
+      <li>Consumer Financial Protection Bureau. (2016, September 8). <em>Consumer Financial Protection Bureau fines Wells Fargo $100 million for widespread illegal practice of secretly opening unauthorized accounts</em> [Press release]. https://www.consumerfinance.gov/about-us/newsroom/consumer-financial-protection-bureau-fines-wells-fargo-100-million-widespread-illegal-practice-secretly-opening-unauthorized-accounts/</li>
+      <li>Dennis, P. M. (1984). The Edison questionnaire. <em>Journal of the History of the Behavioral Sciences, 20</em>(1), 23–37.</li>
+      <li>Duren, J. R. (2026, May 27). Target will soon grade its employees on how friendly they are with the customers. <em>The Independent</em>.</li>
+      <li>Gilbreth, F. B. (1911). <em>Motion study: A method for increasing the efficiency of the workman</em>. D. Van Nostrand.</li>
+      <li>Goodhart, C. A. E. (1975). Problems of monetary management: The U.K. experience. In <em>Papers in monetary economics</em> (Vol. 1). Reserve Bank of Australia.</li>
+      <li>Greenhaus, J. H., &amp; Beutell, N. J. (1985). Sources of conflict between work and family roles. <em>Academy of Management Review, 10</em>(1), 76–88.</li>
+      <li><em>Griggs v. Duke Power Co.</em>, 401 U.S. 424 (1971).</li>
+      <li>Harrell, T. W. (1992). Some history of the Army General Classification Test. <em>Journal of Applied Psychology, 77</em>(6), 875–878.</li>
+      <li>Judge, T. A., &amp; Watanabe, S. (1993). Another look at the job satisfaction–life satisfaction relationship. <em>Journal of Applied Psychology, 78</em>(6), 939–948.</li>
+      <li>Landsberger, H. A. (1958). <em>Hawthorne revisited: Management and the worker, its critics, and developments in human relations in industry</em>. Cornell University.</li>
+      <li>Landy, F. J., &amp; Farr, J. L. (1980). Performance rating. <em>Psychological Bulletin, 87</em>(1), 72–107.</li>
+      <li>Levitt, S. D., &amp; List, J. A. (2011). Was there really a Hawthorne effect at the Hawthorne plant? An analysis of the original illumination experiments. <em>American Economic Journal: Applied Economics, 3</em>(1), 224–238. https://doi.org/10.1257/app.3.1.224</li>
+      <li>Lewis, K., Stronge, W., Kellam, J., Kikuchi, L., Schor, J., Fan, W., Kelly, O., Gu, G., Frayne, D., Burchell, B., Bridson Hubbard, N., White, J., Kamarāde, D., &amp; Mullens, F. (2023). <em>The results are in: The UK's four-day week pilot</em>. Autonomy. https://autonomy.work/portfolio/uk4dwpilotresults/</li>
+      <li>Lowry, S. M., Maynard, H. B., &amp; Stegemerten, G. J. (Eds.). (1940). <em>Time and motion study and formulas for wage incentives</em> (3rd ed.). McGraw-Hill.</li>
+      <li>Mayo, E. (1933). <em>The human problems of an industrial civilization</em>. Harvard University Press.</li>
+      <li>Meister, D. (1999). <em>The history of human factors and ergonomics</em>. Lawrence Erlbaum.</li>
+      <li>New York City Department of Consumer and Worker Protection. (2023). <em>Automated employment decision tools (AEDT)</em>. Retrieved December 16, 2026, from https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page</li>
+      <li>OSS Assessment Staff. (1948). <em>Assessment of men: Selection of personnel for the Office of Strategic Services</em>. Rinehart.</li>
+      <li>Pilcher, J. (2016, September 12). Wells Fargo bank axes 5,300 employees in massive cross-selling scam. <em>The Financial Brand</em>. https://thefinancialbrand.com/news/bank-cross-selling/wells-fargo-bank-cross-selling-60947</li>
+      <li>Roethlisberger, F. J., &amp; Dickson, W. J. (1939). <em>Management and the worker</em>. Harvard University Press.</li>
+      <li>Rynes, S. L., Colbert, A. E., &amp; Brown, K. G. (2002). HR professionals' beliefs about effective human resource practices: Correspondence between research and practice. <em>Human Resource Management, 41</em>(2), 149–174. https://doi.org/10.1002/hrm.10029</li>
+      <li>Rynes, S. L., Giluk, T. L., &amp; Brown, K. G. (2007). The very separate worlds of academic and practitioner periodicals in human resource management: Implications for evidence-based management. <em>Academy of Management Journal, 50</em>(5), 987–1008.</li>
+      <li>Schmidt, F. L., &amp; Hunter, J. E. (1998). The validity and utility of selection methods in personnel psychology: Practical and theoretical implications of 85 years of research findings. <em>Psychological Bulletin, 124</em>(2), 262–274.</li>
+      <li>Schneider, D., &amp; Harknett, K. (2019). Consequences of routine work-schedule instability for worker health and well-being. <em>American Sociological Review, 84</em>(1), 82–114.</li>
+      <li>Skinner, B. F. (1971). <em>Beyond freedom and dignity</em>. Knopf.</li>
+      <li>Society for Industrial and Organizational Psychology. (n.d.). <em>SIOP mission, vision, and values</em>. Retrieved December 10, 2026, from https://www.siop.org/about-siop/siop-mission-vision-values/</li>
+      <li>Society for Industrial and Organizational Psychology. (2016). <em>Guidelines for education and training in industrial-organizational psychology</em>. https://www.siop.org/Portals/84/docs/SIOP_ET_Guidelines_2017.pdf</li>
+      <li>Society for Industrial and Organizational Psychology. (2023). <em>Considerations and recommendations for the validation and use of AI-based assessments for employee selection</em>. https://www.siop.org/Portals/84/SIOP-AI%20Guidelines-Final-010323.pdf</li>
+      <li>Stajkovic, A. D., &amp; Luthans, F. (1997). A meta-analysis of the effects of organizational behavior modification on task performance, 1975–95. <em>Academy of Management Journal, 40</em>(5), 1122–1149.</li>
+      <li>Strathern, M. (1997). "Improving ratings": Audit in the British university system. <em>European Review, 5</em>(3), 305–321.</li>
+      <li>Taylor, F. W. (1911). <em>The principles of scientific management</em>. Harper &amp; Brothers.</li>
+      <li>Thornton, G. C., III, &amp; Byham, W. C. (1982). <em>Assessment centers and managerial performance</em>. Academic Press.</li>
+      <li>Tippins, N. T., Beaty, J., Drasgow, F., Gibson, W. M., Pearlman, K., Segall, D. O., &amp; Shepherd, W. (2006). Unproctored internet testing in employment settings. <em>Personnel Psychology, 59</em>(1), 189–225.</li>
+      <li>Uniform Guidelines on Employee Selection Procedures, 29 C.F.R. § 1607 (1978).</li>
+      <li>U.S. Bureau of Labor Statistics. (2026, June 25). <em>American time use survey: 2025 results</em> [News release]. https://www.bls.gov/news.release/atus.nr0.htm</li>
+      <li>U.S. Department of Justice. (2020, February 21). <em>Wells Fargo agrees to pay $3 billion to resolve criminal and civil investigations into sales practices involving the opening of millions of accounts without customer authorization</em> [Press release]. https://www.justice.gov/archives/opa/pr/wells-fargo-agrees-pay-3-billion-resolve-criminal-and-civil-investigations-sales-practices</li>
+      <li>Vann, M. G. (2003). Of rats, rice, and race: The Great Hanoi Rat Massacre, an episode in French colonial history. <em>French Colonial History, 4</em>, 191–203. https://doi.org/10.1353/fch.2003.0027</li>
+      <li>Vinchur, A. J., &amp; Koppes, L. L. (2011). A historical survey of research and practice in industrial and organizational psychology. In S. Zedeck (Ed.), <em>APA handbook of industrial and organizational psychology</em> (Vol. 1, pp. 3–36). American Psychological Association.</li>
+      <li>Wilson, M. (2023, August 30). Here's why fast food employees really ask you to pull forward while waiting. <em>Mashed</em>. https://www.mashed.com/1378243/why-fast-food-employees-ask-pull-forward/</li>
+      <li>Wrege, C. D., &amp; Perroni, A. G. (1974). Taylor's pig-tale: A historical analysis of Frederick W. Taylor's pig-iron experiments. <em>Academy of Management Journal, 17</em>(1), 6–27.</li>
+      <li>Yerkes, R. M. (Ed.). (1921). <em>Psychological examining in the United States Army</em> (Memoirs of the National Academy of Sciences, Vol. 15). U.S. Government Printing Office.</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">
+      <img src="https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png" alt="Creative Commons BY-NC-SA 4.0" class="cc-badge">
+    </a>
+    <p class="cc-text"><strong>Industrial/Organizational Psychology</strong> by Dr. Ross Avilla is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Free to share and adapt for non-commercial purposes with attribution.</p>
+  </div>
+</footer>
+
+<script src="../assets/textbook.js"></script>
+</body>
+</html>

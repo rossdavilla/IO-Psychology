@@ -1,0 +1,17 @@
+# macOS system files
+.DS_Store
+**/.DS_Store
+
+# Microsoft Word lock/temp files
+~$*
+**/~$*
+
+# Claude Code local machine settings and local preview server config
+.claude/settings.local.json
+.claude/launch.json
+
+# Finder alias to the Google Drive writing folder (machine-specific, not portable)
+Writing Folder
+
+# Original (pre-optimization) images: preserved locally, kept out of the repo
+**/img/Original/
