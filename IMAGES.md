@@ -30,10 +30,10 @@ call-center cartoon (Figure 1.6) replaced a Dilbert strip printed with "Redistri
 in part prohibited." A real organization's **logo** may be shown to identify that organization; credit it as the
 organization's registered trademark (Figure 1.3, SIOP).
 
-**Image Credits.** Every chapter ends with an Image Credits section after the References, listing
-each figure and how it was made ("Created with ChatGPT.", "AI-generated illustration.", or a
-trademark or license credit). Captions stay free of credits. In the converter it is the `CREDITS`
-list, keyed by image file so figure numbers fill in automatically.
+**Image Credits.** Every chapter ends with an Image Credits section after the References. It opens
+with "All images within this textbook were created with ChatGPT unless stated otherwise." and lists
+only the exceptions, such as a trademark credit for a logo. Captions stay free of credits. In the
+converter these are `CREDITS_NOTE` and `CREDITS` (keyed by image file, so figure numbers fill in).
 
 
 ## 2. House style

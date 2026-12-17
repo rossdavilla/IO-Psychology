@@ -467,21 +467,15 @@ rf += [f"      <li>{ref_html(r)}</li>" for r in ref_lines]
 rf += ["    </ol>", "  </section>"]
 
 # Image credits (after References). Figure numbers follow page order, so list by file and look up numbers.
+# Images are ChatGPT-made unless listed here (Ross, Dec 17, 2026).
+CREDITS_NOTE = "All images within this textbook were created with ChatGPT unless stated otherwise."
 CREDITS = [
-    ("img/hero-banner.webp", "Chapter banner", "Created with ChatGPT."),
-    ("img/i-and-o.webp", None, "Created with ChatGPT."),
-    ("img/io-vs-hr.webp", None, "Created with ChatGPT from a design by Ross Avilla."),
-    ("img/siop-logo.webp", None, "Logo of the Society for Industrial and Organizational Psychology (SIOP), a registered trademark of SIOP; not covered by this book's CC license."),
-    ("img/target-greeting.webp", None, "Created with ChatGPT."),
-    ("img/hawthorne-relay-room.webp", None, "Created with ChatGPT."),
-    ("img/call-time-cartoon.webp", None, "Created with ChatGPT."),
-    ("img/hanoi-rat-bounty.webp", None, "Created with ChatGPT."),
-    ("img/five-step-process.webp", None, "Created with ChatGPT."),
-    ("img/io-timeline.webp", None, "Created with ChatGPT."),
+    ("img/siop-logo.webp", None, "Logo of the Society for Industrial and Organizational Psychology (SIOP), a registered trademark of SIOP."),
 ]
 cr = ['  <!-- ─── IMAGE CREDITS ─── -->',
       '  <section class="references-section image-credits" id="image-credits" aria-label="Image Credits">',
       '    <h2 class="references-title">Image Credits</h2>',
+      f'    <p class="image-credits-note">{esc(CREDITS_NOTE)}</p>',
       '    <ul class="references-list">']
 for src, label, text in CREDITS:
     if label is None:

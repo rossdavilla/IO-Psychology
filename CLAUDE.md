@@ -143,8 +143,9 @@ Back matter, in this order (same as Human Sexuality):
 2. **Key Terms** (`id="glossary"`), alphabetized `<dl class="glossary-list">` with `g-term` rows.
 3. **References**, alphabetized `<ol class="references-list">`, APA 7th, italics via `<em>`, DOIs
    and URLs as plain text.
-4. **Image Credits** (`id="image-credits"`), a `references-section` listing each figure and how it
-   was made ("Created with ChatGPT.", trademark or license credits). Credits go here, not in captions.
+4. **Image Credits** (`id="image-credits"`): the line "All images within this textbook were created
+   with ChatGPT unless stated otherwise." then a list of only the exceptions (Chapter 1: the SIOP
+   logo as SIOP's registered trademark). Credits go here, not in captions.
 
 The nav-panel `tocList` lists every section and subsection and ends with Study Guide and Key Terms.
 
