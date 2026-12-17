@@ -472,7 +472,7 @@ CREDITS = [
     ("img/i-and-o.webp", None, "Created with ChatGPT."),
     ("img/io-vs-hr.webp", None, "Created with ChatGPT from a design by Ross Avilla."),
     ("img/siop-logo.webp", None, "Logo of the Society for Industrial and Organizational Psychology (SIOP), a registered trademark of SIOP; not covered by this book's CC license."),
-    ("img/target-greeting.webp", None, "AI-generated illustration."),
+    ("img/target-greeting.webp", None, "Created with ChatGPT."),
     ("img/hawthorne-relay-room.webp", None, "Created with ChatGPT."),
     ("img/call-time-cartoon.webp", None, "Created with ChatGPT."),
     ("img/hanoi-rat-bounty.webp", None, "Created with ChatGPT."),
