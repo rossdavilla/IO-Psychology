@@ -19,6 +19,9 @@ for a, b in [("\\'", "'"), ('\\"', '"'), ("\\[", "["), ("\\]", "]"), ("\\$", "$"
     raw = raw.replace(a, b)
 # Mechanical typo fix in the final draft: doubled period after a closing quote.
 raw = raw.replace('feeling.”.', 'feeling.”')
+# Word fix approved by Ross (Dec 17, 2026): "forbearers" -> "forebears" (Section 1.5, quiz shows).
+assert raw.count('forbearers') == 1
+raw = raw.replace('forbearers', 'forebears')
 
 body_md, rest = raw.split("\n# Key Terms\n", 1)
 terms_md, rest = rest.split("\n# Review Questions\n", 1)
