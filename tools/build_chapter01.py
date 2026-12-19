@@ -224,11 +224,13 @@ FIGS = {
             "training, and performance evaluation. The Organizational column lists motivation, satisfaction, "
             "leadership, teams, and decision making."),
     "1.2": ("img/hawthorne-relay-room.webp",
-            "Sepia ink-and-wash illustration of five women in 1920s dresses assembling telephone relays at a "
-            "long workbench in a factory test room, while a man in a suit watches and takes notes on a clipboard."),
+            "Sepia-toned illustration of five women in 1920s dresses and bobbed hair assembling telephone "
+             "relays at a long workbench in a sunlit factory test room, while a man in a three-piece suit "
+             "watches and takes notes on a clipboard."),
     "1.3": ("img/hanoi-rat-bounty.webp",
-            "Cartoon of a smug rat with a bandaged stub instead of a tail strolling down a street in colonial "
-            "Hanoi past a poster that reads 1 cent per rat tail."),
+            "Illustration of a smug, tailless rat with a bandaged stub strolling down a sunny street in "
+             "colonial Hanoi, past a rickshaw and street vendors, beside a wall poster that reads 1 cent per "
+             "rat tail."),
     "1.4": ("img/five-step-process.webp",
             "Flowchart of five steps: identify the problem, collect data, develop solutions with an "
             "implementation plan, implement and collect more data, and present to the company, with an arrow "
@@ -238,9 +240,10 @@ FIGS = {
             "Principles of Scientific Management in 1911 to New York City's AI hiring law in 2023."),
 }
 HERO = ("img/hero-banner.webp",
-        "Illustrated banner of four workplaces side by side: an office worker at a laptop, a warehouse worker "
-        "scanning a package, a barista making coffee, and a team at a whiteboard, beneath icons of a stopwatch, "
-        "a rising bar chart, a checklist, and a magnifying glass.")
+        "Illustrated banner of a busy shared workspace: an office worker at a laptop, a warehouse worker"
+             " in a hard hat scanning a package, a barista laughing behind a coffee counter, and a team at a "
+             "whiteboard of charts, with a wall clock, a clipboard checklist, and a bar chart on a monitor "
+             "hinting at measuring work.")
 
 # Figures added after the manuscript (Dec 17, 2026), anchored to the opening words of a paragraph
 # and placed "before" or "after" it. Captions were written for the page; Ross to review.
@@ -265,15 +268,17 @@ EXTRA_FIGS = [
              "I/O psychology asks which of those processes actually work."),
     dict(where="after", para="The department store, Target, ran into exactly this problem.",
          src="img/target-greeting.webp", cls="",
-         alt="Illustration of two smiling retail employees in red shirts and name lanyards laughing at a store "
-             "checkout, with a coworker in the background.",
+         alt="Illustration of two smiling retail employees in red shirts and name lanyards waving hello from "
+             "a checkout lane to a shopper with a full cart, while a coworker restocks shelves in the "
+             "background.",
          cap="Under Target's \"10-4\" program, smiling at shoppers is part of the job. "
              "So are these employees friendly, or just following the rules?"),
     dict(where="after", para="Examples like this turn up in businesses everywhere.",
          src="img/call-time-cartoon.webp", cls="",
-         alt="Cartoon of a call-center agent happily hanging up on a caller who is saying, Hi, my internet keeps. "
-             "Behind her, a wall screen shows average call time plunging, and her grinning manager gives a "
-             "thumbs-up while pinning a Top Performer ribbon to her cubicle.",
+         alt="Illustration of a call-center agent happily pressing the hang-up button on a caller who is "
+             "saying, Hi, my internet keeps. Behind her, a wall screen titled Avg call time shows a plunging "
+             "line, and her grinning manager gives a thumbs-up beside a Top Performer ribbon pinned to her "
+             "cubicle.",
          cap="When a call center grades its agents on average call time, the quickest way to a great number is "
              "to stop helping people."),
 ]

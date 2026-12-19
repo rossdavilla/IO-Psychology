@@ -264,9 +264,9 @@ FIGS = {
             "valuation, recruitment, and selection. Under job analysis: job description and job specification. "
             "Under job valuation: pay ranges.", ""),
     "2.2": ("img/wienermobile.webp",
-            "Flat illustration of a giant hot dog on wheels parked at a sunny outdoor fair, where a smiling brand "
-            "ambassador in a red-and-yellow uniform hands out small hot dog toys to a crowd of excited children "
-            "and adults.", ""),
+            "Illustration of a giant hot dog on wheels parked at a sunny fair, where a grinning brand ambassador in a "
+            "red-and-yellow uniform hands small hot dog toys from a basket to a crowd of excited children and adults "
+            "behind a rope.", ""),
     "2.3": ("img/job-description-anatomy.webp",
             "Sample one-page job description for Hotdogger (Wienermobile Brand Ambassador). Its eight sections, "
             "each marked by an icon and a teal label, are job title, summary, work activities, tools and "
@@ -299,20 +299,99 @@ FIGS = {
             "above the band, labeled above the line: paid more than its points predict.", ""),
 }
 HERO = ("img/hero-banner.webp",
-        "Illustrated banner of a job analyst with a magnifying glass and a clipboard, surrounded by four workers: "
-        "a driver beside a hot dog vehicle, a theme park performer in a bear costume, a video game tester at a "
-        "monitor, and a barista steaming milk. Above them float a checklist, a document, and a price tag.")
-EXTRA_FIGS = []   # figures the manuscript doesn't mark: dict(where, para, src, alt, cap, cls), as in Chapter 1
+        "Illustrated banner of a job analyst with a clipboard and a magnifying glass, surrounded by four workers: a "
+        "driver in a red cap beside a giant hot dog vehicle, a video game tester with a controller at a monitor, a "
+        "theme park performer holding a brown bear costume head, and a barista pouring steamed milk, with a city "
+        "skyline, a Ferris wheel, and big clouds behind them.")
+# Figures the manuscript doesn't mark, each placed before or after the paragraph that opens with `para`.
+# Captions were written for the page (Ross to review). The images are scenes for visual interest.
+EXTRA_FIGS = [
+    dict(where="after", para="Peter and Hull meant it as a joke", src="img/peter-principle.webp", cls="",
+         alt="Illustration of a young manager in a suit and red tie at a desk buried in paperwork, sticky notes, and "
+             "a ringing phone, clutching their hair. Gold trophies line a shelf behind them, two coworkers wait in the "
+             "doorway with a tablet and a folder, and a city skyline fills the window.",
+         cap="The company's best salesperson, promoted to manager: a job that calls for a completely different set "
+             "of skills."),
+    dict(where="after", para="Analysts usually interview several incumbents", src="img/analyst-interview.webp", cls="",
+         alt="Illustration of a job analyst taking notes at a folding table in a parking lot while a young brand "
+             "ambassador in a red-and-yellow uniform and cap describes the job with animated gestures. A giant hot "
+             "dog vehicle is parked behind them, and a second ambassador and a supervisor wait with coffee cups.",
+         cap="Interviewing a Hotdogger. The analyst will talk with other Hotdoggers and their supervisor too, since "
+             "one person's account of a job can be incomplete."),
+    dict(where="after", para="In the participation method", src="img/undercover-boss.webp", cls="",
+         alt="Illustration of a disguised executive with a fake mustache, thick glasses, and a cap fumbling a tray "
+             "of spilling drinks at a fast-food drive-through window, a silk tie peeking out from the uniform collar, "
+             "while a smiling young coworker points out what to do and a driver waits outside.",
+         cap="A few days on the front line can teach an executive a lot about a job, starting with how hard it is."),
+    dict(where="after", para="Want to know what a job really involves", src="img/onet-discovery.webp", cls="",
+         alt="Illustration of an instructor gesturing at a projection screen that shows a grid of occupation icons, "
+             "including a stethoscope, hard hat, paintbrush, laptop, chef's hat, gavel, wrench, microscope, guitar, "
+             "and airplane, while excited students point at it and look it up on their phones and laptops.",
+         cap="O*NET describes roughly 900 occupations, from surgeons to chefs to airline pilots, and anyone can use "
+             "it for free."),
+    dict(where="after", para="Landing this job is notoriously difficult", src="img/character-performer.webp", cls="",
+         alt="Illustration of a costumed performer dressed as a friendly raccoon in a teal vest, kneeling to sign a "
+             "delighted little girl's autograph book while families wait behind a velvet rope at a sunny amusement "
+             "park with a Ferris wheel and a carousel.",
+         cap="Signing an autograph in a giant furry glove, in character, in the summer heat, is harder than it looks."),
+    dict(where="after", para="How long would it take you", src="img/paq-scroll.webp", cls="",
+         alt="Illustration of an office worker clutching their hair at a desk as an enormously long questionnaire "
+             "full of checkboxes and rating bubbles unrolls off the desk, across the floor, out the door, and down a "
+             "long hallway, while the sun sets outside the window.",
+         cap="With 194 items to rate, the PAQ is thorough, but it is not quick."),
+    dict(where="after", para="For the Disney performer job, one incident", src="img/critical-incident-hug.webp", cls="",
+         alt="Illustration of the raccoon character performer kneeling to hug a beaming boy in a wheelchair at an "
+             "amusement park, while his parent holds a hand to their chest and smiling guests look on, one wiping "
+             "away a tear.",
+         cap="One moment like this can become a critical incident: a concrete example of what separates a great "
+             "performer from an average one."),
+    dict(where="after", para="Since 2022, Hannah Williams", src="img/street-interview.webp", cls="",
+         alt="Illustration of a street interviewer holding a microphone out to a smiling nurse in teal scrubs on a "
+             "busy city sidewalk, while a camera operator films and people in a chef's jacket, a hard hat and "
+             "safety vest, and other work clothes walk past.",
+         cap="Street interviews about pay give viewers a rare look at what people in different jobs actually earn."),
+    dict(where="after", para="In December 2023, Shohei Ohtani", src="img/ballplayer-vs-surgeon.webp", cls="",
+         alt="Illustration of a giant brass balance scale in a city plaza. A grinning baseball player lounges on a "
+             "huge heap of money bags that pins one pan to the ground, while a neurosurgeon in scrubs and surgical "
+             "loupes sits on a few money bags in the raised pan, shrugging.",
+         cap="Run both jobs through a point system and the neurosurgeon wins easily. The market pays the ballplayer "
+             "far more anyway."),
+    dict(where="after", para="There are 2 broadly different approaches", src="img/equal-pay.webp", cls="",
+         alt="Illustration of two construction workers in matching hard hats and safety vests holding tablets at a "
+             "building site. The man holds up a paycheck so long it unrolls to the ground and glances over in "
+             "surprise, while the woman holds a much shorter one and gives him a wry look.",
+         cap="Same job, same site, same tools, different paychecks. Unless a legitimate factor such as seniority "
+             "explains the difference, the Equal Pay Act makes this illegal."),
+]
 
+# Figures are numbered in page order (manuscript figures and EXTRA_FIGS together). Each figure first gets a
+# marker; after the page is built, markers become page numbers and the prose's references to manuscript
+# numbers ("Figure 2.4", "Figures 2.4–2.7") are rewritten to match.
 fig_count = 0
+def fig_markup(key, src, alt, cap_html, cls, ind):
+    klass = f"textbook-figure {cls}".strip()
+    return (f'{ind}<figure class="{klass}">\n{ind}  <img src="{src}" alt="{esc(A(alt))}">\n'
+            f'{ind}  <figcaption><strong>Figure \x01{key}\x01.</strong> {cap_html}</figcaption>\n{ind}</figure>')
+
 def figure_html(num, cap_md, ind):
     global fig_count
     fig_count += 1
-    assert num == f"{CH}.{fig_count}", f"figure {num} is figure {CH}.{fig_count} on the page"
     src, alt, cls = FIGS[num]
-    klass = f"textbook-figure {cls}".strip()
-    return (f'{ind}<figure class="{klass}">\n{ind}  <img src="{src}" alt="{esc(A(alt))}">\n'
-            f'{ind}  <figcaption><strong>Figure {num}.</strong> {inline(cap_md)}</figcaption>\n{ind}</figure>')
+    return fig_markup("m" + num, src, alt, inline(cap_md), cls, ind)
+
+def extra_figs(where, para, ind):
+    for f in [f for f in EXTRA_FIGS if f["where"] == where and para.startswith(f["para"])]:
+        EXTRA_FIGS.remove(f)
+        out.append(fig_markup("x" + f["src"], f["src"], f["alt"], inline(A(f["cap"])), f["cls"], ind))
+        out.append("")
+
+def renumber_figures(page):
+    order = re.findall(r"\x01(.+?)\x01", page)
+    num = {k: f"{CH}.{i}" for i, k in enumerate(order, 1)}
+    ms = {k[1:]: v for k, v in num.items() if k.startswith("m")}
+    page = re.sub(r"Figures (\d+\.\d+)–(\d+\.\d+)", lambda m: f"Figures {ms[m[1]]}–{ms[m[2]]}", page)
+    page = re.sub(r"Figure (\d+\.\d+)\b", lambda m: f"Figure {ms[m[1]]}", page)
+    return re.sub(r"\x01(.+?)\x01", lambda m: num[m[1]], page)
 
 # ───────────────────────── tables ─────────────────────────
 TABLE_COUNT = 0
@@ -520,11 +599,14 @@ while i < len(blocks):
         continue
     if b.startswith(">") or b.lstrip().startswith("---"):
         raise SystemExit(f"unhandled block: {b[:60]}")
+    extra_figs("before", b, ind)
     out.append(f"{ind}<p>{inline(b)}</p>")
     out.append("")
+    extra_figs("after", b, ind)
 close_sec()
 assert not MCQ_AFTER, f"MCQs not placed: {list(MCQ_AFTER)}"
 assert fig_count == len(FIGS), f"{fig_count} figures placed, {len(FIGS)} defined"
+assert not EXTRA_FIGS, f"extra figures not placed: {[f['para'] for f in EXTRA_FIGS]}"
 
 # ───────────────────────── back matter ─────────────────────────
 rq = re.findall(r"^\d+\.\s+(.+)$", review_md, re.M)
@@ -673,8 +755,8 @@ page = f'''<!DOCTYPE html>
 </body>
 </html>
 '''
-page = page.replace(AST, "*")
-assert "\x00" not in page
+page = renumber_figures(page.replace(AST, "*"))
+assert "\x00" not in page and "\x01" not in page
 open(OUT, "w", encoding="utf-8").write(page)
 
 # ───────────────────────── report ─────────────────────────

@@ -38,14 +38,44 @@ converter these are `CREDITS_NOTE` and `CREDITS` (keyed by image file, so figure
 
 ## 2. House style
 
-Open every chapter's image conversation with the house style, then ask for the images one at a
-time:
+**Since December 18, 2026, every scene is drawn in a hand-drawn Japanese animated-film style.** Ross
+chose it from a reference sheet because the earlier flat vector look read as generic and AI-made. That
+same day, every scene in Chapters 1 and 2 was redrawn in the new style (section 3c). **Diagrams keep
+the flat navy-and-teal look**: flowcharts, infographics, the sample job description, rating scales
+and timelines. They have to stay readable, and redrawing labeled graphics risks misspellings.
+
+ChatGPT refuses prompts that name a living artist, so the style is described rather than named.
+Open every chapter's image conversation with this paragraph (typed as one paragraph), then ask for
+the images one at a time, ending each prompt with "Same style; no text, no words, no logos.":
+
+> I'm illustrating a free college textbook on Industrial/Organizational Psychology, and I want a
+> fresh, distinctive look for a set of illustrations. Please draw them all in one consistent style:
+> a hand-drawn Japanese animated feature film look, like a single frame from a theatrical anime
+> movie. Crisp, fine, dark linework; clean cel shading with soft painted gradients; expressive,
+> natural characters with windswept hair and energetic, candid poses; richly detailed, lived-in
+> backgrounds (city streets with power lines, offices full of real clutter); big atmospheric skies
+> with towering cumulus clouds wherever sky shows. Palette: bone white, warm beige, charcoal and
+> black, and muted cyan, with small vivid red accents. High contrast and cinematic framing. Not
+> glossy, not 3D, not clip art, no thick sticker outlines, nothing that looks like generic stock
+> illustration. Every image is wide landscape 3:2 with no text, no words, no numbers, and no logos
+> unless I say otherwise.
+
+- **Historical scenes** use the same linework with "a warm, faded sepia-and-amber flashback palette
+  so it clearly reads as the 1920s; it must look clearly hand-drawn, not like a photograph"
+  (Figure 1.5, the Hawthorne relay room).
+- **Keep characters and places original.** Ask for "completely original, not resembling any existing
+  character, mascot, or real theme park", and check the result: the first theme-park scene came back
+  with a castle much like a famous park's, so it was redone with a Ferris wheel and carousel.
+- **Recurring characters:** in one conversation, "the same raccoon character performer from Image 5"
+  keeps a character consistent across figures (Figures 2.12 and 2.14).
+- Banners sometimes come back 16:9 (1672×941) rather than 3:2, which suits a banner.
+
+The original flat style, used for the diagrams, opened like this:
 
 > I'm illustrating a free college textbook on Industrial/Organizational (I/O) Psychology. Please
 > create a set of images in one consistent house style: clean, modern flat editorial vector
 > illustration, a deep navy (#1E3A6E) and teal (#14B8A6) palette with small warm amber accents,
-> soft shadows, plenty of white space, and diverse, friendly-looking people. I'll ask for six
-> images one at a time.
+> soft shadows, plenty of white space, and diverse, friendly-looking people.
 
 These rules held up in Chapter 1:
 
@@ -107,12 +137,46 @@ into `img/Original/`. The `optimize_images.py` mappings were:
 | `fjas-written-comprehension.webp` | 2.8 | Image 5 (portrait, 2:3): an original rating-scale infographic in the flat navy-and-teal house style on a white background. Title at the top, in two lines: "Written Comprehension" and, smaller, "How much of this ability is needed to perform the job?" A tall vertical scale runs from 1 at the bottom to 7 at the top, with each number marked. Beside the scale, three example anchors, each with a small icon and a thin line pointing to its spot: at about 1.5, "Read a highway sign" (road sign icon); at about 4.5, "Understand an apartment lease" (document with a house icon); at about 6.5, "Follow a repair manual for a missile guidance system" (thick technical manual icon). Use exactly these words and numbers, spelled exactly as written, and no other text. |
 | `wage-trend-line.webp` | 2.9 | Not from ChatGPT. Drawn with `tools/make_wage_trend.py` (matplotlib) from Table 2.8's numbers, so every point is exact, in the house navy/teal with the coder in amber. It is credited in Image Credits. matplotlib isn't installed system-wide; run the script from a throwaway venv (`python3 -m venv env && env/bin/pip install matplotlib numpy`). |
 
+## 3c. The film-style scenes (December 18, 2026)
+
+All 17 came from one ChatGPT conversation (https://chatgpt.com/c/6b26059c-5ce0-83e8-ad64-3514dba3b1fd)
+that began with the section 2 paragraph. Ten are new scenes added to Chapter 2 between the existing
+figures, purely for visual interest; seven replace older flat-style scenes. These rows supersede the
+earlier prompts for the same files in sections 3 and 3b. Figure numbers are the page's.
+
+| File | Figure | Prompt (after the style paragraph) |
+| --- | --- | --- |
+| ch2 `peter-principle.webp` | 2.3 | A newly promoted manager, still wearing the sharp suit from their days as the company's star salesperson, sits at a big desk in a glass-walled office, buried under towering piles of paperwork, a ringing phone, a sea of sticky notes, and an overflowing wall calendar, hand in hair, looking overwhelmed. On a shelf behind them, gold sales trophies from the old job catch the light. Two team members wait in the doorway holding laptops and questions. Through the window, a city skyline under huge afternoon clouds. |
+| ch2 `analyst-interview.webp` | 2.5 | In a sunny parking lot, a job analyst with a notepad sits at a small folding table interviewing a young brand ambassador in a red-and-yellow uniform, who gestures enthusiastically while describing the job. Behind them, a giant vehicle shaped like a hot dog in a bun is parked, and a second ambassador and a supervisor wait nearby holding coffee cups. Big summer clouds overhead. |
+| ch2 `undercover-boss.webp` | 2.6 | A company executive working a shift undercover at a busy fast-food drive-through window, in an obvious disguise (a fake mustache, a cap pulled low, thick glasses), fumbling a crooked headset and a tipping tray of drinks, while a calm, experienced young employee patiently shows how it's done. A driver waits in a car outside the window. The corner of an expensive silk tie peeks out from under the uniform collar. Witty. |
+| ch2 `onet-discovery.webp` | 2.7 | A college classroom in late afternoon light. An instructor stands beside a large projection screen showing a website made of a grid of occupation icons (a stethoscope, a hard hat, a paintbrush, a laptop, a chef's hat, a gavel, a wrench, a microscope, a guitar, an airplane). Students lean forward with wide eyes, some pointing at the screen, some already looking it up on their phones and laptops. |
+| ch2 `character-performer.webp` | 2.12 | At a sunny amusement park with a Ferris wheel and a striped carousel tent in the background, a costumed performer dressed as an original, friendly, fuzzy raccoon character in a teal vest kneels to sign a little girl's autograph book with an oversized pen held in a big furry glove. A line of families waits behind a velvet rope; a blazing sun and heat shimmer show it's a very hot day. The raccoon must be completely original, not resembling any existing character or mascot. |
+| ch2 `paq-scroll.webp` | 2.13 | An office worker sits at a desk, pencil in hand, staring in disbelief at an enormously long questionnaire that unrolls off the desk like a scroll, across the floor, out the open door, and far down a long hallway, covered in rows of tiny checkboxes and rating bubbles drawn as simple lines and boxes (no readable words). A wall clock and a window showing the sunset suggest the hours passing. Witty. |
+| ch2 `critical-incident-hug.webp` | 2.14 | The same raccoon character performer from Image 5, at the same amusement park. A crowd of guests has gathered to meet the raccoon, who has waved them aside to walk to a little boy in a wheelchair at the very back of the crowd and kneel to give him a big, warm hug. The boy is beaming, his parent smiles with a hand over their heart, and a nearby guest wipes away a happy tear. Heartwarming. |
+| ch2 `street-interview.webp` | 2.16 | On a busy city sidewalk with power lines and tall buildings, a friendly street interviewer (a generic character, not any real person) holds out a handheld microphone to a smiling passerby in hospital scrubs, while a camera operator films over the interviewer's shoulder. People in all kinds of work outfits (a chef's jacket, a hard hat and safety vest, business casual, a delivery uniform) stroll past, a few turning to look. |
+| ch2 `ballplayer-vs-surgeon.webp` | 2.18 | A giant old-fashioned brass balance scale standing on a city plaza under a dramatic sky. On the low side, a grinning professional baseball player in a plain generic uniform (no team names, numbers, or logos) holds a bat while sitting on a towering heap of money bags, so heavy that the pan has sunk to the ground. On the high side, lifted into the air, a neurosurgeon in scrubs, a surgical cap, and magnifying surgical loupes holds a much smaller stack of money bags and looks down, puzzled. Witty. |
+| ch2 `equal-pay.webp` | 2.19 | At a construction site with a crane and a half-built building frame under big clouds, two coworkers, a man and a woman, stand side by side in identical hard hats and safety vests holding the same tablets, clearly doing exactly the same job. Each holds up their paycheck: the man's unrolls much longer, curling to the ground, while the woman's is noticeably shorter. She raises an eyebrow at the difference with a wry look, and he glances over, surprised. |
+| ch2 `hero-banner.webp` | banner | A chapter banner for a chapter on job analysis, composed like a film's key art: in the center, a curious job analyst holding a clipboard and a magnifying glass, and around them four workers mid-task: a young driver in a polo shirt standing beside a giant vehicle shaped like a hot dog in a bun, a theme park performer in a fuzzy brown bear costume with the bear head tucked under one arm, a video game tester at a monitor with a controller and a notepad, and a barista steaming milk. Behind them, a city skyline under towering clouds. |
+| ch2 `wienermobile.webp` | 2.2 | A giant 27-foot vehicle shaped like a hot dog in a bun is parked at a sunny outdoor community fair with striped tents and string lights. In front of it, a smiling young brand ambassador in the red-and-yellow uniform from Image 2 hands small toy whistles shaped like hot dogs to a line of delighted visitors of all ages, kids reaching up excitedly. Festive mood, big summer clouds. |
+| ch1 `hero-banner.webp` | banner | A chapter banner for an opening chapter, "What Is I/O Psychology?", composed like a film's key art: a lively side-by-side cross-section of different workplaces flowing into one another: an office worker typing at a laptop by a sunny window, a warehouse worker scanning a package among tall shelves, a barista behind a busy coffee counter, and a small team brainstorming at a whiteboard covered in simple doodled charts (no writing). Subtle hints of measuring work woven in: a stopwatch on a wall, a clipboard, a bar chart on a monitor. City skyline and towering clouds visible through the windows. |
+| ch1 `hawthorne-relay-room.webp` | 1.5 | A historical scene from the late 1920s Hawthorne studies at an electrical factory near Chicago. Same linework and style, but with a warm, faded sepia-and-amber flashback palette so it clearly reads as the 1920s; it must look clearly hand-drawn, not like a photograph. Five women in late-1920s work dresses and bobbed hair sit in a row at a long wooden workbench, each assembling small telephone relays from trays of tiny metal parts, in a bright factory test room with tall industrial windows and dust motes in the slanting light. A man in a 1920s three-piece suit stands to one side with a clipboard, watching and taking notes. Calm, focused mood. |
+| ch1 `hanoi-rat-bounty.webp` | 1.7 | Back to the normal palette, as a witty scene: a smug, self-satisfied rat with no tail (just a tiny bandage where the tail used to be) strolls confidently down a street in early-1900s French colonial Hanoi, with shuttered colonial buildings, balconies, and tropical trees under towering clouds. On the wall beside it hangs a bounty poster that reads exactly "1 CENT PER RAT TAIL" above a simple drawing of a rat tail. Friendly, witty tone, nothing gross. The poster text is the only text in the image, spelled exactly. |
+| ch1 `call-time-cartoon.webp` | 1.6 | A witty scene in a busy call center with rows of cubicles and big windows: a cheerful agent wearing a headset presses the hang-up button on her desk phone, while a caller's speech bubble coming from the phone gets cut off mid-sentence: "Hi, my internet keeps...". On the wall behind her, a big dashboard screen shows a line chart plunging downward under the heading "AVG CALL TIME". A beaming manager stands beside her cubicle giving a thumbs-up and pinning up a gold ribbon that reads "TOP PERFORMER". The only words in the image are those three, spelled exactly. |
+| ch1 `target-greeting.webp` | 1.4 | Inside a bright big-box department store, two retail employees in plain red shirts, khaki pants, and lanyards with blank name badges stand at a checkout lane, beaming and waving a warm hello at a shopper who approaches with a cart full of household goods. A coworker restocks a shelf in the background, also smiling. The question the image should raise: genuinely friendly, or just following the rules? No store branding anywhere. |
+
+Every word in the three images with text (the rat poster and the call-center cartoon's three phrases)
+was proofread. The `optimize_images.py` mappings used ChatGPT's file names, for example
+`"Overwhelmed Executive in a Busy Office.png=peter-principle"` and
+`"Collaborative Workspaces in Action.png=hero-banner"`. The film-style images run 250–450 KB each as WebP.
+
 ## 4. Downloading
 
-Download from ChatGPT in a normal browser (Chrome): open the image, click its download button,
-and it saves a PNG to `~/Downloads` (or `~/Desktop`, depending on Chrome's settings) named after
-ChatGPT's title for the image, such as `Smug Rat’s Hanoi Street Stroll.png`. Move the PNGs into the
-chapter's `img/` folder.
+Download from ChatGPT in a normal browser (Chrome): click an image to open ChatGPT's full-screen
+viewer, then click the download arrow at the top right. Chrome saves a PNG named after ChatGPT's
+title for the image (for example `Proud Rat on Colonial Hanoi Street.png`), to `~/Desktop` on Ross's
+machine. The viewer's left strip has a thumbnail for every image in the conversation (buttons named
+"Generated image 1", "Generated image 2", and so on), so one open viewer can download them all in
+turn. Move the PNGs into the chapter's `img/` folder.
 
 Claude Code note: the Claude desktop app's built-in browser pane can generate images in ChatGPT
 but cannot save them (its save dialog writes no file, and copying the image is blocked). Generate
@@ -123,6 +187,9 @@ them. Two more things learned there:
   first line to ChatGPT on its own.
 - To attach an image (to have ChatGPT correct it), upload the file to ChatGPT's "Attach photos"
   file input with Claude in Chrome's file-upload tool rather than clicking the button.
+- In the full-screen viewer, arrow keys don't change images: click the thumbnail buttons (found by
+  name with Claude in Chrome's `find` tool), then the download arrow. Chapter 2's first batch could
+  not be downloaded this way because the viewer crashed; by December 18 it worked.
 
 ## 5. Converting to WebP
 

@@ -65,7 +65,8 @@ These follow the folder Ross set up for Chapter 1, which differs from Human Sexu
   for Chapter 1's section 3) and subsection numbers are dropped, as in Human Sexuality. The
   Conclusion keeps its number (Chapter 1's is 1.6).
 - Figures numbered `Figure N.M.` in page order. Chapter 1's page has nine: the manuscript's five
-  placeholders plus four figures added later, so its page numbers no longer match the manuscript's.
+  placeholders plus four figures added later. Chapter 2's has nineteen: the manuscript's nine plus ten
+  scenes added for visual interest. So page numbers no longer match the manuscript's.
 - Image files: lowercase kebab-case `.webp` (`hanoi-rat-bounty.webp`); see `IMAGES.md`.
 
 ## 4. Chapter HTML structure
@@ -187,6 +188,11 @@ word. For a new chapter:
 - **`linkify()`** turns bare URLs named in the text (YouTube, O*NET OnLine and its sister sites) into
   links that open in a new tab. Add new domains to it as chapters cite them.
 - **`CREDITS`** lists the chapter's image-credit exceptions (Chapter 2: the O*NET screenshots, CC BY 4.0).
+- **`EXTRA_FIGS`** places figures the manuscript doesn't mark, before or after the paragraph that opens
+  with the given words. Every figure first gets a marker. Once the page is built, the markers become
+  page-order numbers, and the prose's references to manuscript numbers ("Figure 2.4", "Figures 2.4–2.7",
+  including those in `CREDITS`) are rewritten to match. So write manuscript numbers in `FIGS` and
+  `CREDITS`, and the page still comes out right.
 
 Fix typos in the manuscript, not in the generated page, then rebuild. Once Ross starts editing a
 chapter's HTML by hand, the HTML is the source of truth and the script should not be re-run on it.
