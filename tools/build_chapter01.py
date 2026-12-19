@@ -240,10 +240,11 @@ FIGS = {
             "Principles of Scientific Management in 1911 to New York City's AI hiring law in 2023."),
 }
 HERO = ("img/hero-banner.webp",
-        "Illustrated banner of a busy shared workspace: an office worker at a laptop, a warehouse worker"
-             " in a hard hat scanning a package, a barista laughing behind a coffee counter, and a team at a "
-             "whiteboard of charts, with a wall clock, a clipboard checklist, and a bar chart on a monitor "
-             "hinting at measuring work.")
+        "Illustrated banner of a busy shared workspace: an elderly office worker squinting baffled at a "
+        "laptop, a warehouse worker in a teal hijab scanning a package, a flustered barista juggling a "
+        "tray of cups, and a team at a whiteboard of charts, where one laughs, one looks doubtful with "
+        "arms crossed, and one has a eureka moment, with a stopwatch, a clipboard checklist, and a bar "
+        "chart on a monitor hinting at measuring work.")
 
 # Figures added after the manuscript (Dec 17, 2026), anchored to the opening words of a paragraph
 # and placed "before" or "after" it. Captions were written for the page; Ross to review.
@@ -268,18 +269,20 @@ EXTRA_FIGS = [
              "I/O psychology asks which of those processes actually work."),
     dict(where="after", para="The department store, Target, ran into exactly this problem.",
          src="img/target-greeting.webp", cls="",
-         alt="Illustration of two smiling retail employees in red shirts and name lanyards waving hello from "
-             "a checkout lane to a shopper with a full cart, while a coworker restocks shelves in the "
-             "background.",
+         alt="Illustration of two retail employees in red shirts and name lanyards greeting a bearded shopper "
+             "with a full cart at a checkout lane. One wears a huge, stiff, forced grin and waves like a "
+             "robot, the other laughs warmly, and the shopper leans back, unsure how to respond, while a "
+             "coworker restocking shelves waves without looking up.",
          cap="Under Target's \"10-4\" program, smiling at shoppers is part of the job. "
              "So are these employees friendly, or just following the rules?"),
     dict(where="after", para="Examples like this turn up in businesses everywhere.",
          src="img/call-time-cartoon.webp", cls="",
-         alt="Four-panel comic. Panel 1: a frustrated man beside a blinking router calls tech support, "
-             "saying, Hi, my internet keeps cutting out. Panel 2: a call-center agent in a headset points and"
-             " yells, Unplug it and plug it back in! Panel 3: grinning, she presses the hang-up button on her"
-             " desk phone. Panel 4: her beaming manager, with an arm around her in front of a wall chart of "
-             "plunging call times, says, This new call script is really increasing efficiency!",
+         alt="Four-panel comic. Panel 1: at home in a wheelchair beside a blinking router, a frustrated man "
+             "pinches the bridge of his nose and calls tech support, saying, Hi, my internet keeps cutting "
+             "out. Panel 2: a call-center agent in a headset points and yells, Unplug it and plug it back in! "
+             "Panel 3: with a smug smile, the agent presses the hang-up button on the desk phone. Panel 4: a "
+             "beaming elderly manager, with an arm around the agent in front of a wall chart of plunging call "
+             "times, says, This new call script is really increasing efficiency!",
          cap="When a call center grades its agents on average call time, the quickest way to a great number is "
              "to stop helping people."),
 ]

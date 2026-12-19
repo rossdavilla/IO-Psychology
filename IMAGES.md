@@ -69,6 +69,16 @@ the images one at a time, ending each prompt with "Same style; no text, no words
 - **Recurring characters:** in one conversation, "the same raccoon character performer from Image 5"
   keeps a character consistent across figures (Figures 2.12 and 2.14).
 - Banners sometimes come back 16:9 (1672×941) rather than 3:2, which suits a banner.
+- **Always set ChatGPT's thinking effort to Medium, never Instant** (Ross's standing rule). It's the
+  pill beside the microphone in the composer: click it and drag the slider to the middle stop. Check
+  that it reads "Medium" before sending each prompt.
+- **People come from Ross's character model sheets.** Twenty original characters live in
+  `chapter2-job-analysis-and-personnel-products/img/Models/` (Amina, Aurora, Ben, Charlie, Evelyn,
+  Frankie, Gabriel, Gladys, Hank, Janelle, Kenji, Malik, Marisol, Mateo, Mina, Priya, Rowan, Samir,
+  Teresa, Winston), so the book's cast doesn't all share one face. Assign them to roles at random
+  (section 3d), keep a character in a recurring role, and attach each sheet to the prompt that uses it.
+- **Vary the expressions.** Give every named person a specific, different expression (panicked,
+  deadpan, yawning, skeptical, laughing) instead of letting ChatGPT default to the same pleasant smile.
 
 The original flat style, used for the diagrams, opened like this:
 
@@ -169,6 +179,54 @@ was proofread. ChatGPT's viewer crashed again for the strip, so it was saved fro
 script that fetches the image and downloads it as a blob (`fetch(img.src)`, then an `<a download>` link). The `optimize_images.py` mappings used ChatGPT's file names, for example
 `"Overwhelmed Executive in a Busy Office.png=peter-principle"` and
 `"Collaborative Workspaces in Action.png=hero-banner"`. The film-style images run 250–450 KB each as WebP.
+
+## 3d. The cast redraw (December 18, 2026)
+
+Ross pointed out that most characters looked alike and wore the same smile, and supplied twenty
+character sheets (`chapter2-job-analysis-and-personnel-products/img/Models/`, 1536×1024 PNGs, not
+committed). Every scene with people was then redrawn in one conversation
+(https://chatgpt.com/c/6b261edb-389c-83e8-9530-c9477242bb3e), at Medium effort. The Hawthorne relay
+room (a 1920s historical scene) and the rat scene (no people) were left alone.
+
+**Assignment.** Roles were drawn at random with a fixed seed (20261218), skipping impossible fits
+(older characters weren't given "young" roles, Gabriel, a wheelchair user, got seated roles, and the
+equal-pay scene needed a man and a woman), and balanced so each character appears two or three times.
+Recurring roles stay with one character: Amina is the Hotdogger in Figures 2.2 and 2.5 and the
+Chapter 2 banner, Mateo is the job analyst in Figure 2.5 and the banner, and Mina and Ben are the
+agent and manager in every panel of the call-center strip.
+
+| File | Cast (expression) |
+| --- | --- |
+| ch2 `hero-banner.webp` | Mateo, analyst (squinting through the magnifier); Amina, driver (waving, laughing); Priya, bear performer (sweaty, fanning); Janelle, game tester (tongue out, concentrating); Frankie, barista (sly half-smile) |
+| ch2 `wienermobile.webp` | Amina, ambassador (laughing); Aurora, visitor (openmouthed delight) |
+| ch2 `peter-principle.webp` | Teresa, new manager (eyes squeezed shut, gritted teeth); Hank (impatient, eyebrow raised); Mina (anxious, biting lip) |
+| ch2 `analyst-interview.webp` | Mateo, analyst (furrowed focus); Amina (mid-sentence, gesturing); Samir (yawning); Rowan, supervisor (checking watch, skeptical) |
+| ch2 `undercover-boss.webp` | Evelyn, disguised executive (panicked grimace); Malik, employee (amused smirk); Gladys, driver (deadpan) |
+| ch2 `onet-discovery.webp` | Kenji, instructor (animated); Marisol (jaw dropped); Charlie (pointing, excited); Winston (skeptical frown) |
+| ch2 `character-performer.webp` | Ben (grumpy, mopping brow); Frankie (resigned squint, with prosthetic leg) |
+| ch2 `critical-incident-hug.webp` | Malik, the boy's parent (tearful, hand on chest); Gladys (stern face crumpling, dabbing a tear) |
+| ch2 `paq-scroll.webp` | Gabriel (stunned, pencil slipping) |
+| ch2 `street-interview.webp` | Mateo, interviewer (eager grin); Janelle, nurse (sheepish laugh); Evelyn, camera (squinting); Mina, chef (annoyed); Samir, hard hat (nosy) |
+| ch2 `ballplayer-vs-surgeon.webp` | Marisol, ballplayer (smug, blowing a bubble); Charlie, surgeon (bewildered) |
+| ch2 `equal-pay.webp` | Hank (guilty grimace); Teresa (deadpan side-eye) |
+| ch1 `hero-banner.webp` | Ben (baffled at laptop); Amina, warehouse (determined); Rowan, barista (flustered); Winston (laughing); Priya (doubtful); Kenji (eureka) |
+| ch1 `target-greeting.webp` | Aurora (rigid forced grin); Marisol (genuine laugh); Hank, shopper (taken aback); Rowan, restocker (bored) |
+| ch1 `call-time-cartoon.webp` | Gabriel, customer (exasperated); Mina, agent (yelling, then smug); Ben, manager (beaming) |
+
+**What worked.** The first message set out the method once: "For each request I'll attach the
+current illustration first, then the character sheets. Keep the current illustration's composition,
+setting, camera angle and story, but replace each person with the character I name, matching that
+character's face, hair, skin tone, build, age, glasses and other features from their sheet exactly
+(clothing can change to fit the role)… Do not give everyone the same pleasant smile; use the specific
+expression I give each person." Each later prompt attached the current `.webp` plus the sheets in
+order, named each person in capitals with a few identifying features in parentheses ("MATEO (second
+attachment: curly black hair, thin mustache)"), and gave each one an expression. The short
+descriptions matter: with four or more people, ChatGPT twice swapped faces between characters (Figure
+2.5 and the Chapter 2 banner) until a follow-up listed each character's features again. Other fixes:
+an Apple logo on a laptop (painted out locally with Pillow), three-stripe cleats (asked for plain
+black), and Hank's sheet shows a branded beanie, so say "plain beanie with no logo". The strip's
+panel-3 hand came out right the first time once the anatomy wording from section 3c was included.
+Rejected versions are kept in `img/Original/` with the reason in the file name.
 
 ## 4. Downloading
 
