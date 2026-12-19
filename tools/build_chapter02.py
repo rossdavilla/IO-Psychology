@@ -326,20 +326,12 @@ EXTRA_FIGS = [
          cap="Interviewing a Hotdogger. The analyst will talk with other Hotdoggers and their supervisor too, since "
              "one person's account of a job can be incomplete."),
     dict(where="after", para="In the participation method", src="img/undercover-boss.webp", cls="",
-         alt="Illustration of a disguised executive, an older woman with gray curls, red glasses, and an "
-             "obvious fake mustache, grimacing in panic as a tray of drinks spills at a fast-food "
+         alt="Illustration of an undercover executive, an older woman with gray curls and red glasses in a "
+             "fast-food uniform and cap, grimacing in panic as a tray of drinks spills at a "
              "drive-through window, a silk tie peeking out from the uniform collar. A young coworker with locs "
              "steadies the tray with an amused smirk, and a silver-haired driver waits outside, chin in hand, "
              "utterly unimpressed.",
          cap="A few days on the front line can teach an executive a lot about a job, starting with how hard it is."),
-    dict(where="after", para="Want to know what a job really involves", src="img/onet-discovery.webp", cls="",
-         alt="Illustration of an instructor excitedly aiming a laser pointer at a projection screen that shows "
-             "a grid of occupation icons, including a stethoscope, hard hat, paintbrush, laptop, chef's hat, "
-             "gavel, wrench, microscope, guitar, and airplane. In front, one student gasps with a hand over "
-             "their mouth, another points eagerly at an icon, and an older student frowns thoughtfully over a "
-             "laptop, while behind them one student dozes and another scrolls a phone.",
-         cap="O*NET describes roughly 900 occupations, from surgeons to chefs to airline pilots, and anyone can use "
-             "it for free."),
     dict(where="after", para="Landing this job is notoriously difficult", src="img/character-performer.webp", cls="",
          alt="Illustration of a costumed performer dressed as a friendly raccoon in a cap, goggles, and teal "
              "vest, kneeling to sign a starstruck little girl's autograph book at a sunny amusement park with "
@@ -348,7 +340,7 @@ EXTRA_FIGS = [
              "and a teenager stands with arms crossed.",
          cap="Signing an autograph in a giant furry glove, in character, in the summer heat, is harder than it looks."),
     dict(where="after", para="How long would it take you", src="img/paq-scroll.webp", cls="",
-         alt="Illustration of an office worker in a wheelchair slumped back at a desk, jaw dropped and the "
+         alt="Illustration of an office worker slumped back in a desk chair, jaw dropped and the "
              "pencil slipping from their fingers, as an enormously long questionnaire full of checkboxes and "
              "rating bubbles unrolls off the desk, across the floor, out the door, and down a long hallway, "
              "while the sun sets outside the window.",

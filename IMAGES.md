@@ -201,11 +201,10 @@ agent and manager in every panel of the call-center strip.
 | ch2 `wienermobile.webp` | Amina, ambassador (laughing); Aurora, visitor (openmouthed delight) |
 | ch2 `peter-principle.webp` | Teresa, new manager (eyes squeezed shut, gritted teeth); Hank (impatient, eyebrow raised); Mina (anxious, biting lip) |
 | ch2 `analyst-interview.webp` | Mateo, analyst (furrowed focus); Amina (mid-sentence, gesturing); Samir (yawning); Rowan, supervisor (checking watch, skeptical) |
-| ch2 `undercover-boss.webp` | Evelyn, disguised executive (panicked grimace); Malik, employee (amused smirk); Gladys, driver (deadpan) |
-| ch2 `onet-discovery.webp` | Kenji, instructor (animated); Marisol (jaw dropped); Charlie (pointing, excited); Winston (skeptical frown) |
+| ch2 `undercover-boss.webp` | Evelyn, undercover executive (panicked grimace, no fake mustache); Malik, employee (amused smirk); Gladys, driver (deadpan) |
 | ch2 `character-performer.webp` | Ben (grumpy, mopping brow); Frankie (resigned squint, with prosthetic leg) |
 | ch2 `critical-incident-hug.webp` | Malik, the boy's parent (tearful, hand on chest); Gladys (stern face crumpling, dabbing a tear) |
-| ch2 `paq-scroll.webp` | Gabriel (stunned, pencil slipping) |
+| ch2 `paq-scroll.webp` | Gabriel, in an ordinary office chair (stunned, pencil slipping) |
 | ch2 `street-interview.webp` | Mateo, interviewer (eager grin); Janelle, nurse (sheepish laugh); Evelyn, camera (squinting); Mina, chef (annoyed); Samir, hard hat (nosy) |
 | ch2 `ballplayer-vs-surgeon.webp` | Marisol, ballplayer (smug, blowing a bubble); Charlie, surgeon (bewildered) |
 | ch2 `equal-pay.webp` | Hank (guilty grimace); Teresa (deadpan side-eye) |
@@ -227,6 +226,15 @@ an Apple logo on a laptop (painted out locally with Pillow), three-stripe cleats
 black), and Hank's sheet shows a branded beanie, so say "plain beanie with no logo". The strip's
 panel-3 hand came out right the first time once the anatomy wording from section 3c was included.
 Rejected versions are kept in `img/Original/` with the reason in the file name.
+
+**Ross's review (December 19).** Three fixes and one cut: Teresa in Figure 2.3 had two arms coming
+from one shoulder (fixed by naming which arm goes where: "Teresa's RIGHT arm, on the viewer's LEFT,
+bends up so the RIGHT hand clutches the hair; the LEFT arm extends to the viewer's right holding the
+phone"); Evelyn's fake mustache in the drive-through scene looked bizarre and was removed; Gabriel
+was put in an ordinary office chair in the PAQ scene; and the O*NET classroom scene was dropped from
+Chapter 2 altogether, so scene figures after 2.6 are one number lower than in section 3c. Check every
+person for arm count and which shoulder each arm leaves from, not just the hands. Fix files are
+`Cast2 <web-name>.png` in `img/Original/`.
 
 ## 4. Downloading
 

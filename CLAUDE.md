@@ -65,7 +65,7 @@ These follow the folder Ross set up for Chapter 1, which differs from Human Sexu
   for Chapter 1's section 3) and subsection numbers are dropped, as in Human Sexuality. The
   Conclusion keeps its number (Chapter 1's is 1.6).
 - Figures numbered `Figure N.M.` in page order. Chapter 1's page has nine: the manuscript's five
-  placeholders plus four figures added later. Chapter 2's has nineteen: the manuscript's nine plus ten
+  placeholders plus four figures added later. Chapter 2's has eighteen: the manuscript's nine plus nine
   scenes added for visual interest. So page numbers no longer match the manuscript's.
 - Image files: lowercase kebab-case `.webp` (`hanoi-rat-bounty.webp`); see `IMAGES.md`.
 
