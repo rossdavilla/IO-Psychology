@@ -232,6 +232,11 @@ th { background: var(--primary); color: white; padding: 10px 14px; text-align: l
 td { padding: 9px 14px; border-bottom: 1px solid var(--border); }
 tr:nth-child(even) td { background: var(--surface); }
 caption { font-size: 13px; color: #6B7280; font-style: italic; margin-bottom: 8px; text-align: left; }
+/* Tables scroll sideways on narrow screens instead of squeezing their columns */
+.table-wrap { overflow-x: auto; margin: 32px 0 24px; -webkit-overflow-scrolling: touch; }
+.table-wrap table { margin: 0; min-width: 520px; }
+.table-wrap:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+.table-note { font-size: 13px; color: #6B7280; margin-top: -12px; margin-bottom: 28px; }
 
 /* ── KEY TERMS ── */
 .key-term { font-weight: 700; color: var(--keyterm-color); cursor: pointer; position: relative; display: inline; }
@@ -293,6 +298,8 @@ caption { font-size: 13px; color: #6B7280; font-style: italic; margin-bottom: 8p
 
 /* Portrait figures (tall infographics): centered, narrower than the column so they aren't huge */
 .textbook-figure.figure-portrait { max-width: 560px; }
+/* Narrow figures (small screenshots shown near their natural size) */
+.textbook-figure.figure-narrow { max-width: 420px; }
 
 /* ── FLOAT-RIGHT / FLOAT-LEFT FIGURES (portrait / inline, ~40% width) ── */
 .textbook-figure.figure-right {

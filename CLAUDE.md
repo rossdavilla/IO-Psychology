@@ -17,7 +17,8 @@ Published with GitHub Pages from `main` at https://rossdavilla.github.io/IO-Psyc
 (repo `rossdavilla/IO-Psychology`). It is listed in the site directory at
 https://rossdavilla.github.io/ (`~/GitHub/rossdavilla.github.io/data/sites.json`, app id
 `io-psychology-textbook`, tags `PSY170` and `textbook`). A new chapter is a new page of the same
-app: add it to that entry's `links` rather than making a new card.
+app, not a new card. The entry's `covers: ["chapter*/**"]` glob already claims every chapter page,
+so a new chapter needs no change to `sites.json`.
 
 ## 1b. Writing a chapter's content
 
@@ -149,7 +150,7 @@ Back matter, in this order (same as Human Sexuality):
 
 The nav-panel `tocList` lists every section and subsection and ends with Study Guide and Key Terms.
 
-## 5. The converter (`tools/build_chapter01.py`)
+## 5. The converter (`tools/build_chapter01.py`, `tools/build_chapter02.py`)
 
 Chapter 1's page was generated from its final `.docx` so that the prose is carried over word for
 word. For a new chapter:
@@ -171,6 +172,22 @@ word. For a new chapter:
    left unlinked. All of those lists should be empty (years inside MCQ stems are expected).
 5. Check fidelity: strip the page back to text and diff it word for word against the Markdown body.
 
+**Start from `build_chapter02.py`** for Chapter 3 on. It handles what Chapter 1 didn't have:
+
+- **Tables.** Pandoc's simple/multiline tables become `<div class="table-wrap"><table>` with a
+  `<caption>Table N.M. Title</caption>`, and a following `*Note:*`/`*Source:*` line becomes
+  `<p class="table-note">`. The wrapper scrolls sideways on phones (styles in `style.css`). Pandoc
+  puts blank lines between table rows; the script closes them up before splitting into blocks.
+- **Bulleted and numbered lists**, one level of nesting.
+- **Images already in the `.docx`** (`![](media/…)` followed by `**Figure N.M:** description`): extract
+  them with `pandoc --extract-media`, save the originals in `img/Original/`, convert to `.webp`, and
+  list them in `FIGS` like any other figure. `figure-narrow` (420 px) suits small screenshots.
+- **Literal asterisks** (O*NET) are held as a private-use character during conversion so the
+  bold/italic regexes can't eat them, then restored.
+- **`linkify()`** turns bare URLs named in the text (YouTube, O*NET OnLine and its sister sites) into
+  links that open in a new tab. Add new domains to it as chapters cite them.
+- **`CREDITS`** lists the chapter's image-credit exceptions (Chapter 2: the O*NET screenshots, CC BY 4.0).
+
 Fix typos in the manuscript, not in the generated page, then rebuild. Once Ross starts editing a
 chapter's HTML by hand, the HTML is the source of truth and the script should not be re-run on it.
 Chapter 1's script fixes one typo in place (a doubled period after "really good feeling."); see the
@@ -184,8 +201,8 @@ comment in the script.
 3. The previous chapter's nav panel: change its "Next Chapter →" href from `#` to the new chapter.
    The new chapter's "← Prev Chapter" points back; its "Next Chapter →" stays `#`.
 4. `README.md`: add the chapter to the table.
-5. The site directory (`~/GitHub/rossdavilla.github.io/data/sites.json`): add the chapter page to
-   the `io-psychology-textbook` entry's `links`.
+5. The site directory (`~/GitHub/rossdavilla.github.io/data/sites.json`): nothing to do; the
+   `io-psychology-textbook` entry's `covers` glob already includes every `chapter*/` page.
 
 ## 7. Images
 

@@ -15,6 +15,7 @@ attribution.
 | | Chapter |
 | --- | --- |
 | 1 | [What Is I/O Psychology?](https://rossdavilla.github.io/IO-Psychology/chapter1-what-is-i-o-psychology/chapter01.html) |
+| 2 | [Job Analysis and Personnel Products](https://rossdavilla.github.io/IO-Psychology/chapter2-job-analysis-and-personnel-products/chapter02.html) |
 
 Also: the [table of contents](https://rossdavilla.github.io/IO-Psychology/toc.html) and the
 [author bio](https://rossdavilla.github.io/IO-Psychology/author.html).
@@ -28,7 +29,7 @@ a standalone `.html` file in its own `chapterN-slug/` folder that links the shar
 folder. Each chapter folder also carries its source manuscript (`drafts/`) and its practice-question
 key (`MCQ/`), which are not linked from the site.
 
-`tools/build_chapter01.py` is the script that turned Chapter 1's final `.docx` into its page. Once a
+`tools/build_chapter01.py` and `tools/build_chapter02.py` are the scripts that turned each chapter's `.docx` into its page. Once a
 chapter is published, its HTML is the source of truth; the script is the starting point for
 converting the next chapter (see `CLAUDE.md`).
 

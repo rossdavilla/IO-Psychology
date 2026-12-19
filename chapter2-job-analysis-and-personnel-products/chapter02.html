@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chapter 2 — Job Analysis and Personnel Products · Industrial/Organizational Psychology</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="icon" type="image/x-icon" href="../assets/img/favicon/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/img/favicon/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/img/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="../assets/img/favicon/site.webmanifest">
+</head>
+<body>
+
+<div class="nav-overlay" id="navOverlay" onclick="closeNav()"></div>
+
+<nav class="nav-panel" id="navPanel" aria-label="Chapter navigation">
+  <div class="nav-book-title">Industrial/Organizational Psychology</div>
+  <div class="nav-chapter-label">Ch. 2 · Job Analysis and Personnel Products</div>
+  <a href="../index.html" class="nav-btn home">⌂ Back to Home</a>
+  <div class="nav-btn-row">
+    <a href="../toc.html" class="nav-btn">☰ Full TOC</a>
+    <a href="../author.html" class="nav-btn">👤 Author</a>
+  </div>
+  <div class="nav-btn-row">
+    <a href="../chapter1-what-is-i-o-psychology/chapter01.html" class="nav-btn">← Prev Chapter</a>
+    <a href="#" class="nav-btn primary">Next Chapter →</a>
+  </div>
+  <hr class="nav-divider">
+  <div class="nav-section-label">In This Chapter</div>
+  <ul class="nav-toc" id="tocList">
+    <li><a href="#section1">2.1 What Is Job Analysis?</a></li>
+    <li><a href="#s1-hotdogger" class="sub">How Would You Hire Someone to Drive a Giant Hot Dog?</a></li>
+    <li><a href="#s1-why" class="sub">Why Job Analysis Matters</a></li>
+    <li><a href="#s1-products" class="sub">The Personnel Products</a></li>
+    <li><a href="#section2">2.2 Gathering Information About a Job</a></li>
+    <li><a href="#s2-who" class="sub">Who Does the Analysis?</a></li>
+    <li><a href="#s2-interviews" class="sub">Interviews</a></li>
+    <li><a href="#s2-surveys" class="sub">Surveys and Task Inventories</a></li>
+    <li><a href="#s2-diaries" class="sub">Job Diaries</a></li>
+    <li><a href="#s2-observation" class="sub">Observation</a></li>
+    <li><a href="#s2-participation" class="sub">Participation</a></li>
+    <li><a href="#s2-existing" class="sub">Existing Data</a></li>
+    <li><a href="#section3">2.3 O*NET: A Job Analysis of (Almost) Every Job</a></li>
+    <li><a href="#s3-onet-site" class="sub">What's on ONETonline.org</a></li>
+    <li><a href="#s3-onet-data" class="sub">How O*NET Gets Its Data</a></li>
+    <li><a href="#s3-walkthrough" class="sub">A Walkthrough: Industrial-Organizational Psychologists</a></li>
+    <li><a href="#s3-careers" class="sub">O*NET for Career Explorers</a></li>
+    <li><a href="#section4">2.4 Structured Job Analysis Techniques</a></li>
+    <li><a href="#s4-ksaos" class="sub">The Job Element (KSAOs) Method</a></li>
+    <li><a href="#s4-paq" class="sub">The Position Analysis Questionnaire</a></li>
+    <li><a href="#s4-fja" class="sub">Functional Job Analysis</a></li>
+    <li><a href="#s4-cit" class="sub">The Critical Incidents Technique</a></li>
+    <li><a href="#s4-other" class="sub">Other Techniques</a></li>
+    <li><a href="#s4-choosing" class="sub">Choosing a Method</a></li>
+    <li><a href="#section5">2.5 What Is a Job Worth?</a></li>
+    <li><a href="#s5-points" class="sub">Compensable Factors and the Point Method</a></li>
+    <li><a href="#s5-equity" class="sub">Internal and External Equity</a></li>
+    <li><a href="#s5-pay-gap" class="sub">The Gender Pay Gap and Comparable Worth</a></li>
+    <li><a href="#section6">2.6 Conclusion: Back to That Entry-Level Posting</a></li>
+    <li><a href="#study-guide">Study Guide</a></li>
+    <li><a href="#glossary">Key Terms</a></li>
+  </ul>
+  <hr class="nav-divider">
+  <div class="nav-utility-row">
+    <button onclick="window.print()" class="nav-btn" style="flex:1">🖨 Print</button>
+    <button onclick="downloadPDF()" class="nav-btn" style="flex:1">⬇ PDF</button>
+  </div>
+</nav>
+
+<button class="menu-btn" id="menuBtn" onclick="toggleNav()" aria-label="Open navigation menu">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+    <line x1="3" y1="6" x2="21" y2="6"/>
+    <line x1="3" y1="12" x2="21" y2="12"/>
+    <line x1="3" y1="18" x2="21" y2="18"/>
+  </svg>
+</button>
+
+<main class="content-wrapper">
+
+  <div class="title-bar"><span class="tb-full">Industrial/<wbr>Organizational Psychology</span><span class="tb-short">I/O Psychology</span></div>
+
+  <header class="chapter-hero">
+    <div class="hero-chapter-num">Chapter 2</div>
+    <h1 class="chapter-title">Job Analysis and Personnel Products</h1>
+    <p class="chapter-subtitle">Before anyone gets hired or paid, someone has to figure out what the job actually is, and what it's worth.</p>
+  </header>
+
+  <nav class="chapter-resources" aria-label="Chapter resources"><a class="resource-link" href="#study-guide">📝 Study Guide</a><a class="resource-link" href="#glossary">🔑 Key Terms</a></nav>
+
+  <figure class="textbook-figure">
+    <img src="img/hero-banner.webp" alt="Illustrated banner of a job analyst with a magnifying glass and a clipboard, surrounded by four workers: a driver beside a hot dog vehicle, a theme park performer in a bear costume, a video game tester at a monitor, and a barista steaming milk. Above them float a checklist, a document, and a price tag.">
+  </figure>
+
+  <!-- ─── INTRODUCTION ─── -->
+  <p>Searching for an entry-level job can be frustrating. Often, you'll find what seems like the perfect fit, only to scroll down and discover the employer demands 3 to 5 years of experience. How are you supposed to start a career when even "beginner" jobs require years of experience? When the job-search company TalentWorks analyzed about 95,000 job postings in 2018, it found that 61% of <em>entry-level</em> jobs asked for 3 or more years of experience <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Maurer, 2018)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Maurer, R. (2018, July 12). Entry-level-experience requirements could be hurting your hiring. <em>SHRM</em>. https://www.shrm.org/topics-tools/news/talent-acquisition/entry-level-experience-requirements-hurting-hiring</span></span>. That's a strange definition of "entry." It's a bit like a beginner painting class that requires you to already know how to paint a landscape.</p>
+
+  <p>Who decided those jobs needed 3 years of experience? In a lot of cases, nobody did, at least not in any thoughtful way. Requirements get copied from last year's posting, borrowed from a competitor's ad, or tacked on by a manager who wants someone who already knows how to do everything. Nobody stops to check whether 3 years of experience actually predicts doing the job well.</p>
+
+  <p>In a well-run organization, every line of a job posting traces back to a careful study of the job itself. That study is called a job analysis. Figure 2.1 shows where it fits in the grand scheme of hiring someone. Before an organization can recruit or select a single person, it needs to know what the job involves and what kind of person would be a good fit.</p>
+
+  <figure class="textbook-figure">
+    <img src="img/preemployment-planning.webp" alt="Flowchart titled Preemployment Planning with four steps connected by arrows: job analysis, job valuation, recruitment, and selection. Under job analysis: job description and job specification. Under job valuation: pay ranges.">
+    <figcaption><strong>Figure 2.1.</strong> Hiring starts long before anyone posts a job ad. This chapter covers the first 2 steps. Recruitment and selection (how organizations find applicants and decide whom to hire) get a chapter of their own.</figcaption>
+  </figure>
+
+  <!-- ─── SECTION 1: WHAT IS JOB ANALYSIS? ─── -->
+  <section id="section1">
+    <h1><span class="section-num">2.1</span> What Is Job Analysis?</h1>
+
+    <section id="s1-hotdogger">
+      <h2>How Would You Hire Someone to Drive a Giant Hot Dog?</h2>
+
+      <p>Every year, Oscar Mayer hires 12 recent college graduates to drive the Wienermobile, a 27-foot-long hot dog on wheels, around the United States for a year. Thousands of people apply for those 12 spots <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Gray Media, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Gray Media. (2026, December 14). Oscar Mayer accepting applications for Wienermobile drivers. <em>WSMV</em>. https://www.wsmv.com/2026/12/14/oscar-mayer-accepting-applications-wienermobile-drivers/</span></span>. The official job title is "Hotdogger," and it's a rarer job than it sounds. As an Oscar Mayer spokesperson put it, "more people have visited space than have driven the Wienermobile" <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Stabile, 2024)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Stabile, A. (2024, January 10). Oscar Mayer will pay Wienermobile drivers $35K to travel across US in a giant hot dog. <em>Fox Business</em>. https://www.foxbusiness.com/lifestyle/oscar-mayer-pay-wienermobile-drivers-35k-travel-us-giant-hot-dog</span></span>.</p>
+
+      <figure class="textbook-figure">
+        <img src="img/wienermobile.webp" alt="Flat illustration of a giant hot dog on wheels parked at a sunny outdoor fair, where a smiling brand ambassador in a red-and-yellow uniform hands out small hot dog toys to a crowd of excited children and adults.">
+        <figcaption><strong>Figure 2.2.</strong> Thousands of college graduates compete every year for 12 seats in this vehicle. If you were hiring, what would you look for?</figcaption>
+      </figure>
+
+      <p>Say you were in charge of hiring next year's Hotdoggers. Where would you start? Is this a driving job? A sales job? A job for someone who is really, really into hot dogs?</p>
+
+      <p>It turns out to be mostly a public relations job. Hotdoggers help run more than 200 events a year, pitch stories to local TV and radio stations, and create content for Oscar Mayer's social media accounts <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Scripps News, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Scripps News. (2026, December 14). Interactive: Oscar Mayer is hiring its next Wienermobile drivers. <em>ABC15 Arizona</em>. https://www.abc15.com/entertainment/interactive-oscar-mayer-is-hiring-its-next-wienermobile-drivers</span></span>. Driving is the part of the job everyone notices, but most of the work happens after the Wienermobile is parked. A great driver who freezes up in front of a TV camera would make a terrible Hotdogger, no matter how well they handle the vehicle.</p>
+
+      <p>That's the whole idea behind <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">job analysis<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Job analysis</strong>The systematic study of a job's tasks and responsibilities, and of the knowledge, skills, and abilities needed to perform them.<a class="glossary-link" href="#term-job-analysis" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, the systematic study of a job's tasks and responsibilities, and of the knowledge, skills, and abilities a person needs to perform them <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Sanchez &amp; Levine, 2012)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Sanchez, J. I., &amp; Levine, E. L. (2012). The rise and fall of job analysis and the future of work analysis. <em>Annual Review of Psychology, 63</em>, 397–425.</span></span>. A job analysis answers 2 questions. What does the worker actually do? And what does a person need in order to do it well?</p>
+
+    </section>
+    <section id="s1-why">
+      <h2>Why Job Analysis Matters</h2>
+
+      <p>Nearly every personnel decision an organization makes rests on job analysis. It tells HR whom to recruit, what to test applicants for, what to teach in training, how to evaluate performance, and how much to pay. When an organization skips this step, it ends up hiring for the job it <em>thinks</em> it has.</p>
+
+      <p>Promotions are a good example. When an organization knows what each job requires, it can see whether doing well in one job predicts doing well in the next one up. Organizations that skip this step tend to promote whoever is best at their current job. That sounds fair until you notice that the 2 jobs often call for different skills. A star salesperson spends the day selling. A sales manager spends the day coaching, scheduling, and fixing other people's problems.</p>
+
+      <p>This trap has a name. In 1969, Laurence Peter and Raymond Hull wrote a satirical book proposing the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Peter Principle<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Peter Principle</strong>The idea that employees get promoted until they reach a job they can't do well.<a class="glossary-link" href="#term-peter-principle" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>: in any hierarchy, employees get promoted until they reach their "level of incompetence" <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Peter &amp; Hull, 1969)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Peter, L. J., &amp; Hull, R. (1969). <em>The Peter Principle: Why things always go wrong</em>. William Morrow.</span></span>. You do well, so you get promoted. You do well again, so you get promoted again. Eventually you land in a job you're bad at, and there you stay.</p>
+
+      <p>Peter and Hull meant it as a joke. Fifty years later, a team of economists found evidence that it's real <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Benson et al., 2019)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Benson, A., Li, D., &amp; Shue, K. (2019). Promotions and the Peter Principle. <em>Quarterly Journal of Economics, 134</em>(4), 2085–2134.</span></span>. They tracked the sales records of tens of thousands of salespeople at more than 100 companies, along with what happened after some of them became managers. The best salespeople were the most likely to be promoted. Yet the better someone's sales had been before the promotion, the worse their team tended to sell afterward. The companies were rewarding people for being great at selling, then moving them into a job that was mostly about coaching. Why would companies keep doing this? The researchers suggested that some firms seem to accept a few bad managers as the price of keeping their workers motivated, since a promotion is one of the most visible rewards an organization can offer.</p>
+
+      <p>A job analysis of the manager's job offers a way out of the trap: promote people based on what the <em>new</em> job requires, not on how well they did the old one.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 1">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">Marisol is the top-selling rep at a furniture store, so the owner promotes her to sales manager. Six months later, her team is selling less than it did before. Which idea from the chapter best explains what happened?</p>
+        <div class="mcq-options" id="q1">
+        <div class="answer-option" onclick="selectMCQ(this,'q1')" role="button" tabindex="0"><span class="answer-letter">A</span><span>Job crafting</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q1')" role="button" tabindex="0"><span class="answer-letter">B</span><span>The Peter Principle</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q1')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Comparable worth</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q1')" role="button" tabindex="0"><span class="answer-letter">D</span><span>Exceptioning</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q1','B','The Peter Principle says employees get promoted until they reach a job they can\'t do well. Benson et al. (2019) found that the best salespeople were the most likely to be promoted, yet their teams tended to sell worse afterward, because managing is mostly coaching, not selling. A job analysis of the manager\'s job would point to promoting people for what the new job requires.')">Submit</button>
+        <div class="explanation-box" id="q1-exp"></div>
+      </div>
+    </section>
+    <section id="s1-products">
+      <h2>The Personnel Products</h2>
+
+      <p>Some jobs look completely different once someone analyzes them. Most people think a video game tester gets paid to just play games all day. In reality, testers spend months playing the same unfinished game over and over, running through the same routine with different characters, weapons, and routes to find out what breaks. Then they write detailed bug reports that record every step, so programmers can make the glitch happen again and fix it <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Schreier, 2015)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Schreier, J. (2015, July 27). Quality assured: What it's really like to test games for a living. <em>Kotaku</em>. https://kotaku.com/quality-assured-what-it-s-really-like-to-play-games-fo-1720053842</span></span>. A hiring manager who screened applicants for their love of gaming would end up with a team of frustrated fans. A job analysis would point toward what the job really takes: patience with repetitive work, a sharp eye for small errors, and the ability to write clearly.</p>
+
+      <p>What a job analysis finds gets written into a handful of documents that the rest of HR relies on. Together, these are often called the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">personnel products<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Personnel products</strong>The documents produced by a job analysis that the rest of HR relies on, such as job descriptions and job specifications.<a class="glossary-link" href="#term-personnel-products" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>. The one you've seen most often is the job description.</p>
+
+      <p>A <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">job description<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Job description</strong>A written summary of a job's tasks, responsibilities, tools, and working conditions.<a class="glossary-link" href="#term-job-description" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> is a written summary of a job's tasks, responsibilities, tools, and working conditions. Most job descriptions include the same basic parts: a job title, a brief summary, a list of work activities, the tools and equipment used, the work context (hours, travel, and physical conditions), performance standards, compensation information, and the qualifications a person needs. Figure 2.3 shows how those parts fit together.</p>
+
+      <figure class="textbook-figure figure-portrait">
+        <img src="img/job-description-anatomy.webp" alt="Sample one-page job description for Hotdogger (Wienermobile Brand Ambassador). Its eight sections, each marked by an icon and a teal label, are job title, summary, work activities, tools and equipment, work context, performance standards, compensation, and qualifications.">
+        <figcaption><strong>Figure 2.3.</strong> The anatomy of a job description. Notice how little of it is about driving.</figcaption>
+      </figure>
+
+      <p>Job titles deserve more attention than they usually get. A title tells applicants what the job is, gives the people in it an identity, and even shapes how much the job seems to be worth. In one study, people evaluated identical job descriptions with only the title changed. Jobs with titles linked to women, like "executive secretary," were judged to be worth less money than the same job with a gender-neutral title, like "administrative assistant" <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Naughton, 1988)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Naughton, T. J. (1988). Effect of female-linked job titles on job evaluation ratings. <em>Journal of Management, 14</em>(4), 567–578.</span></span>.</p>
+
+      <p>Job descriptions also go out of date, partly because employees quietly rewrite their own jobs. This is called <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">job crafting<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Job crafting</strong>Changes that employees make, on their own initiative, to the tasks, relationships, or meaning of their work.<a class="glossary-link" href="#term-job-crafting" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>: employees changing the tasks, relationships, or meaning of their work on their own initiative <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Wrzesniewski &amp; Dutton, 2001)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Wrzesniewski, A., &amp; Dutton, J. E. (2001). Crafting a job: Revisioning employees as active crafters of their work. <em>Academy of Management Review, 26</em>(2), 179–201.</span></span>. One well-known example comes from hospital cleaning staff. Some cleaners saw their work as part of caring for patients, so they timed their cleaning around patients' needs and chatted with patients and their families. On paper, their job was to clean rooms. The job they actually did was much bigger, and an analyst who only read the old job description would miss most of it.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 2">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">A hospital's job description says custodians clean patient rooms. In practice, many custodians time their cleaning around patients' needs and chat with patients and their families. This is an example of:</p>
+        <div class="mcq-options" id="q2">
+        <div class="answer-option" onclick="selectMCQ(this,'q2')" role="button" tabindex="0"><span class="answer-letter">A</span><span>A bogus task</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q2')" role="button" tabindex="0"><span class="answer-letter">B</span><span>External equity</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q2')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Job crafting</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q2')" role="button" tabindex="0"><span class="answer-letter">D</span><span>A job specification</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q2','C','Job crafting is when employees change the tasks, relationships, or meaning of their work on their own initiative (Wrzesniewski &amp; Dutton, 2001). It\'s one reason job descriptions go out of date: the job people actually do can be much bigger than the one on paper.')">Submit</button>
+        <div class="explanation-box" id="q2-exp"></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ─── SECTION 2: GATHERING INFORMATION ABOUT A JOB ─── -->
+  <section id="section2">
+    <h1><span class="section-num">2.2</span> Gathering Information About a Job</h1>
+
+    <p>Where does the information in a job description come from? Say Oscar Mayer hired you to analyze the Hotdogger job. Your first problem is getting information. You can't ride along with every Hotdogger for a year, and nobody keeps a perfect record of what they do all day. Job analysts have several ways to gather information, and most analyses combine a few of them, since each one catches things the others miss.</p>
+
+    <section id="s2-who">
+      <h2>Who Does the Analysis?</h2>
+
+      <p>Job analyses are usually run by trained analysts in an HR department or by outside consultants, many of whom are I/O psychologists. These analysts rarely know the job firsthand, so they rely on <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">subject matter experts (SMEs)<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Subject matter experts (SMEs)</strong>The people who know a job best, usually incumbents and their supervisors.<a class="glossary-link" href="#term-subject-matter-experts-smes" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, the people who know the job best. SMEs are usually job <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">incumbents<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Incumbents</strong>The people currently doing a job.<a class="glossary-link" href="#term-incumbents" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> (the people currently doing the job) and their supervisors. For the Hotdogger job, the SMEs would include current and former Hotdoggers and the Oscar Mayer managers who supervise them.</p>
+
+      <p>Whoever runs the analysis needs training. Trained and untrained analysts reach different conclusions even when they review the same information about a job <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Cellar et al., 1989; Surrette et al., 1990)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>References</strong>Cellar, D. F., Curtis, J. R., Kohlepp, K., Poczapski, P., &amp; Mohiuddin, S. (1989). The effects of rater training, job analysis format and congruence of training on job evaluation ratings. <em>Journal of Business and Psychology, 3</em>(4), 387–401. | Surrette, M. A., Aamodt, M. G., &amp; Johnson, D. L. (1990). Effects of analyst training and amount of available job related information on job analysis ratings. <em>Journal of Business and Psychology, 4</em>(4), 439–451.</span></span>.</p>
+
+    </section>
+    <section id="s2-interviews">
+      <h2>Interviews</h2>
+
+      <p>The most common way to learn about a job is to ask the people who do it. In a job analysis interview, the analyst asks incumbents to describe their tasks, the tools they use, and the hardest parts of the job. One favorite technique is to have the worker walk through an entire day, from the moment they pull into the parking lot until the moment they get home. For a Hotdogger, that day might start at a hotel in Sioux Falls and end at a minor league baseball game 3 hours away.</p>
+
+      <p>Analysts usually interview several incumbents in the same job, along with their supervisors, since one person's account can be incomplete or unusual. They can also interview a group of SMEs at once in an <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">SME conference<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>SME conference</strong>A group interview in which subject matter experts discuss a job and agree on its tasks and requirements.<a class="glossary-link" href="#term-sme-conference" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, where the experts discuss the job and agree on its tasks and requirements.</p>
+
+      <p>Interviews give rich, detailed information, and the analyst can ask follow-up questions on the spot. The downside is that they're labor-intensive. Interviewing 20 people for an hour each, then making sense of 20 hours of notes, takes a long time. Interviewees may also make their jobs sound more important or more difficult than they are, especially if they suspect the results will affect their pay.</p>
+
+    </section>
+    <section id="s2-surveys">
+      <h2>Surveys and Task Inventories</h2>
+
+      <p>Surveys reach many people at once. Questions can be open-ended ("What is the most difficult part of your job?") or closed-ended, where workers pick from a set of answers. Surveys are quick, cheap, and can be anonymous, which makes people more willing to answer honestly. The catch is that the analyst can't ask a follow-up question when an answer is confusing.</p>
+
+      <p>The most common job analysis survey is a <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">task inventory<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Task inventory</strong>A survey that lists a job's tasks and asks incumbents to rate each one on scales such as frequency and importance.<a class="glossary-link" href="#term-task-inventory" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, a list of task statements that incumbents rate on scales such as how often they perform each task and how important it is. Writing good task statements is harder than it looks. Each one should name an action and the object of that action, and it often adds how or why the task is done. "Drives" tells you almost nothing. "Drives the Wienermobile between event sites, following a planned route" tells you what a Hotdogger actually does. Table 2.1 shows a few items from a made-up Hotdogger task inventory.</p>
+
+      <div class="table-wrap" role="region" aria-labelledby="table2-1-caption" tabindex="0">
+        <table aria-describedby="table2-1-caption">
+          <caption id="table2-1-caption"><strong>Table 2.1.</strong> Sample Items From a Hotdogger Task Inventory</caption>
+          <thead><tr><th scope="col">Task statement</th><th scope="col">How often? (1 = rarely, 5 = daily)</th><th scope="col">How important? (1 = minor, 5 = essential)</th></tr></thead>
+          <tbody>
+            <tr><td>Drives the Wienermobile between event sites, following a planned route</td><td></td><td></td></tr>
+            <tr><td>Pitches event stories to local TV, radio, and newspaper reporters by phone and email</td><td></td><td></td></tr>
+            <tr><td>Greets visitors at events and answers questions about Oscar Mayer products</td><td></td><td></td></tr>
+            <tr><td>Records short videos for Oscar Mayer's social media accounts</td><td></td><td></td></tr>
+            <tr><td>Inspects the Wienermobile's tires, lights, and fluids before each trip</td><td></td><td></td></tr>
+            <tr><td>Calibrates the Wienermobile's mustard flux capacitor</td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note"><em>Note:</em> Each incumbent rates every task on both scales.</p>
+
+      <p>Why rate both frequency and importance? Some tasks happen rarely but matter enormously. Most police officers seldom fire their guns on duty, but when it happens, nothing they do that week matters more. A task inventory that only asked about frequency would suggest cutting firearms training, which would be a disaster.</p>
+
+      <p>Did you catch the last item in Table 2.1? There's no such thing as a mustard flux capacitor. Analysts sometimes slip <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">bogus tasks<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Bogus tasks</strong>Fake items placed in a task inventory to identify respondents who are careless or who exaggerate their duties.<a class="glossary-link" href="#term-bogus-tasks" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> into a task inventory to catch people who aren't reading carefully. Anyone who claims to perform a task that doesn't exist gets flagged, and their ratings get a closer look or get thrown out. This happens more than you'd think. In one task inventory for corrections officers, 5 of the 68 tasks were fake, and 45% of the officers said they performed at least 1 of them <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Pine, 1995)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Pine, D. E. (1995). Assessing the validity of job ratings: An empirical study of false reporting in task inventories. <em>Public Personnel Management, 24</em>(4), 451–460.</span></span>. Workers who were unclear about what their role involved, along with those lower in cognitive ability, were the most likely to claim bogus tasks <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Dierdorff &amp; Rubin, 2007)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Dierdorff, E. C., &amp; Rubin, R. S. (2007). Carelessness and discriminability in work role requirement judgments: Influences of role ambiguity and cognitive complexity. <em>Personnel Psychology, 60</em>(3), 597–625.</span></span>.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 3">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">A task inventory for baristas includes the item "Recalibrates the oat-milk flux valve." No such equipment exists. Why would the analyst include it?</p>
+        <div class="mcq-options" id="q3">
+        <div class="answer-option" onclick="selectMCQ(this,'q3')" role="button" tabindex="0"><span class="answer-letter">A</span><span>To measure how often baristas use rarely needed equipment</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q3')" role="button" tabindex="0"><span class="answer-letter">B</span><span>To test baristas' product knowledge before hiring</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q3')" role="button" tabindex="0"><span class="answer-letter">C</span><span>To make the inventory long enough to be reliable</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q3')" role="button" tabindex="0"><span class="answer-letter">D</span><span>To flag respondents who aren't reading carefully or who exaggerate their duties</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q3','D','This is a bogus task, like the mustard flux capacitor in the Hotdogger inventory. Anyone who claims to perform a task that doesn\'t exist gets flagged, and their ratings get a closer look or get thrown out.')">Submit</button>
+        <div class="explanation-box" id="q3-exp"></div>
+      </div>
+    </section>
+    <section id="s2-diaries">
+      <h2>Job Diaries</h2>
+
+      <p>In the job diary method, workers keep a running log of what they do during the day, often writing down their activity every 15 or 30 minutes. Diaries capture jobs that change from day to day, and they produce a lot of detail. That's also their weakness. A stack of diaries from 20 workers over 2 weeks can leave an analyst asking, "What does it all mean?" Diaries are tedious to keep, too. Busy workers tend to fill them in from memory after their shift, which defeats the purpose.</p>
+
+    </section>
+    <section id="s2-observation">
+      <h2>Observation</h2>
+
+      <p>Sometimes the best way to learn about a job is to watch it. Observation works well for hands-on jobs with visible tasks, like assembling furniture, stocking shelves, or pulling espresso shots. It works poorly for jobs where most of the work happens inside someone's head. You can watch a software engineer for 8 hours and learn mainly that she stares at a screen and occasionally sighs.</p>
+
+      <p>Timing matters, too. An observer needs to watch at representative times, or the results will be lopsided. An accounting clerk observed in January, in the middle of tax season, will look like someone who does nothing but taxes. And people who know they're being watched often don't work the way they normally do, a pattern known as the Hawthorne effect.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 4">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">A job analyst plans to study accounting clerks by watching them work for one week in early April, at the peak of tax season. What is the biggest problem with her plan?</p>
+        <div class="mcq-options" id="q4">
+        <div class="answer-option" onclick="selectMCQ(this,'q4')" role="button" tabindex="0"><span class="answer-letter">A</span><span>She is observing at an unrepresentative time, so tax work will look like the whole job</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q4')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Observation can't be used for office jobs at all</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q4')" role="button" tabindex="0"><span class="answer-letter">C</span><span>She should interview the clerks' customers instead</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q4')" role="button" tabindex="0"><span class="answer-letter">D</span><span>Observation produces too little detail to be useful</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q4','A','An observer needs to watch at representative times, or the results will be lopsided. Clerks watched only during tax season will look like people who do nothing but taxes. (Observation does work poorly for mental work, but that doesn\'t rule it out for every office job.)')">Submit</button>
+        <div class="explanation-box" id="q4-exp"></div>
+      </div>
+    </section>
+    <section id="s2-participation">
+      <h2>Participation</h2>
+
+      <p>In the participation method, the job analyst does the job. There's no better way to understand what a job feels like than to spend a shift doing it. The TV show <em>Undercover Boss</em> turned this idea into prime-time entertainment. In each episode, a company executive goes undercover in frontline jobs at their own company and discovers how the work really gets done. The show premiered on CBS right after the 2010 Super Bowl, and 38.6 million people watched the first episode <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Broadcasting &amp; Cable, 2010)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Broadcasting &amp; Cable. (2010, February 8). Super Bowl is most-watched program in TV history. https://www.nexttv.com/news/super-bowl-most-watched-program-tv-history-36104</span></span>.</p>
+
+      <p>The show also reveals the method's limits. A few days on the job doesn't capture what happens over a whole year, and a new hire who arrives with a camera crew is hardly typical. Participation also works only for jobs that a beginner can learn quickly and do safely. A job analyst can work a shift at a coffee shop. Nobody wants a job analyst to "participate" in brain surgery or in landing a commercial jet.</p>
+
+    </section>
+    <section id="s2-existing">
+      <h2>Existing Data</h2>
+
+      <p>Analysts rarely start from scratch. Organizations often have old job descriptions, training manuals, performance records, and earlier job analyses for the same or similar jobs. Professional associations and other organizations sometimes share their analyses, too. Existing data save time and money, but they need to be checked against the job as it's done today, since jobs change with new technology, new laws, and job crafting.</p>
+
+      <p>Table 2.2 compares the methods. The largest source of existing job information in the United States is free, public, and run by the U.S. Department of Labor. It's called O*NET.</p>
+
+      <div class="table-wrap" role="region" aria-labelledby="table2-2-caption" tabindex="0">
+        <table aria-describedby="table2-2-caption">
+          <caption id="table2-2-caption"><strong>Table 2.2.</strong> Ways to Gather Information About a Job</caption>
+          <thead><tr><th scope="col">Method</th><th scope="col">How it works</th><th scope="col">Strengths</th><th scope="col">Weaknesses</th></tr></thead>
+          <tbody>
+            <tr><td>Interviews</td><td>The analyst asks incumbents and supervisors about the job, one at a time or in groups</td><td>Detailed; the analyst can ask follow-up questions</td><td>Labor-intensive; workers may exaggerate</td></tr>
+            <tr><td>Surveys and task inventories</td><td>Many workers rate or describe tasks on a questionnaire</td><td>Quick, easy, and can be anonymous</td><td>No chance to follow up; careless answers</td></tr>
+            <tr><td>Job diaries</td><td>Workers log their activities throughout the day</td><td>Lots of detail; captures jobs that change daily</td><td>Tedious to keep; mountains of data to interpret</td></tr>
+            <tr><td>Observation</td><td>The analyst watches workers do the job</td><td>Good for hands-on jobs</td><td>Can't see thinking; workers may act differently when watched</td></tr>
+            <tr><td>Participation</td><td>The analyst does the job</td><td>Gets inside the worker's head</td><td>Only for jobs that are quick to learn and safe for beginners</td></tr>
+            <tr><td>Existing data</td><td>The analyst reviews old job descriptions, manuals, and databases like O*NET            S</td><td>aves time and money                                M</td><td>ay be out of date</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </section>
+  </section>
+
+  <!-- ─── SECTION 3: O*NET: A JOB ANALYSIS OF (ALMOST) EVERY JOB ─── -->
+  <section id="section3">
+    <h1><span class="section-num">2.3</span> O*NET: A Job Analysis of (Almost) Every Job</h1>
+
+    <p>Want to know what a job really involves, how much training it takes, and how much it pays? There's a free website that will tell you, and plenty of people have never even heard of it. When I show it to my students, they're usually surprised by 2 things: how useful it is, and that nobody had ever told them about it before. It's especially handy for college students, since it can tell you exactly what employers are looking for when they hire new workers.</p>
+
+    <section id="s3-onet-site">
+      <h2>What's on ONETonline.org</h2>
+
+      <p>The <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Occupational Information Network (O*NET)<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Occupational Information Network (O*NET)</strong>A free online database, sponsored by the U.S. Department of Labor, that describes the tasks, requirements, wages, and outlook of roughly 900 occupations.<a class="glossary-link" href="#term-occupational-information-network-onet" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> is a free online database, sponsored by the U.S. Department of Labor, that describes roughly 900 occupations across the U.S. economy <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(O*NET Resource Center, n.d.)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>O*NET Resource Center. (n.d.). <em>Data collection</em>. Retrieved December 17, 2026, from https://www.onetcenter.org/dataCollection.html</span></span>. For each occupation, it lists:</p>
+
+      <ul>
+        <li>The tasks, work activities, and responsibilities the job involves</li>
+        <li>The education and training employees are expected to have</li>
+        <li>The skills and abilities employers want most</li>
+        <li>The software and other technology commonly used in the field</li>
+        <li>Wages and employment trends for the occupation</li>
+      </ul>
+
+      <p>For wages, you can see how much people make in your state, or even your city, by entering your ZIP code. The database is updated continuously and is designed to be easy for anyone to use <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Peterson et al., 2001)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Peterson, N. G., Mumford, M. D., Borman, W. C., Jeanneret, P. R., Fleishman, E. A., Levin, K. Y., Campion, M. A., Mayfield, M. S., Morgeson, F. P., Pearlman, K., Gowing, M. K., Lancaster, A. R., Silver, M. B., &amp; Dye, D. M. (2001). Understanding work using the Occupational Information Network (O*NET): Implications for practice and research. <em>Personnel Psychology, 54</em>(2), 451–492.</span></span>.</p>
+
+    </section>
+    <section id="s3-onet-data">
+      <h2>How O*NET Gets Its Data</h2>
+
+      <p>O*NET's data come from the same survey method that job analysts use, done on a national scale. Each year, O*NET collects new data on about 200 occupations <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(U.S. Department of Labor, n.d.)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>U.S. Department of Labor. (n.d.). <em>O*NET data collection</em>. Employment and Training Administration. Retrieved December 17, 2026, from https://www.dol.gov/agencies/eta/onet/data-collection</span></span>. Researchers randomly select businesses that are likely to employ workers in the occupations being updated. Then, within each business, they randomly select employees in those occupations, who fill out standardized questionnaires about their work <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(National Center for O*NET Development, 2024)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>National Center for O*NET Development. (2024). <em>O*NET data collection program: Supporting statement, Part B</em> (OMB Control No. 1205-0421). https://www.onetcenter.org/dl_files/omb2024/Supporting_StatementB.pdf</span></span>.</p>
+
+      <p>Some occupations are too rare to find this way, so O*NET surveys occupation experts instead, often through professional associations <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(National Center for O*NET Development, 2024)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>National Center for O*NET Development. (2024). <em>O*NET data collection program: Supporting statement, Part B</em> (OMB Control No. 1205-0421). https://www.onetcenter.org/dl_files/omb2024/Supporting_StatementB.pdf</span></span>. Trained analysts add their own ratings of the abilities each job requires. Parts of every occupation's profile are refreshed each year, and fast-changing details like job titles and software are updated more often <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(O*NET Resource Center, n.d.)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>O*NET Resource Center. (n.d.). <em>Data collection</em>. Retrieved December 17, 2026, from https://www.onetcenter.org/dataCollection.html</span></span>.</p>
+
+    </section>
+    <section id="s3-walkthrough">
+      <h2>A Walkthrough: Industrial-Organizational Psychologists</h2>
+
+      <p>Let's look up a job you might be curious about. Go to O*NET OnLine (<a href="https://www.onetonline.org" target="_blank" rel="noopener">onetonline.org</a>), type "industrial-organizational psychologist" into the Occupation Keyword Search box, and choose the matching occupation. You'll land on its summary report, shown in Figure 2.4 (<a href="https://www.onetonline.org/link/summary/19-3032.00" target="_blank" rel="noopener">onetonline.org/link/summary/19-3032.00</a>).</p>
+
+      <figure class="textbook-figure">
+        <img src="img/onet-summary.webp" alt="Screenshot of the O*NET OnLine summary report for Industrial-Organizational Psychologists, code 19-3032.00, showing a Bright Outlook badge, a short description of the occupation, sample job titles, tabs for Summary, Details, Custom, Easy Read, Veterans, and Español, and the start of the task list.">
+        <figcaption><strong>Figure 2.4.</strong> The top of the O*NET OnLine summary report for Industrial-Organizational Psychologists, occupation code 19-3032.00 <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(National Center for O*NET Development, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>National Center for O*NET Development. (2026). <em>19-3032.00: Industrial-organizational psychologists</em> [O*NET OnLine summary report]. Retrieved December 17, 2026, from https://www.onetonline.org/link/summary/19-3032.00</span></span>. Every O*NET report opens the same way: a short description, a sample of job titles that real workers reported, and tabs for more detail. The "Easy Read" tab rewrites the report in plain language.</figcaption>
+      </figure>
+
+      <p>The top of the page gives a short description of the occupation and a sample of job titles that real I/O psychologists reported. The "Bright Outlook" badge means the occupation is expected to grow quickly or to have a large number of openings.</p>
+
+      <p>Scroll down and the job analysis begins. O*NET lists 27 tasks for I/O psychologists. The ones at the top of the list include advising on best practices for employee selection, developing selection programs, and analyzing data to evaluate workplace programs <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(National Center for O*NET Development, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>National Center for O*NET Development. (2026). <em>19-3032.00: Industrial-organizational psychologists</em> [O*NET OnLine summary report]. Retrieved December 17, 2026, from https://www.onetonline.org/link/summary/19-3032.00</span></span>.</p>
+
+      <p>The Work Context section shows what the job is like day to day. For I/O psychologists, 96% of the incumbents O*NET surveyed said they use email every day, and 84% said they have face-to-face discussions every day. Expect lots of meetings.</p>
+
+      <p>O*NET sorts every occupation into 1 of 5 <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Job Zones<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Job Zones</strong>O*NET's 5 categories of occupations, grouped by how much education, experience, and training they require.<a class="glossary-link" href="#term-job-zones" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> based on how much preparation the work requires, from Job Zone One (little or no preparation) to Job Zone Five (extensive preparation). I/O psychology lands in Job Zone Five (Figure 2.5). In O*NET's education survey, 58% of respondents said a new hire needs a master's degree and 31% said a doctorate.</p>
+
+      <figure class="textbook-figure">
+        <img src="img/onet-job-zone.webp" alt="Screenshot of the Job Zone section of the O*NET report for industrial-organizational psychologists, showing Job Zone Five: extensive preparation needed.">
+        <figcaption><strong>Figure 2.5.</strong> The Job Zone section of the I/O psychologist report <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(National Center for O*NET Development, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>National Center for O*NET Development. (2026). <em>19-3032.00: Industrial-organizational psychologists</em> [O*NET OnLine summary report]. Retrieved December 17, 2026, from https://www.onetonline.org/link/summary/19-3032.00</span></span>. Job Zone Five puts I/O psychologists in the same preparation category as pharmacists, lawyers, and astronomers. Yes, really.</figcaption>
+      </figure>
+
+      <p>The Wages and Employment Trends section reports pay and job outlook, using data from the Bureau of Labor Statistics (Figure 2.6). In 2025, the median I/O psychologist earned $93.24 an hour, or $193,950 a year. The occupation is projected to grow much faster than average.</p>
+
+      <figure class="textbook-figure">
+        <img src="img/onet-wages.webp" alt="Screenshot of the Wages and Employment Trends section of the O*NET report for industrial-organizational psychologists, showing median wages and a projected growth rate much faster than average.">
+        <figcaption><strong>Figure 2.6.</strong> Wages and employment trends for I/O psychologists <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(National Center for O*NET Development, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>National Center for O*NET Development. (2026). <em>19-3032.00: Industrial-organizational psychologists</em> [O*NET OnLine summary report]. Retrieved December 17, 2026, from https://www.onetonline.org/link/summary/19-3032.00</span></span>. Wage figures update every year, so your numbers may differ from these. The "State wages" menu shows pay where you live.</figcaption>
+      </figure>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 5">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">Jordan looks up a career on O*NET OnLine and sees that it's in Job Zone One. What does that tell Jordan?</p>
+        <div class="mcq-options" id="q5">
+        <div class="answer-option" onclick="selectMCQ(this,'q5')" role="button" tabindex="0"><span class="answer-letter">A</span><span>The occupation is expected to grow quickly</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q5')" role="button" tabindex="0"><span class="answer-letter">B</span><span>The occupation requires a graduate degree</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q5')" role="button" tabindex="0"><span class="answer-letter">C</span><span>The occupation requires little or no preparation</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q5')" role="button" tabindex="0"><span class="answer-letter">D</span><span>The occupation pays among the highest wages in the country</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q5','C','O*NET sorts occupations into 5 Job Zones by how much preparation they require, from Job Zone One (little or no preparation) to Job Zone Five (extensive preparation), where I/O psychology sits. Fast growth is shown by the separate Bright Outlook badge.')">Submit</button>
+        <div class="explanation-box" id="q5-exp"></div>
+      </div>
+    </section>
+    <section id="s3-careers">
+      <h2>O*NET for Career Explorers</h2>
+
+      <p>While O*NET OnLine is built mainly for HR professionals, there are related websites, built on the same data, for anyone exploring future careers.</p>
+
+      <ul>
+        <li><strong><a href="https://www.mynextmove.org" target="_blank" rel="noopener">MyNextMove.org</a></strong> lets you search careers by keyword and browse more than 900 careers by industry. It presents much of the same information as <a href="https://www.onetonline.org" target="_blank" rel="noopener">ONETonline.org</a>, but in a simplified format that's easier for regular people to understand.</li>
+        <li><strong>The O*NET Interest Profiler</strong> (<a href="https://www.onetinterestprofiler.org" target="_blank" rel="noopener">onetinterestprofiler.org</a>) is a short survey that helps you get to know your interests. Your results show your scores on 6 types of interests: Realistic (hands-on work with tools, machines, or plants and animals), Investigative (ideas and research), Artistic (creative self-expression), Social (helping and teaching others), Enterprising (leading and persuading), and Conventional (organizing information and following procedures; <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Holland, 1997)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Holland, J. L. (1997). <em>Making vocational choices: A theory of vocational personalities and work environments</em> (3rd ed.). Psychological Assessment Resources.</span></span>. You then choose a Job Zone that fits how much preparation you're willing to do, and the site lists careers that match both.</li>
+      </ul>
+
+      <figure class="textbook-figure figure-narrow">
+        <img src="img/onet-interest-profiler.webp" alt="Screenshot of the O*NET Interest Profiler instructions, titled What would you enjoy doing at your dream job?, with five face icons for the answers strongly dislike, dislike, unsure, like, and strongly like.">
+        <figcaption><strong>Figure 2.7.</strong> The rating scale from the O*NET Interest Profiler <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(National Center for O*NET Development, n.d.)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>National Center for O*NET Development. (n.d.). <em>O*NET Interest Profiler</em>. Retrieved December 17, 2026, from https://www.onetinterestprofiler.org</span></span>. Thirty quick ratings, 5 faces, and no wrong answers. The whole thing takes about as long as waiting in line for a latte.</figcaption>
+      </figure>
+
+      <ul>
+        <li><strong>Mi Próximo Paso</strong> (<a href="https://www.miproximopaso.org" target="_blank" rel="noopener">miproximopaso.org</a>) is the Spanish-language version of My Next Move, with the same 900-plus careers, tasks, skills, and wages.</li>
+      </ul>
+
+    </section>
+  </section>
+
+  <!-- ─── SECTION 4: STRUCTURED JOB ANALYSIS TECHNIQUES ─── -->
+  <section id="section4">
+    <h1><span class="section-num">2.4</span> Structured Job Analysis Techniques</h1>
+
+    <p>Interviews, surveys, and O*NET can tell you a lot about a job, but they don't necessarily tell you what qualities or backgrounds a worker should have. For that, I/O psychologists typically use a structured job analysis to write a <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">job specification<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Job specification</strong>A list of the human characteristics needed to perform a job, such as education, experience, licenses, skills, and personality traits.<a class="glossary-link" href="#term-job-specification" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, a list of the human characteristics needed to do the job, such as education, experience, licenses, skills, and personality traits. If the job description is about the job, the job specification is about the person. That classic "3 years of experience" requirement is typical of a job specification.</p>
+
+    <p>Throughout this section, we'll test out these techniques on the same job. Let's say we work for Disney's theme parks, and we've been asked to hire Disney character performers. At Disneyland and Walt Disney World, character performers fall into 2 groups. "Fur characters" wear full-body costumes, never speak, and communicate entirely through gestures. "Face characters," like the princesses, show their own faces and talk with guests.</p>
+
+    <p>Landing this job is notoriously difficult, and doing it isn't much easier. Performers study their character's films to learn how the character moves and talks. They have to practice signing the character's autograph, often while wearing giant (and sometimes furry) gloves. Face characters have to stay in character no matter what a child asks them, including the child who had learned that the real Pocahontas died centuries ago. And the fur costumes can weigh up to 47 pounds, with no fans inside <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Sears, 2015)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Sears, J. (2015, June 16). Behind the magic: 15 secrets of Disney park characters. <em>Mental Floss</em>. https://www.mentalfloss.com/article/65048/behind-magic-15-secrets-disney-park-characters</span></span>. This is a demanding job! How do we figure out who's the perfect fit?</p>
+
+    <section id="s4-ksaos">
+      <h2>The Job Element (KSAOs) Method</h2>
+
+      <p>If you were hiring Disney performers, what would you look for? The answer is a list of <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">KSAOs<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>KSAOs</strong>The knowledge, skills, abilities, and other characteristics a person needs to perform a job.<a class="glossary-link" href="#term-ksaos" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, the <strong>k</strong>nowledge, <strong>s</strong>kills, <strong>a</strong>bilities, and <strong>o</strong>ther characteristics a person needs to do a job:</p>
+
+      <ul>
+        <li><strong>Knowledge</strong> is a body of information a person needs, such as knowing a character's story, friends, and personality well enough to answer a 6-year-old's toughest questions on the spot.</li>
+        <li><strong>Skills</strong> are learned proficiencies that improve with practice, such as acting, improvising, staying in character, and signing a character's autograph.</li>
+        <li><strong>Abilities</strong> are relatively stable capacities that people bring with them to the job, such as the stamina to perform in a heavy costume on a hot day, or a natural ease with kids that can make a shy 4-year-old relax.</li>
+        <li><strong>Other characteristics</strong> cover everything else, including physical requirements, licenses, personality, and interests. For a Disney performer, that means fitting the height range for a costume and genuinely loving the opportunity to entertain kids.</li>
+      </ul>
+
+      <p>Analysts usually rate each KSAO on how important it is and on <em>when</em> it's needed: at the time of hire, or after training. Table 2.3 shows what that might look like for a Disney performer.</p>
+
+      <div class="table-wrap" role="region" aria-labelledby="table2-3-caption" tabindex="0">
+        <table aria-describedby="table2-3-caption">
+          <caption id="table2-3-caption"><strong>Table 2.3.</strong> Sample KSAOs for a Disney Character Performer</caption>
+          <thead><tr><th scope="col">KSAO</th><th scope="col">Type</th><th scope="col">When it's needed</th></tr></thead>
+          <tbody>
+            <tr><td>Fits the height range for a costume</td><td>Other characteristic</td><td>At hire</td></tr>
+            <tr><td>Genuinely enjoys entertaining children</td><td>Other characteristic</td><td>At hire</td></tr>
+            <tr><td>Physical stamina to perform in a heavy costume in the heat</td><td>Ability</td><td>At hire</td></tr>
+            <tr><td>Natural warmth and ease with young children</td><td>Ability</td><td>At hire</td></tr>
+            <tr><td>Acting and improvisation</td><td>Skill</td><td>At hire, then sharpened in training</td></tr>
+            <tr><td>Signing the character's autograph the "official" way</td><td>Skill</td><td>Learned in training</td></tr>
+            <tr><td>Knowledge of the character's films, friends, and personality</td><td>Knowledge</td><td>Learned in training (though superfans have a head start)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Why does timing matter? Because only the KSAOs needed at hire should be used to screen applicants. If Disney teaches every new performer the official autograph, it would make no sense to reject applicants who can't already sign it. That's the same mistake behind the entry-level posting that demands 3 years of experience.</p>
+
+      <p>The idea of breaking a job into KSAOs comes from the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">job element method<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Job element method</strong>A job analysis method in which subject matter experts identify the knowledge, skills, abilities, and other characteristics a job requires and rate their importance for hiring.<a class="glossary-link" href="#term-job-element-method" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, developed by Ernest Primoff for hiring in the U.S. federal government <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Primoff, 1975)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Primoff, E. S. (1975). <em>How to prepare and conduct job element examinations</em>. U.S. Civil Service Commission, Personnel Research and Development Center.</span></span>. In this method, SMEs list the job elements (KSAOs) a job requires and then rate each one on a few practical questions. Do even barely acceptable workers have it? Does it set superior workers apart? Would we have trouble if we ignored it when hiring?</p>
+
+      <p>The job element method is simple and well established, and SMEs find it easy to understand. The trouble is that its categories can be hard to tell apart. A skill is something that can be learned and trained, while abilities tend to come more naturally, but the 2 blur together easily. For example, is leadership a skill or an ability? Some people clearly have a natural knack for it, taking charge and always seeing the big picture, but leadership can also be trained if a person is motivated. It's often up to the individual analyst to decide what counts as a skill and what counts as an ability, so 2 analysts can come up with 2 different lists of KSAOs.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 6">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">A theme park teaches every new character performer to sign the character's official autograph during training. When screening applicants, the park should:</p>
+        <div class="mcq-options" id="q6">
+        <div class="answer-option" onclick="selectMCQ(this,'q6')" role="button" tabindex="0"><span class="answer-letter">A</span><span>Reject applicants who can't already sign the autograph</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q6')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Screen only for KSAOs needed at hire, such as stamina and ease with young children</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q6')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Require 3 years of experience as a character performer</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q6')" role="button" tabindex="0"><span class="answer-letter">D</span><span>Weight every KSAO equally, whether it's needed at hire or learned in training</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q6','B','Only the KSAOs needed at the time of hire should be used to screen applicants. If the park teaches the autograph in training, rejecting applicants who can\'t already sign it makes no sense. It\'s the same mistake as an entry-level posting that demands 3 years of experience.')">Submit</button>
+        <div class="explanation-box" id="q6-exp"></div>
+      </div>
+    </section>
+    <section id="s4-paq">
+      <h2>The Position Analysis Questionnaire</h2>
+
+      <p>The <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Position Analysis Questionnaire (PAQ)<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Position Analysis Questionnaire (PAQ)</strong>A detailed job analysis questionnaire that describes any job using the same 194 items.<a class="glossary-link" href="#term-position-analysis-questionnaire-paq" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> is a detailed job analysis questionnaire that describes any job using the same set of 194 items <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(McCormick et al., 1972)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>McCormick, E. J., Jeanneret, P. R., &amp; Mecham, R. C. (1972). A study of job characteristics and job dimensions as based on the Position Analysis Questionnaire (PAQ). <em>Journal of Applied Psychology, 56</em>(4), 347–368.</span></span>. Of those, 187 are job elements, which describe general worker behaviors rather than specific tasks, and the other 7 cover pay. The elements fall into 6 divisions:</p>
+
+      <ul>
+        <li><strong>Information input:</strong> where and how the worker gets the information needed for the job</li>
+        <li><strong>Mental processes:</strong> the reasoning, decision making, and planning the job requires</li>
+        <li><strong>Work output:</strong> the physical activities, tools, and devices the worker uses</li>
+        <li><strong>Relationships with other persons:</strong> the communication and contact with others the job involves</li>
+        <li><strong>Job context:</strong> the physical and social conditions the work is done in</li>
+        <li><strong>Other job characteristics:</strong> schedules, job demands, and other features of the job</li>
+      </ul>
+
+      <p>Run a Disney performer through the PAQ, and some divisions would light up while others would barely register. Relationships with other persons would score high, since the whole job is entertaining guests, and so would job context, thanks to long shifts in a heavy costume on hot days. Mental processes would score much lower. Nobody expects Mickey to do a lot of long-range planning.</p>
+
+      <p>A trained analyst rates how much each element applies to the job, usually on a scale that runs from "does not apply" to "very substantial." Because every job is described with the same items, PAQ results can be compared across jobs that look nothing alike. That's useful when setting pay across a whole company, which may include jobs ranging from janitorial staff to Director of Marketing.</p>
+
+      <p>The PAQ is standardized and quantitative, so its results come out as numbers. That matters to scientists and data analysts who want to compare dozens or even hundreds of jobs. The price is that the PAQ is complex and often unwieldy to administer. Answering 194 detailed questions about a job is a lot to ask, and many of those questions come with sub-questions of their own. Try answering this question, modeled on the PAQ, from the perspective of a college student:</p>
+
+      <ul>
+        <li>Mark off each source of information you draw on during your work.
+          <ul>
+            <li>Written materials (books, reports, signs)</li>
+            <li>Quantitative materials (graphs, tables)</li>
+            <li>Pictorial materials (drawings, blueprints, maps, X-rays)</li>
+            <li>Visual displays (dials, gauges, signal lights)</li>
+            <li>Measuring devices (rulers, calipers, scales)</li>
+            <li>Verbal sources (spoken instructions, conversation)</li>
+          </ul>
+        </li>
+        <li>For each source you marked, how often do you use it?
+          <ul>
+            <li>0 = Does not apply · 1 = Nominal/very infrequent · 2 = Occasional · 3 = Moderate · 4 = Considerable · 5 = Very substantial</li>
+          </ul>
+        </li>
+        <li>For each source you marked, what level of expertise do you need to use it?
+          <ul>
+            <li>0 = Does not apply · 1 = Nominal/very little · 2 = A small amount · 3 = Moderate · 4 = Considerable · 5 = Very substantial</li>
+          </ul>
+        </li>
+        <li>For each source you marked, how much time do you spend with it in a given work week?
+          <ul>
+            <li>0 = Does not apply · 1 = Nominal/very infrequent · 2 = Occasional · 3 = Moderate · 4 = Considerable · 5 = Very substantial</li>
+          </ul>
+        </li>
+      </ul>
+
+      <p>How long would it take you to answer all of that? On the real PAQ, each of those 6 sources is a separate item with its own rating, so you'd have made it through just 6 of the 194 items, with 188 still to go. Clearly, the PAQ takes a highly trained analyst to complete, since it's too complex for a typical incumbent to fill out <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Ash &amp; Edgell, 1975)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Ash, R. A., &amp; Edgell, S. L. (1975). A note on the readability of the Position Analysis Questionnaire (PAQ). <em>Journal of Applied Psychology, 60</em>(6), 765–766.</span></span>.</p>
+
+      <p>Because the PAQ uses general items, it sometimes finds surprising similarities between jobs that most of us would consider completely unrelated. When researchers used it to analyze the job of homemaker, the occupations with the most similar PAQ profiles included police officer and airport maintenance chief <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Arvey &amp; Begalla, 1975)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Arvey, R. D., &amp; Begalla, M. E. (1975). Analyzing the homemaker job using the Position Analysis Questionnaire (PAQ). <em>Journal of Applied Psychology, 60</em>(4), 513–517.</span></span>. Does that mean being a homemaker is as dangerous and technical as those other jobs? Probably not. But it does point out that running a household involves handling emergencies, juggling schedules, and keeping a complicated operation running, a lot like those other jobs.</p>
+
+    </section>
+    <section id="s4-fja">
+      <h2>Functional Job Analysis</h2>
+
+      <p><span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Functional job analysis (FJA)<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Functional job analysis (FJA)</strong>A job analysis method that rates every job on the complexity of the worker's dealings with data, people, and things.<a class="glossary-link" href="#term-functional-job-analysis-fja" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> describes every job in terms of how the worker deals with data, people, and things <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Fine &amp; Wiley, 1971)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Fine, S. A., &amp; Wiley, W. W. (1971). <em>An introduction to functional job analysis</em>. W. E. Upjohn Institute for Employment Research.</span></span>. Each job gets a rating on all 3 scales, based on the most complex thing the worker does with each one. Table 2.4 shows the 3 scales.</p>
+
+      <div class="table-wrap" role="region" aria-labelledby="table2-4-caption" tabindex="0">
+        <table aria-describedby="table2-4-caption">
+          <caption id="table2-4-caption"><strong>Table 2.4.</strong> Worker Functions in Functional Job Analysis</caption>
+          <thead><tr><th scope="col">Level</th><th scope="col">Data</th><th scope="col">People</th><th scope="col">Things</th></tr></thead>
+          <tbody>
+            <tr><td>0</td><td>Synthesizing</td><td>Mentoring</td><td>Setting up</td></tr>
+            <tr><td>1</td><td>Coordinating</td><td>Negotiating</td><td>Precision working</td></tr>
+            <tr><td>2</td><td>Analyzing</td><td>Instructing</td><td>Operating-controlling</td></tr>
+            <tr><td>3</td><td>Compiling</td><td>Supervising</td><td>Driving-operating</td></tr>
+            <tr><td>4</td><td>Computing</td><td>Diverting</td><td>Manipulating</td></tr>
+            <tr><td>5</td><td>Copying</td><td>Persuading</td><td>Tending</td></tr>
+            <tr><td>6</td><td>Comparing</td><td>Speaking-signaling</td><td>Feeding-offbearing</td></tr>
+            <tr><td>7</td><td></td><td>Serving</td><td>Handling</td></tr>
+            <tr><td>8</td><td></td><td>Taking instructions-helping</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note"><em>Source:</em> <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">U.S. Department of Labor (1991)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>U.S. Department of Labor. (1991). <em>Dictionary of occupational titles</em> (4th ed., rev.). U.S. Government Printing Office.</span></span>.</p>
+
+      <p>On this scale, lower numbers mean more complex work, so a 0 is the most complex level and the highest number is the simplest.</p>
+
+      <p>Let's rate a Disney performer. There's no official rating for this job, so these numbers are our own estimates. People is the easy one: a 4, Diverting, which the scale defines as amusing others, usually through stage, screen, television, or radio. Entertaining guests is the whole job. Performers don't supervise, teach, negotiate with, or mentor anyone, so nothing higher on the people scale applies. Data and things both land at the bottom of their scales. The most complex thing a performer does with information is check that their costume, makeup, and autograph match Disney's official version of the character, which fits a 6, Comparing. With things, performers carry props, wave, and sign autographs, but they don't operate machinery or do precision work, which makes a 7, Handling. That gives the Disney performer a data-people-things profile of 6-4-7. Table 2.5 shows the official ratings for 3 real jobs to compare it with.</p>
+
+      <div class="table-wrap" role="region" aria-labelledby="table2-5-caption" tabindex="0">
+        <table aria-describedby="table2-5-caption">
+          <caption id="table2-5-caption"><strong>Table 2.5.</strong> Data, People, and Things Ratings for 3 Jobs</caption>
+          <thead><tr><th scope="col">Job</th><th scope="col">Data</th><th scope="col">People</th><th scope="col">Things</th></tr></thead>
+          <tbody>
+            <tr><td>Physician</td><td>1 Coordinating</td><td>0 Mentoring</td><td>1 Precision working</td></tr>
+            <tr><td>Preschool teacher</td><td>2 Analyzing</td><td>2 Instructing</td><td>7 Handling</td></tr>
+            <tr><td>Retail sales clerk</td><td>4 Computing</td><td>7 Serving</td><td>7 Handling</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note"><em>Source:</em> <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">U.S. Department of Labor (1991)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>U.S. Department of Labor. (1991). <em>Dictionary of occupational titles</em> (4th ed., rev.). U.S. Government Printing Office.</span></span>.</p>
+
+      <p>Notice what the ratings reveal. A family doctor works with data at a high level, mentors patients, and does precision work with instruments. A preschool teacher also works with fairly complex data, such as planning lessons and tracking each child's development, but tops out at instructing for people and simple handling for things. Retail sales clerks rate relatively low in complexity across data, people, and things, which means the job doesn't take much training. It also means a retail sales clerk is much easier to replace than a preschool teacher or a physician. That has a lot to do with how jobs get paid. When a job is low in complexity and easy to rehire for, employers usually don't pay much for it. Our Disney performer rates even lower than the retail clerk on data and the same on things, but well above the clerk on people.</p>
+
+      <p>FJA is quick and easy, and it makes jobs comparable across the whole economy. Critics argue it's overly simplistic, though, since it captures only the single most complex function on each scale. Its ratings can also be hard to pin down for a given job. A teacher's main role with people is clearly instruction (a 2 on the scale), but you could easily argue that the job also calls on teachers to mentor their students, which rates higher in complexity (a 0).</p>
+
+      <p>FJA has been useful in research on how people actually spend their time at work. In one study of more than 200 nursing assistants in nursing homes, FJA revealed that the assistants spent too little time on the people side of their jobs, like paying attention to residents, and too much time on data (paperwork) and things (such as changing bedding; <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Brannon et al., 1992)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Brannon, D., Streit, A., &amp; Smyer, M. A. (1992). The psychosocial quality of nursing home work. <em>Journal of Aging and Health, 4</em>(3), 369–389.</span></span>.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 7">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">In a functional job analysis, Job A is rated 1 on the data scale and Job B is rated 5. What does this mean?</p>
+        <div class="mcq-options" id="q7">
+        <div class="answer-option" onclick="selectMCQ(this,'q7')" role="button" tabindex="0"><span class="answer-letter">A</span><span>Job B works with data at a more complex level than Job A</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q7')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Job A spends less of the workday with data than Job B</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q7')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Job B should pay more than Job A</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q7')" role="button" tabindex="0"><span class="answer-letter">D</span><span>Job A works with data at a more complex level than Job B</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q7','D','On the FJA scales, lower numbers mean more complex work: 0 is the most complex level. A 1 (Coordinating) is more complex than a 5 (Copying). The ratings describe the most complex thing the worker does, not how much time the worker spends on it.')">Submit</button>
+        <div class="explanation-box" id="q7-exp"></div>
+      </div>
+    </section>
+    <section id="s4-cit">
+      <h2>The Critical Incidents Technique</h2>
+
+      <p>Ask people what makes a great Disney performer, and you'll hear words like "magical" and "friendly." Those sound nice, but you can't hire for "magical." Ask them instead to describe the best moment they've ever seen a performer pull off, and you'll get something you can actually use. That's the idea behind the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">critical incidents technique (CIT)<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Critical incidents technique (CIT)</strong>A job analysis method that collects specific examples of behavior that led to especially good or especially poor performance and sorts them into performance dimensions.<a class="glossary-link" href="#term-critical-incidents-technique-cit" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, which collects specific examples of behavior that led to especially good or especially bad performance. The method was first used to figure out why so many World War II pilot trainees were failing flight school <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Flanagan, 1954)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Flanagan, J. C. (1954). The critical incident technique. <em>Psychological Bulletin, 51</em>(4), 327–358.</span></span>.</p>
+
+      <p>A CIT analysis follows a few basic steps:</p>
+
+      <ol>
+        <li><strong>Collect incidents.</strong> The analyst asks SMEs to describe either good or bad incidents, with prompts like these: "Think of the last time you saw a fellow performer handle a guest especially well. What led up to it? What exactly did the performer do? Why did it work so well?" Or: "Think of the worst performance you've ever seen from a fellow performer. What did that person do? What happened as a result?"</li>
+        <li><strong>Gather a lot of them.</strong> A thorough CIT analysis may collect hundreds of incidents from many SMEs.</li>
+        <li><strong>Sort the incidents into categories.</strong> Similar incidents are grouped together, and each group becomes a dimension of job performance.</li>
+        <li><strong>Count.</strong> The number of incidents in each category shows which dimensions matter most.</li>
+      </ol>
+
+      <p>For the Disney performer job, one incident might read: "A little boy in a wheelchair was stuck at the back of a crowd waiting to meet Goofy. Goofy spotted him, waved the crowd aside, and walked over to give him the first hug." Dozens of incidents like that one would point to a performance dimension such as "spotting guests who need extra attention."</p>
+
+      <p>Sorting incidents takes judgment, though, and the people who supply them don't always agree with the experts. In one analysis of university instructors, some students described lecturing on material that wasn't in the textbook as an example of <em>bad</em> teaching <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Aamodt et al., 1986)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Aamodt, M. G., Reardon, C., &amp; Kimbrough, W. W. (1986). The critical incident technique revisited. <em>Journal of Police and Criminal Psychology, 2</em>, 48–59.</span></span>. Most instructors would call that the whole point of a lecture.</p>
+
+      <p>The CIT is excellent at providing real-world examples drawn from workers' authentic experiences, and those stories can uncover parts of a job that other methods miss. A task inventory for Disney performers would list signing autographs and posing for photos. It would probably never think to ask about the character attendant, the cast member who stands beside a fur character, manages the line, and keeps an eye out for a performer whose costume makes it hard to see. Performers' stories, good and bad, might reveal that working smoothly with that attendant is one of the most important parts of the job.</p>
+
+      <p>Those stories come with a catch. The technique relies on people's memories and honesty, which makes it highly subjective. Run a CIT with 2 different groups of employees, and you'll get 2 completely different sets of stories to draw from, which makes CIT analyses hard to compare, even for the same job. And because the CIT focuses on extreme examples, it tends to skip the routine duties that make up most of a workday.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 8">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">To build a performance evaluation for 911 dispatchers, an analyst asks experienced dispatchers to describe the best and worst calls they've seen a coworker handle, then sorts hundreds of these stories into categories. Which method is this, and what is one drawback?</p>
+        <div class="mcq-options" id="q8">
+        <div class="answer-option" onclick="selectMCQ(this,'q8')" role="button" tabindex="0"><span class="answer-letter">A</span><span>The critical incidents technique; it tends to skip routine duties</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q8')" role="button" tabindex="0"><span class="answer-letter">B</span><span>The Position Analysis Questionnaire; it needs a highly trained analyst</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q8')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Functional job analysis; it captures only the most complex function</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q8')" role="button" tabindex="0"><span class="answer-letter">D</span><span>A task inventory; workers may claim bogus tasks</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q8','A','Collecting specific examples of especially good and bad performance and sorting them into dimensions is the critical incidents technique (Flanagan, 1954). Because it focuses on extreme examples, it tends to miss the routine duties that make up most of a workday, and its stories depend on people\'s memories.')">Submit</button>
+        <div class="explanation-box" id="q8-exp"></div>
+      </div>
+    </section>
+    <section id="s4-other">
+      <h2>Other Techniques</h2>
+
+      <p>Dozens of other structured job analysis instruments exist, far too many to list here. However, 2 others are noteworthy for their focus on parts of the job that other techniques tend to miss.</p>
+
+      <p>The <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Fleishman Job Analysis Survey (F-JAS)<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Fleishman Job Analysis Survey (F-JAS)</strong>A job analysis instrument in which raters judge how much of each of 52 abilities a job requires, using scales anchored by examples of everyday tasks.<a class="glossary-link" href="#term-fleishman-job-analysis-survey-f-jas" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> focuses entirely on abilities. It was built on decades of research by psychologist Edwin Fleishman, who developed a detailed list of 52 human abilities, from written comprehension to arm-hand steadiness. Raters judge how much of each ability a job requires, using 7-point scales anchored by examples of everyday tasks <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Fleishman &amp; Reilly, 1992)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Fleishman, E. A., &amp; Reilly, M. E. (1992). <em>Administrator's guide for the Fleishman Job Analysis Survey (F-JAS)</em>. Consulting Psychologists Press.</span></span>. Figure 2.8 shows how the written comprehension scale works.</p>
+
+      <figure class="textbook-figure figure-portrait">
+        <img src="img/fjas-written-comprehension.webp" alt="Vertical rating scale from 1 to 7 titled Written Comprehension: How much of this ability is needed to perform the job? Three anchors point to spots on the scale: read a highway sign near 1.5, understand an apartment lease near 4.5, and follow a repair manual for a missile guidance system near 6.5.">
+        <figcaption><strong>Figure 2.8.</strong> Is your job closer to reading a lease or repairing a missile? Anchors like these keep one rater's "high" from being another rater's "medium."</figcaption>
+      </figure>
+
+      <p>Those anchors are a big part of what makes the F-JAS useful. Without them, "a lot of written comprehension" means something different to every rater. With them, everyone is rating against the same everyday examples. And because the same 52 abilities apply to every job, the results can be compared across the whole economy. Fleishman's abilities also came out of decades of research with ability tests, so once an analysis shows that a job needs, say, arm-hand steadiness, an employer has a good idea of what to test applicants for. That combination of consistent ratings, comparable results, and a direct link to hiring tests is why O*NET adopted Fleishman's list as the foundation for its own abilities section <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Peterson et al., 2001)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Peterson, N. G., Mumford, M. D., Borman, W. C., Jeanneret, P. R., Fleishman, E. A., Levin, K. Y., Campion, M. A., Mayfield, M. S., Morgeson, F. P., Pearlman, K., Gowing, M. K., Lancaster, A. R., Silver, M. B., &amp; Dye, D. M. (2001). Understanding work using the Occupational Information Network (O*NET): Implications for practice and research. <em>Personnel Psychology, 54</em>(2), 451–492.</span></span>.</p>
+
+      <p>For a Disney performer, 3 of Fleishman's abilities would likely top the list. Stamina keeps a performer going through set after set in a heavy costume in the heat. Gross body coordination lets them dance in a parade and move like their character while wearing a bulky costume. And for face characters, oral expression lets them chat with guests in the character's voice.</p>
+
+      <p>The <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Personality-Related Position Requirements Form (PPRF)<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Personality-Related Position Requirements Form (PPRF)</strong>A job analysis instrument that identifies which personality traits a job requires.<a class="glossary-link" href="#term-personality-related-position-requirements-form-pprf" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> focuses on personality, which most job analysis methods ignore <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Raymark et al., 1997)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Raymark, P. H., Schmit, M. J., &amp; Guion, R. M. (1997). Identifying potentially useful personality constructs for employee selection. <em>Personnel Psychology, 50</em>(3), 723–736.</span></span>. Its 107 items cover 12 personality dimensions that fall under the Big Five personality traits: openness to experience, conscientiousness, extraversion, agreeableness, and emotional stability. For each item, SMEs rate whether a behavior linked to a trait is not required, helpful, or essential for doing the job well. For Disney performers, behaviors tied to extraversion would almost certainly be rated essential. For an overnight data entry clerk, probably not.</p>
+
+      <p>The PPRF matters because an organization that wants to use personality tests in hiring needs evidence that the traits it's testing for actually matter for the job.</p>
+
+    </section>
+    <section id="s4-choosing">
+      <h2>Choosing a Method</h2>
+
+      <p>Every job analysis technique has to balance 2 goals. <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Specificity<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Specificity</strong>How much detail a job analysis method captures about one particular job.<a class="glossary-link" href="#term-specificity" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> is how much detail a method captures about one particular job. <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Generalizability<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Generalizability</strong>How easily a job analysis method's results can be compared across different jobs.<a class="glossary-link" href="#term-generalizability" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> is how easily a method's results can be compared across different jobs. Gaining one usually means giving up some of the other. Methods like the CIT describe one job in rich detail, but their results are hard to compare across jobs. Standardized methods, like the PAQ and FJA, describe every job in the same terms, so you can compare a homemaker with a police officer if you so choose. However, they can miss the details that make each job unique.</p>
+
+      <p>Which methods do job analysts themselves prefer? When researchers surveyed experienced analysts, they rated the PAQ as the most standardized but also the least useful. They rated the CIT as the most useful but also the least standardized <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Levine et al., 1980, 1983)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>References</strong>Levine, E. L., Ash, R. A., &amp; Bennett, N. (1980). Exploratory comparative study of four job analysis methods. <em>Journal of Applied Psychology, 65</em>(5), 524–535. | Levine, E. L., Ash, R. A., Hall, H., &amp; Sistrunk, F. (1983). Evaluation of job analysis methods by experienced job analysts. <em>Academy of Management Journal, 26</em>(2), 339–348.</span></span>. There are always trade-offs to be made, which means there's no one best method.</p>
+
+      <p>The right choice depends on what the job analysis is for. Worker-focused methods that identify KSAOs work best for hiring and training, while task-focused methods work best for writing job descriptions and redesigning jobs. Most good job analyses combine several methods. Table 2.6 compares the techniques discussed in this chapter.</p>
+
+      <div class="table-wrap" role="region" aria-labelledby="table2-6-caption" tabindex="0">
+        <table aria-describedby="table2-6-caption">
+          <caption id="table2-6-caption"><strong>Table 2.6.</strong> Structured Job Analysis Techniques Compared</caption>
+          <thead><tr><th scope="col">Technique</th><th scope="col">What it focuses on</th><th scope="col">Best used for</th><th scope="col">Strengths</th><th scope="col">Weaknesses</th></tr></thead>
+          <tbody>
+            <tr><td>Job element method (KSAOs)</td><td>The worker's knowledge, skills, abilities, and other characteristics</td><td>Hiring and training</td><td>Simple; well established; easy for SMEs to understand</td><td>The K, S, A, and O categories blur together</td></tr>
+            <tr><td>Position Analysis Questionnaire (PAQ)</td><td>General worker behaviors</td><td>Comparing jobs; setting pay</td><td>Standardized; quantitative</td><td>Long and complex; needs a trained analyst</td></tr>
+            <tr><td>Functional job analysis (FJA)</td><td>The worker's highest level of work with data, people, and things</td><td>Classifying many jobs quickly</td><td>Quick; easy; comparable across jobs</td><td>Simplistic; ratings can be hard to pin down</td></tr>
+            <tr><td>Critical incidents technique (CIT)</td><td>Specific examples of very good and very poor performance</td><td>Performance appraisal and training</td><td>Real examples; uncovers hidden parts of the job</td><td>Subjective; hard to compare; skips routine duties</td></tr>
+            <tr><td>Fleishman Job Analysis Survey (F-JAS)</td><td>Abilities</td><td>Hiring</td><td>Detailed scales anchored by examples</td><td>Covers abilities only</td></tr>
+            <tr><td>Personality-Related Position Requirements Form (PPRF)</td><td>Personality traits</td><td>Hiring with personality tests</td><td>Links personality to job requirements</td><td>Covers personality only; less research so far</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+    </section>
+  </section>
+
+  <!-- ─── SECTION 5: WHAT IS A JOB WORTH? ─── -->
+  <section id="section5">
+    <h1><span class="section-num">2.5</span> What Is a Job Worth?</h1>
+
+    <p>Since 2022, Hannah Williams has been walking up to strangers on the street, holding out a microphone, and asking them what they do for a living and how much they make. Her video series, <em>Salary Transparent Street</em>, has published hundreds of these interviews, and they regularly draw millions of views <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Burleigh, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Burleigh, E. (2026, July 26). This millennial job-hopped every 6 months to $90K by the time she was 23, then left it behind to become a salary negotiation guru. <em>Fortune</em>. https://fortune.com/2026/07/26/hannah-williams-salary-transparent-street-millennial-job-hopped-90k-at-23-become-salary-negotiation-guru/</span></span>. Williams started the series after learning how much <em>pay secrecy</em> had cost her. When a recruiter offered her about $25,000 more for a job with the same title she already had, her employer refused to give her a raise <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Burleigh, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Burleigh, E. (2026, July 26). This millennial job-hopped every 6 months to $90K by the time she was 23, then left it behind to become a salary negotiation guru. <em>Fortune</em>. https://fortune.com/2026/07/26/hannah-williams-salary-transparent-street-millennial-job-hopped-90k-at-23-become-salary-negotiation-guru/</span></span>.</p>
+
+    <p>The interviews are hard to stop watching. In one compilation, people with jobs you've likely never heard of discuss what they earn <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Salary Transparent Street, 2026c<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Salary Transparent Street. (2026c, August 9). <em>These unconventional jobs actually exist... how much do they make?</em> [Video]. YouTube. https://www.youtube.com/watch?v=4gAmc8GPK0Q</span></span>; <a href="https://www.youtube.com/watch?v=4gAmc8GPK0Q" target="_blank" rel="noopener">youtube.com/watch?v=4gAmc8GPK0Q</a>). In another, professional performers reveal how much they make, and the answers range wider than you might guess <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Salary Transparent Street, 2026b<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Salary Transparent Street. (2026b, July 26). <em>How much do the performers we interviewed make?</em> [Video]. YouTube. https://www.youtube.com/watch?v=b24T573yjao</span></span>; <a href="https://www.youtube.com/watch?v=b24T573yjao" target="_blank" rel="noopener">youtube.com/watch?v=b24T573yjao</a>).</p>
+
+    <p>Behind every one of those salaries is a decision about what the job is worth. Making that decision systematically is called <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">job valuation<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Job valuation</strong>The process of determining how much a job is worth to an organization, which helps set its pay.<a class="glossary-link" href="#term-job-valuation" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>: determining how much a job is worth to the organization, which helps set its pay.</p>
+
+    <section id="s5-points">
+      <h2>Compensable Factors and the Point Method</h2>
+
+      <p>Job valuation starts with a decision about what the organization is willing to pay for. These job characteristics are called <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">compensable factors<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Compensable factors</strong>The job characteristics an organization chooses to pay for, such as education, responsibility, physical effort, and working conditions.<a class="glossary-link" href="#term-compensable-factors" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, and they usually include things like education and training, responsibility, physical effort, and working conditions. The most common way to turn those factors into pay is the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">point method<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Point method</strong>A job valuation method that assigns points to jobs based on compensable factors and compares the totals with pay.<a class="glossary-link" href="#term-point-method" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, which works like this:</p>
+
+      <ol>
+        <li><strong>Choose the compensable factors</strong> that matter to the organization.</li>
+        <li><strong>Define levels</strong> within each factor, from low to high.</li>
+        <li><strong>Assign points</strong> to each level. Factors the organization considers more important get more points.</li>
+        <li><strong>Rate each job</strong> on every factor, and add up its points.</li>
+        <li><strong>Compare the points with what each job currently pays.</strong></li>
+      </ol>
+
+      <p>Take Soggy Waffle Studios, a small (and fictional) video game company with 4 kinds of jobs: game designers, artists, coders, and testers. Table 2.7 shows a simple point system the owner might use, and Table 2.8 shows how the studio's 4 jobs score.</p>
+
+      <div class="table-wrap" role="region" aria-labelledby="table2-7-caption" tabindex="0">
+        <table aria-describedby="table2-7-caption">
+          <caption id="table2-7-caption"><strong>Table 2.7.</strong> A Simple Point System for Soggy Waffle Studios</caption>
+          <thead><tr><th scope="col">Compensable factor</th><th scope="col">Level 1</th><th scope="col">Level 2</th><th scope="col">Level 3</th><th scope="col">Level 4</th></tr></thead>
+          <tbody>
+            <tr><td>Education and training</td><td>50</td><td>100</td><td>150</td><td>200</td></tr>
+            <tr><td>Responsibility</td><td>75</td><td>150</td><td>225</td><td>300</td></tr>
+            <tr><td>Creativity</td><td>40</td><td>80</td><td>120</td><td>160</td></tr>
+            <tr><td>Working conditions</td><td>20</td><td>40</td><td>60</td><td>80</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note"><em>Note:</em> The owner swapped physical effort for creativity, since nobody at a game studio lifts anything heavier than an energy drink. Responsibility carries the most points because the owner decided it matters most. A different owner could make a different choice.</p>
+
+      <div class="table-wrap" role="region" aria-labelledby="table2-8-caption" tabindex="0">
+        <table aria-describedby="table2-8-caption">
+          <caption id="table2-8-caption"><strong>Table 2.8.</strong> Point Totals and Current Pay for 4 Jobs at Soggy Waffle Studios</caption>
+          <thead><tr><th scope="col">Job</th><th scope="col">Education</th><th scope="col">Responsibility</th><th scope="col">Creativity</th><th scope="col">Working conditions</th><th scope="col">Total points</th><th scope="col">Current hourly pay</th></tr></thead>
+          <tbody>
+            <tr><td>Tester</td><td>50</td><td>75</td><td>40</td><td>60</td><td>225</td><td>$20.00</td></tr>
+            <tr><td>Coder</td><td>150</td><td>150</td><td>80</td><td>20</td><td>400</td><td>$52.00</td></tr>
+            <tr><td>Artist</td><td>100</td><td>150</td><td>160</td><td>20</td><td>430</td><td>$32.00</td></tr>
+            <tr><td>Game designer</td><td>100</td><td>225</td><td>160</td><td>20</td><td>505</td><td>$38.00</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note"><em>Note:</em> All jobs and pay rates are hypothetical. Testers earn more points for working conditions because of the repetitive work and long hours before a game's release.</p>
+
+      <p>The next step is to plot each job's points against its pay and draw the line that best fits the jobs, called the <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">wage trend line<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Wage trend line</strong>A line showing the relationship between job valuation points and pay across an organization's jobs.<a class="glossary-link" href="#term-wage-trend-line" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> (Figure 2.9). Jobs that fall well below the line are underpaid compared with the organization's other jobs. Jobs well above the line are overpaid.</p>
+
+      <figure class="textbook-figure">
+        <img src="img/wage-trend-line.webp" alt="Scatterplot of job valuation points against hourly pay for four jobs. The tester (225 points, $20 an hour), artist (430 points, $32), and game designer (505 points, $38) sit on or near a straight wage trend line inside a shaded band labeled acceptable range. The coder (400 points, $52) sits well above the band, labeled above the line: paid more than its points predict.">
+        <figcaption><strong>Figure 2.9.</strong> The wage trend line shows what the organization's own point system says each job should pay. Jobs far from the line need a closer look.</figcaption>
+      </figure>
+
+      <p>At Soggy Waffle, the coders sit well above the line. Their job earns fewer points than the artist's or the game designer's, yet it pays $14 more an hour than the designer's job and $20 more than the artist's. The trend line says a 400-point job should pay about $31 an hour. Are the coders overpaid? According to the point system, yes. According to the job market, probably not. Coders can work for banks, hospitals, and tech companies, not just game studios, so Soggy Waffle has to pay close to what those employers pay, or it won't have coders for long. When an organization deliberately pays a job outside its trend line because of the job market, the practice is called <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">exceptioning<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Exceptioning</strong>Deliberately paying a job above or below the organization's wage trend line, usually because of the job market.<a class="glossary-link" href="#term-exceptioning" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>.</p>
+
+      <p>Notice that every number in Table 2.7 reflects a choice. Whoever picks the compensable factors and decides how many points each one is worth is deciding what the organization values. A hospital that gives the most points to "responsibility for human life" will end up with a different pay structure from one that gives the most points to "number of people supervised."</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 9">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">A hospital's point system rates its nursing jobs and its IT security jobs about the same, but the hospital pays IT security analysts far above its wage trend line because banks and tech companies compete to hire them. This practice is called:</p>
+        <div class="mcq-options" id="q9">
+        <div class="answer-option" onclick="selectMCQ(this,'q9')" role="button" tabindex="0"><span class="answer-letter">A</span><span>Comparable worth</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q9')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Devaluation</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q9')" role="button" tabindex="0"><span class="answer-letter">C</span><span>Exceptioning</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q9')" role="button" tabindex="0"><span class="answer-letter">D</span><span>A pay audit</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q9','C','Exceptioning is deliberately paying a job outside the organization\'s wage trend line because of the job market, like Soggy Waffle Studios paying its coders more than their points predict so it doesn\'t lose them to other employers.')">Submit</button>
+        <div class="explanation-box" id="q9-exp"></div>
+      </div>
+    </section>
+    <section id="s5-equity">
+      <h2>Internal and External Equity</h2>
+
+      <p>In December 2023, Shohei Ohtani signed a 10-year, $700 million contract with the Los Angeles Dodgers. At the time, it was the most expensive contract in the history of North American professional sports <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Gonzalez, 2023)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Gonzalez, A. (2023, December 11). Sources: Shohei Ohtani to defer $680M in Dodgers contract. <em>ESPN</em>. https://www.espn.com/mlb/story/_/id/39092632/shohei-ohtani-defer-680m-deal-dodgers-sources</span></span>. Meanwhile, the highest-paid physicians in the United States, neurosurgeons, earn an average of about $829,000 a year <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Doximity, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Doximity. (2026). <em>Physician compensation report 2026</em>. https://www.doximity.com/reports/physician-compensation-report/2026</span></span>. On paper, Ohtani's contract is worth $70 million a year, about as much as 84 neurosurgeons earn combined.</p>
+
+      <p>Run both jobs through a point system. Neurosurgeons need 4 years of college, 4 years of medical school, and about 7 years of residency. They hold patients' lives in their hands every day. A baseball player would lose to a neurosurgeon on nearly every compensable factor a point system could measure. Why, then, does the market pay Ohtani so much more?</p>
+
+      <p>Because a point system only measures <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">internal equity<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Internal equity</strong>The fairness of pay across different jobs within the same organization.<a class="glossary-link" href="#term-internal-equity" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, the fairness of pay across jobs inside one organization. The job market decides <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">external equity<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>External equity</strong>How an organization's pay for a job compares with what other organizations pay for similar work.<a class="glossary-link" href="#term-external-equity" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, how an organization's pay compares with what other organizations pay for similar work. Only a handful of people on Earth can hit and pitch at Ohtani's level, and his games draw fans, TV viewers, and sponsors. The Dodgers aren't paying for his education or his working conditions. They're paying what it took to keep 29 other teams from signing him.</p>
+
+      <p>Organizations check external equity with <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">salary surveys<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Salary surveys</strong>Collections of data on what different employers pay for similar jobs.<a class="glossary-link" href="#term-salary-surveys" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, which collect data on what other employers pay for similar jobs. These data come from government sources like the Bureau of Labor Statistics (the same source behind O*NET's wage figures), from industry groups, and from websites where employees share their pay. With survey data in hand, an organization decides on its market position: pay above the market to attract top talent, pay at the market, or pay below the market and try to make up the difference with benefits, flexibility, or a great place to work.</p>
+
+      <aside class="fact-box">
+        <p><strong class="fact-label">How Much Is a CEO Worth?</strong> In 2025, the CEOs of the 350 largest U.S. companies earned an average of $27.9 million, about 325 times as much as the typical worker <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Economic Policy Institute, 2026)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Economic Policy Institute. (2026). <em>CEO pay surged in 2025: CEOs are paid 325 times as much as the typical worker</em>. https://www.epi.org/blog/ceo-pay-surged-in-2025-ceos-are-paid-325-times-as-much-as-the-typical-worker/</span></span>. Is that justified? Economists disagree. One explanation is that CEO pay tracks the size of the companies CEOs run. As the largest U.S. companies grew about 6-fold in market value from 1980 to 2003, CEO pay grew about 6-fold too <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Gabaix &amp; Landier, 2008)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Gabaix, X., &amp; Landier, A. (2008). Why has CEO pay increased so much? <em>Quarterly Journal of Economics, 123</em>(1), 49–100.</span></span>. Another explanation is that CEOs have enough influence over the boards that set their pay to push it above what a competitive market would produce <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Bebchuk &amp; Fried, 2004)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Bebchuk, L., &amp; Fried, J. (2004). <em>Pay without performance: The unfulfilled promise of executive compensation</em>. Harvard University Press.</span></span>. Notice that neither explanation involves a point system. If you want to hear a former CEO answer the Salary Transparent Street question, Hannah Williams interviewed Jim Keyes, the former CEO of 7-Eleven and Blockbuster <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Salary Transparent Street, 2026a<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Salary Transparent Street. (2026a, May 31). <em>How much do you make? Jim Keyes, former CEO of 7-Eleven and Blockbuster</em> [Video]. YouTube. https://www.youtube.com/watch?v=ncIKKRINvEs</span></span>; <a href="https://www.youtube.com/watch?v=ncIKKRINvEs" target="_blank" rel="noopener">youtube.com/watch?v=ncIKKRINvEs</a>).</p>
+      </aside>
+
+    </section>
+    <section id="s5-pay-gap">
+      <h2>The Gender Pay Gap and Comparable Worth</h2>
+
+      <p>In 2025, women who worked full time earned a median of $1,089 a week, or 82.1% of the $1,326 earned by men <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(U.S. Bureau of Labor Statistics [BLS], 2026a)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>U.S. Bureau of Labor Statistics. (2026a, January 28). <em>Usual weekly earnings of wage and salary workers: 2025</em> [News release]. https://www.bls.gov/news.release/archives/wkyeng_01282026.htm</span></span>. The gender gap has narrowed a lot since 1979, when women earned 62% of what men did, but most of that progress happened before the mid-2000s <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(BLS, n.d.)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>U.S. Bureau of Labor Statistics. (n.d.). <em>Highlights of women's earnings in 2024</em>. Retrieved December 17, 2026, from https://www.bls.gov/opub/reports/womens-earnings/2024/home.htm</span></span>. Over the past 20 years, the gap has remained stubbornly persistent.</p>
+
+      <p>Why does this gap still persist? Men and women tend to work in different occupations and industries, and men are overrepresented in the ones with higher average pay. Women make up only about 20% of software developers and 33% of chief executives, for example, but 79% of elementary and middle school teachers and more than 80% of social workers <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(BLS, 2026b)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>U.S. Bureau of Labor Statistics. (2026b). <em>Employed persons by detailed occupation, sex, race, and Hispanic or Latino ethnicity</em> [Table 11, Labor force statistics from the Current Population Survey, 2025 annual averages]. Retrieved December 18, 2026, from https://www.bls.gov/cps/cpsaat11.htm</span></span>. Differences in occupation and industry explain about half of the gender gap <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Blau &amp; Kahn, 2017)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Blau, F. D., &amp; Kahn, L. M. (2017). The gender wage gap: Extent, trends, and explanations. <em>Journal of Economic Literature, 55</em>(3), 789–865.</span></span>. On top of that, men tend to work longer hours and build up more years of experience over their careers, largely because they take less time off to raise children than women do <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Bertrand et al., 2010)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Bertrand, M., Goldin, C., &amp; Katz, L. F. (2010). Dynamics of the gender gap for young professionals in the financial and corporate sectors. <em>American Economic Journal: Applied Economics, 2</em>(3), 228–255.</span></span>. However, even after accounting for every factor researchers can measure, a meaningful part of the gap remains unexplained <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Blau &amp; Kahn, 2017)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Blau, F. D., &amp; Kahn, L. M. (2017). The gender wage gap: Extent, trends, and explanations. <em>Journal of Economic Literature, 55</em>(3), 789–865.</span></span>.</p>
+
+      <p>One study offers a clue about what's going on inside that unexplained part. Researchers tracked U.S. occupations across 50 years of census data, from 1950 to 2000. When more women entered a specific occupation, its pay tended to drop in the following decade <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Levanon et al., 2009)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Levanon, A., England, P., &amp; Allison, P. (2009). Occupational feminization and pay: Assessing causal dynamics using 1950–2000 U.S. census data. <em>Social Forces, 88</em>(2), 865–891.</span></span>. The researchers concluded that this fit a pattern called <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">devaluation<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Devaluation</strong>The pattern in which work becomes less valued, and paid less, because women do it.<a class="glossary-link" href="#term-devaluation" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, which is when work becomes less valued simply because women do it. Recreation work, like leading summer camps and working in parks, is a striking example. It went from mostly male to mostly female between 1950 and 2000, and over the same period, its median hourly pay fell 57 percentage points after adjusting for inflation <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Miller, 2016)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Miller, C. C. (2016, March 18). As women take over a male-dominated field, the pay drops. <em>The New York Times</em>. https://www.nytimes.com/2016/03/20/upshot/as-women-take-over-a-male-dominated-field-the-pay-drops.html</span></span>.</p>
+
+      <p>Negotiation plays a part, too. On average, men negotiate slightly better outcomes than women do <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Stuhlmacher &amp; Walters, 1999)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Stuhlmacher, A. F., &amp; Walters, A. E. (1999). Gender differences in negotiation outcome: A meta-analysis. <em>Personnel Psychology, 52</em>(3), 653–677.</span></span>. It's unclear whether that's because men do a better job negotiating their salaries or because employers are simply more willing to pay men more when they do negotiate. In one set of experiments, evaluators penalized women more than men for asking for higher pay <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Bowles et al., 2007)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Bowles, H. R., Babcock, L., &amp; Lai, L. (2007). Social incentives for gender differences in the propensity to initiate negotiations: Sometimes it does hurt to ask. <em>Organizational Behavior and Human Decision Processes, 103</em>(1), 84–103.</span></span>. Men also negotiate their own salaries more often than women do, which gives them more chances to raise their pay, though the difference is small and has shrunk over the past few decades <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Kugler et al., 2018)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Kugler, K. G., Reif, J. A. M., Kaschner, T., &amp; Brodbeck, F. C. (2018). Gender differences in the initiation of negotiations: A meta-analysis. <em>Psychological Bulletin, 144</em>(2), 198–222.</span></span>. Because past salaries can carry old pay gaps into new jobs, California bans employers from asking applicants about their salary history, and applicants can ask for the job's preestablished pay scale <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Cal. Lab. Code § 432.3)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Cal. Lab. Code § 432.3.</span></span>.</p>
+
+      <p>There are 2 broadly different approaches to ensuring fair pay. The <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Equal Pay Act<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Equal Pay Act</strong>A 1963 federal law requiring that men and women who do substantially the same work in the same workplace receive equal pay.<a class="glossary-link" href="#term-equal-pay-act" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> of 1963 requires equal pay for <em>equal work</em>: men and women who do substantially the same job in the same workplace must be paid the same <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Equal Pay Act of 1963)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Equal Pay Act of 1963, 29 U.S.C. § 206(d).</span></span>. <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">Comparable worth<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Comparable worth</strong>The principle that jobs of equal value to an organization should receive equal pay, even if the jobs are different.<a class="glossary-link" href="#term-comparable-worth" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span> goes further, though it isn't required by federal law. It holds that jobs of equal <em>value</em> to an organization should be paid the same, even when the jobs themselves are different. Under comparable worth, if a point system rates a library assistant and a maintenance worker at the same number of points, they should get the same pay, whatever the job market says.</p>
+
+      <p>Comparable worth remains controversial. Supporters argue that market rates have old discrimination baked into them, and that job valuation is the best tool available for correcting it. Critics argue that choosing compensable factors is a value judgment (should creativity really be worth more than working conditions at Soggy Waffle?), and that overriding the market can create shortages in some jobs and surpluses in others.</p>
+
+      <p>Many organizations take a narrower approach by checking their own pay. In a <span class="key-term" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">pay audit<span class="key-term-icon">i</span><span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Pay audit</strong>A comparison of the pay of employees in the same job to find differences that legitimate factors can't explain.<a class="glossary-link" href="#term-pay-audit" onclick="event.stopPropagation()">View in glossary &rarr;</a></span></span>, an organization compares the pay of employees in the same job to see whether the differences can be explained by legitimate factors, such as experience, performance, or the shifts they work. Say 2 testers at Soggy Waffle Studios were hired the same month, have similar performance reviews, and work the same hours, but one earns $1.50 an hour more than the other. If nothing in their records explains the difference, the studio should fix it.</p>
+
+      <p>The software company Salesforce has run pay audits since 2015. By 2019, it had spent $10.3 million adjusting salaries. Its 2019 audit found that 5% of its 35,000 employees needed a pay adjustment. The twist? Of the employees who got raises, 39% were women and 54% were men, and the remaining 7% were adjusted for differences by race and ethnicity <span class="citation" tabindex="0" onclick="togglePopup(this)" onkeydown="if(event.key==='Enter')togglePopup(this)">(Robbins, 2019)<span class="popup-box" role="tooltip"><button class="popup-close" onclick="event.stopPropagation();this.parentElement.classList.remove('active')" aria-label="Close">×</button><strong>Reference</strong>Robbins, C. (2019, April 2). <em>2019 Salesforce equal pay update</em>. Salesforce. https://www.salesforce.com/blog/equal-pay-update-2019/</span></span>. A good pay audit looks for unexplained differences in every direction.</p>
+
+
+      <div class="question-block" role="region" aria-label="Practice question 10">
+        <div class="question-type-label">Multiple Choice</div>
+        <p class="question-text">A city finds that its library assistants (mostly women) and its maintenance workers (mostly men) earn the same number of job valuation points, but the maintenance workers are paid more. A council member proposes raising the library assistants' pay to match. This proposal is based on:</p>
+        <div class="mcq-options" id="q10">
+        <div class="answer-option" onclick="selectMCQ(this,'q10')" role="button" tabindex="0"><span class="answer-letter">A</span><span>The Equal Pay Act</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q10')" role="button" tabindex="0"><span class="answer-letter">B</span><span>Comparable worth</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q10')" role="button" tabindex="0"><span class="answer-letter">C</span><span>External equity</span></div>
+        <div class="answer-option" onclick="selectMCQ(this,'q10')" role="button" tabindex="0"><span class="answer-letter">D</span><span>The Peter Principle</span></div>
+        </div>
+        <button class="submit-btn" onclick="submitMCQ('q10','B','Comparable worth holds that jobs of equal value to an organization should be paid the same, even when the jobs are different. The Equal Pay Act only requires equal pay for substantially the same work, so it wouldn\'t cover 2 different jobs like these. Comparable worth isn\'t required by federal law.')">Submit</button>
+        <div class="explanation-box" id="q10-exp"></div>
+      </div>
+    </section>
+  </section>
+
+  <!-- ─── SECTION 6: CONCLUSION: BACK TO THAT ENTRY-LEVEL POSTING ─── -->
+  <section id="section6">
+    <h1><span class="section-num">2.6</span> Conclusion: Back to That Entry-Level Posting</h1>
+
+    <p>Remember the entry-level job that asked for 3 years of experience? A job analysis would ask 2 questions about that requirement. Does 3 years of experience actually predict who will do the job well? And could a new hire learn the same skills in training instead? If the answers are no and yes, the requirement belongs in the trash, and the organization will find better employees by hiring for the KSAOs the job really requires.</p>
+
+    <p>Oscar Mayer seems to understand this. It doesn't ask its Hotdoggers for 3 years of experience driving a 27-foot hot dog, which is lucky, since almost nobody on Earth has it. It hires for what the job actually involves: talking to strangers, pitching reporters, making videos, and keeping a giant hot dog on the road.</p>
+
+    <p>Whatever career you choose, you'll read job descriptions, fill out applications, and negotiate pay, and someday you may write a job description or set a pay range yourself. When you do, you'll know what should be behind every line.</p>
+
+  </section>
+
+  <!-- ─── STUDY GUIDE ─── -->
+  <section class="study-guide-section" id="study-guide">
+    <h2 class="study-guide-title">Study Guide</h2>
+    <p class="study-guide-intro">After reading this chapter, you should be able to answer each of the questions below. Use your own words where possible, and support your answers with examples from the chapter.</p>
+
+    <h3><span class="section-num">2.1</span> What Is Job Analysis?</h3>
+    <ol class="study-guide-list">
+      <li>What is job analysis? Using the Hotdogger or video game tester example, explain what can go wrong when an organization hires without one.</li>
+      <li>What is the Peter Principle? Describe the evidence from the study of salespeople and their promotions, and explain how job analysis could help organizations avoid the problem.</li>
+      <li>What is a job description, and what are its main parts? How does job crafting cause job descriptions to go out of date?</li>
+    </ol>
+
+    <h3><span class="section-num">2.2</span> Gathering Information About a Job</h3>
+    <ol class="study-guide-list" start="4">
+      <li>Compare interviews, task inventories, job diaries, observation, and participation as ways to gather information about a job. Which 2 methods would you combine to analyze the job of a barista, and why?</li>
+      <li>Why do task inventories ask about both how often a task is performed and how important it is? What are bogus tasks, and why do analysts include them?</li>
+    </ol>
+
+    <h3><span class="section-num">2.3</span> O*NET: A Job Analysis of (Almost) Every Job</h3>
+    <ol class="study-guide-list" start="6">
+      <li>Explain how O*NET collects its data. Then look up a job you've held or would like to have on O*NET OnLine, and describe what its tasks, Job Zone, and wages sections tell you about it.</li>
+    </ol>
+
+    <h3><span class="section-num">2.4</span> Structured Job Analysis Techniques</h3>
+    <ol class="study-guide-list" start="7">
+      <li>What is the difference between a job description and a job specification? Define each part of KSAOs, give an example of each for a job you've held, and explain why only some KSAOs should be required at the time of hire.</li>
+      <li>Compare the PAQ and functional job analysis. What does each one do well, and what does each one miss?</li>
+      <li>Describe the steps of the critical incidents technique. What can it reveal about a job that other methods miss, and what are its drawbacks?</li>
+      <li>What is the trade-off between specificity and generalizability? Give an example of a job analysis method that favors each one.</li>
+    </ol>
+
+    <h3><span class="section-num">2.5</span> What Is a Job Worth?</h3>
+    <ol class="study-guide-list" start="11">
+      <li>Explain how the point method and the wage trend line work. Why might an organization pay a job above its trend line?</li>
+      <li>What is the difference between internal and external equity? Use the Ohtani and neurosurgeon example in your answer.</li>
+      <li>What factors help explain the gender pay gap? What is devaluation, and what evidence supports it?</li>
+      <li>Explain the difference between the Equal Pay Act and comparable worth. What are the main arguments for and against comparable worth?</li>
+    </ol>
+  </section>
+
+  <!-- ─── KEY TERMS ─── -->
+  <section class="glossary-section" id="glossary">
+    <h2 class="glossary-title">Key Terms</h2>
+    <dl class="glossary-list">
+      <div class="g-term"><dt id="term-bogus-tasks">Bogus tasks</dt><dd>Fake items placed in a task inventory to identify respondents who are careless or who exaggerate their duties.</dd></div>
+      <div class="g-term"><dt id="term-comparable-worth">Comparable worth</dt><dd>The principle that jobs of equal value to an organization should receive equal pay, even if the jobs are different.</dd></div>
+      <div class="g-term"><dt id="term-compensable-factors">Compensable factors</dt><dd>The job characteristics an organization chooses to pay for, such as education, responsibility, physical effort, and working conditions.</dd></div>
+      <div class="g-term"><dt id="term-critical-incidents-technique-cit">Critical incidents technique (CIT)</dt><dd>A job analysis method that collects specific examples of behavior that led to especially good or especially poor performance and sorts them into performance dimensions.</dd></div>
+      <div class="g-term"><dt id="term-devaluation">Devaluation</dt><dd>The pattern in which work becomes less valued, and paid less, because women do it.</dd></div>
+      <div class="g-term"><dt id="term-equal-pay-act">Equal Pay Act</dt><dd>A 1963 federal law requiring that men and women who do substantially the same work in the same workplace receive equal pay.</dd></div>
+      <div class="g-term"><dt id="term-exceptioning">Exceptioning</dt><dd>Deliberately paying a job above or below the organization's wage trend line, usually because of the job market.</dd></div>
+      <div class="g-term"><dt id="term-external-equity">External equity</dt><dd>How an organization's pay for a job compares with what other organizations pay for similar work.</dd></div>
+      <div class="g-term"><dt id="term-fleishman-job-analysis-survey-f-jas">Fleishman Job Analysis Survey (F-JAS)</dt><dd>A job analysis instrument in which raters judge how much of each of 52 abilities a job requires, using scales anchored by examples of everyday tasks.</dd></div>
+      <div class="g-term"><dt id="term-functional-job-analysis-fja">Functional job analysis (FJA)</dt><dd>A job analysis method that rates every job on the complexity of the worker's dealings with data, people, and things.</dd></div>
+      <div class="g-term"><dt id="term-generalizability">Generalizability</dt><dd>How easily a job analysis method's results can be compared across different jobs.</dd></div>
+      <div class="g-term"><dt id="term-incumbents">Incumbents</dt><dd>The people currently doing a job.</dd></div>
+      <div class="g-term"><dt id="term-internal-equity">Internal equity</dt><dd>The fairness of pay across different jobs within the same organization.</dd></div>
+      <div class="g-term"><dt id="term-job-analysis">Job analysis</dt><dd>The systematic study of a job's tasks and responsibilities, and of the knowledge, skills, and abilities needed to perform them.</dd></div>
+      <div class="g-term"><dt id="term-job-crafting">Job crafting</dt><dd>Changes that employees make, on their own initiative, to the tasks, relationships, or meaning of their work.</dd></div>
+      <div class="g-term"><dt id="term-job-description">Job description</dt><dd>A written summary of a job's tasks, responsibilities, tools, and working conditions.</dd></div>
+      <div class="g-term"><dt id="term-job-element-method">Job element method</dt><dd>A job analysis method in which subject matter experts identify the knowledge, skills, abilities, and other characteristics a job requires and rate their importance for hiring.</dd></div>
+      <div class="g-term"><dt id="term-job-specification">Job specification</dt><dd>A list of the human characteristics needed to perform a job, such as education, experience, licenses, skills, and personality traits.</dd></div>
+      <div class="g-term"><dt id="term-job-valuation">Job valuation</dt><dd>The process of determining how much a job is worth to an organization, which helps set its pay.</dd></div>
+      <div class="g-term"><dt id="term-job-zones">Job Zones</dt><dd>O*NET's 5 categories of occupations, grouped by how much education, experience, and training they require.</dd></div>
+      <div class="g-term"><dt id="term-ksaos">KSAOs</dt><dd>The knowledge, skills, abilities, and other characteristics a person needs to perform a job.</dd></div>
+      <div class="g-term"><dt id="term-occupational-information-network-onet">Occupational Information Network (O*NET)</dt><dd>A free online database, sponsored by the U.S. Department of Labor, that describes the tasks, requirements, wages, and outlook of roughly 900 occupations.</dd></div>
+      <div class="g-term"><dt id="term-pay-audit">Pay audit</dt><dd>A comparison of the pay of employees in the same job to find differences that legitimate factors can't explain.</dd></div>
+      <div class="g-term"><dt id="term-personality-related-position-requirements-form-pprf">Personality-Related Position Requirements Form (PPRF)</dt><dd>A job analysis instrument that identifies which personality traits a job requires.</dd></div>
+      <div class="g-term"><dt id="term-personnel-products">Personnel products</dt><dd>The documents produced by a job analysis that the rest of HR relies on, such as job descriptions and job specifications.</dd></div>
+      <div class="g-term"><dt id="term-peter-principle">Peter Principle</dt><dd>The idea that employees get promoted until they reach a job they can't do well.</dd></div>
+      <div class="g-term"><dt id="term-point-method">Point method</dt><dd>A job valuation method that assigns points to jobs based on compensable factors and compares the totals with pay.</dd></div>
+      <div class="g-term"><dt id="term-position-analysis-questionnaire-paq">Position Analysis Questionnaire (PAQ)</dt><dd>A detailed job analysis questionnaire that describes any job using the same 194 items.</dd></div>
+      <div class="g-term"><dt id="term-salary-surveys">Salary surveys</dt><dd>Collections of data on what different employers pay for similar jobs.</dd></div>
+      <div class="g-term"><dt id="term-sme-conference">SME conference</dt><dd>A group interview in which subject matter experts discuss a job and agree on its tasks and requirements.</dd></div>
+      <div class="g-term"><dt id="term-specificity">Specificity</dt><dd>How much detail a job analysis method captures about one particular job.</dd></div>
+      <div class="g-term"><dt id="term-subject-matter-experts-smes">Subject matter experts (SMEs)</dt><dd>The people who know a job best, usually incumbents and their supervisors.</dd></div>
+      <div class="g-term"><dt id="term-task-inventory">Task inventory</dt><dd>A survey that lists a job's tasks and asks incumbents to rate each one on scales such as frequency and importance.</dd></div>
+      <div class="g-term"><dt id="term-wage-trend-line">Wage trend line</dt><dd>A line showing the relationship between job valuation points and pay across an organization's jobs.</dd></div>
+    </dl>
+  </section>
+
+  <!-- ─── REFERENCES ─── -->
+  <section class="references-section" aria-label="References">
+    <h2 class="references-title">References</h2>
+    <ol class="references-list">
+      <li>Aamodt, M. G., Reardon, C., &amp; Kimbrough, W. W. (1986). The critical incident technique revisited. <em>Journal of Police and Criminal Psychology, 2</em>, 48–59.</li>
+      <li>Arvey, R. D., &amp; Begalla, M. E. (1975). Analyzing the homemaker job using the Position Analysis Questionnaire (PAQ). <em>Journal of Applied Psychology, 60</em>(4), 513–517.</li>
+      <li>Ash, R. A., &amp; Edgell, S. L. (1975). A note on the readability of the Position Analysis Questionnaire (PAQ). <em>Journal of Applied Psychology, 60</em>(6), 765–766.</li>
+      <li>Bebchuk, L., &amp; Fried, J. (2004). <em>Pay without performance: The unfulfilled promise of executive compensation</em>. Harvard University Press.</li>
+      <li>Benson, A., Li, D., &amp; Shue, K. (2019). Promotions and the Peter Principle. <em>Quarterly Journal of Economics, 134</em>(4), 2085–2134. https://doi.org/10.1093/qje/qjz022</li>
+      <li>Bertrand, M., Goldin, C., &amp; Katz, L. F. (2010). Dynamics of the gender gap for young professionals in the financial and corporate sectors. <em>American Economic Journal: Applied Economics, 2</em>(3), 228–255. https://doi.org/10.1257/app.2.3.228</li>
+      <li>Blau, F. D., &amp; Kahn, L. M. (2017). The gender wage gap: Extent, trends, and explanations. <em>Journal of Economic Literature, 55</em>(3), 789–865. https://doi.org/10.1257/jel.20160995</li>
+      <li>Bowles, H. R., Babcock, L., &amp; Lai, L. (2007). Social incentives for gender differences in the propensity to initiate negotiations: Sometimes it does hurt to ask. <em>Organizational Behavior and Human Decision Processes, 103</em>(1), 84–103. https://doi.org/10.1016/j.obhdp.2006.09.001</li>
+      <li>Brannon, D., Streit, A., &amp; Smyer, M. A. (1992). The psychosocial quality of nursing home work. <em>Journal of Aging and Health, 4</em>(3), 369–389.</li>
+      <li>Broadcasting &amp; Cable. (2010, February 8). Super Bowl is most-watched program in TV history. https://www.nexttv.com/news/super-bowl-most-watched-program-tv-history-36104</li>
+      <li>Burleigh, E. (2026, July 26). This millennial job-hopped every 6 months to $90K by the time she was 23, then left it behind to become a salary negotiation guru. <em>Fortune</em>. https://fortune.com/2026/07/26/hannah-williams-salary-transparent-street-millennial-job-hopped-90k-at-23-become-salary-negotiation-guru/</li>
+      <li>Cal. Lab. Code § 432.3.</li>
+      <li>Cellar, D. F., Curtis, J. R., Kohlepp, K., Poczapski, P., &amp; Mohiuddin, S. (1989). The effects of rater training, job analysis format and congruence of training on job evaluation ratings. <em>Journal of Business and Psychology, 3</em>(4), 387–401.</li>
+      <li>Dierdorff, E. C., &amp; Rubin, R. S. (2007). Carelessness and discriminability in work role requirement judgments: Influences of role ambiguity and cognitive complexity. <em>Personnel Psychology, 60</em>(3), 597–625.</li>
+      <li>Doximity. (2026). <em>Physician compensation report 2026</em>. https://www.doximity.com/reports/physician-compensation-report/2026</li>
+      <li>Economic Policy Institute. (2026). <em>CEO pay surged in 2025: CEOs are paid 325 times as much as the typical worker</em>. https://www.epi.org/blog/ceo-pay-surged-in-2025-ceos-are-paid-325-times-as-much-as-the-typical-worker/</li>
+      <li>Equal Pay Act of 1963, 29 U.S.C. § 206(d).</li>
+      <li>Fine, S. A., &amp; Wiley, W. W. (1971). <em>An introduction to functional job analysis</em>. W. E. Upjohn Institute for Employment Research.</li>
+      <li>Flanagan, J. C. (1954). The critical incident technique. <em>Psychological Bulletin, 51</em>(4), 327–358. https://doi.org/10.1037/h0061470</li>
+      <li>Fleishman, E. A., &amp; Reilly, M. E. (1992). <em>Administrator's guide for the Fleishman Job Analysis Survey (F-JAS)</em>. Consulting Psychologists Press.</li>
+      <li>Gabaix, X., &amp; Landier, A. (2008). Why has CEO pay increased so much? <em>Quarterly Journal of Economics, 123</em>(1), 49–100.</li>
+      <li>Gonzalez, A. (2023, December 11). Sources: Shohei Ohtani to defer $680M in Dodgers contract. <em>ESPN</em>. https://www.espn.com/mlb/story/_/id/39092632/shohei-ohtani-defer-680m-deal-dodgers-sources</li>
+      <li>Gray Media. (2026, December 14). Oscar Mayer accepting applications for Wienermobile drivers. <em>WSMV</em>. https://www.wsmv.com/2026/12/14/oscar-mayer-accepting-applications-wienermobile-drivers/</li>
+      <li>Holland, J. L. (1997). <em>Making vocational choices: A theory of vocational personalities and work environments</em> (3rd ed.). Psychological Assessment Resources.</li>
+      <li>Kugler, K. G., Reif, J. A. M., Kaschner, T., &amp; Brodbeck, F. C. (2018). Gender differences in the initiation of negotiations: A meta-analysis. <em>Psychological Bulletin, 144</em>(2), 198–222. https://doi.org/10.1037/bul0000135</li>
+      <li>Levanon, A., England, P., &amp; Allison, P. (2009). Occupational feminization and pay: Assessing causal dynamics using 1950–2000 U.S. census data. <em>Social Forces, 88</em>(2), 865–891.</li>
+      <li>Levine, E. L., Ash, R. A., &amp; Bennett, N. (1980). Exploratory comparative study of four job analysis methods. <em>Journal of Applied Psychology, 65</em>(5), 524–535.</li>
+      <li>Levine, E. L., Ash, R. A., Hall, H., &amp; Sistrunk, F. (1983). Evaluation of job analysis methods by experienced job analysts. <em>Academy of Management Journal, 26</em>(2), 339–348.</li>
+      <li>Maurer, R. (2018, July 12). Entry-level-experience requirements could be hurting your hiring. <em>SHRM</em>. https://www.shrm.org/topics-tools/news/talent-acquisition/entry-level-experience-requirements-hurting-hiring</li>
+      <li>McCormick, E. J., Jeanneret, P. R., &amp; Mecham, R. C. (1972). A study of job characteristics and job dimensions as based on the Position Analysis Questionnaire (PAQ). <em>Journal of Applied Psychology, 56</em>(4), 347–368.</li>
+      <li>Miller, C. C. (2016, March 18). As women take over a male-dominated field, the pay drops. <em>The New York Times</em>. https://www.nytimes.com/2016/03/20/upshot/as-women-take-over-a-male-dominated-field-the-pay-drops.html</li>
+      <li>National Center for O*NET Development. (n.d.). <em>O*NET Interest Profiler</em>. Retrieved December 17, 2026, from https://www.onetinterestprofiler.org</li>
+      <li>National Center for O*NET Development. (2024). <em>O*NET data collection program: Supporting statement, Part B</em> (OMB Control No. 1205-0421). https://www.onetcenter.org/dl_files/omb2024/Supporting_StatementB.pdf</li>
+      <li>National Center for O*NET Development. (2026). <em>19-3032.00: Industrial-organizational psychologists</em> [O*NET OnLine summary report]. Retrieved December 17, 2026, from https://www.onetonline.org/link/summary/19-3032.00</li>
+      <li>Naughton, T. J. (1988). Effect of female-linked job titles on job evaluation ratings. <em>Journal of Management, 14</em>(4), 567–578.</li>
+      <li>O*NET Resource Center. (n.d.). <em>Data collection</em>. Retrieved December 17, 2026, from https://www.onetcenter.org/dataCollection.html</li>
+      <li>Peter, L. J., &amp; Hull, R. (1969). <em>The Peter Principle: Why things always go wrong</em>. William Morrow.</li>
+      <li>Peterson, N. G., Mumford, M. D., Borman, W. C., Jeanneret, P. R., Fleishman, E. A., Levin, K. Y., Campion, M. A., Mayfield, M. S., Morgeson, F. P., Pearlman, K., Gowing, M. K., Lancaster, A. R., Silver, M. B., &amp; Dye, D. M. (2001). Understanding work using the Occupational Information Network (O*NET): Implications for practice and research. <em>Personnel Psychology, 54</em>(2), 451–492.</li>
+      <li>Pine, D. E. (1995). Assessing the validity of job ratings: An empirical study of false reporting in task inventories. <em>Public Personnel Management, 24</em>(4), 451–460.</li>
+      <li>Primoff, E. S. (1975). <em>How to prepare and conduct job element examinations</em>. U.S. Civil Service Commission, Personnel Research and Development Center.</li>
+      <li>Raymark, P. H., Schmit, M. J., &amp; Guion, R. M. (1997). Identifying potentially useful personality constructs for employee selection. <em>Personnel Psychology, 50</em>(3), 723–736.</li>
+      <li>Robbins, C. (2019, April 2). <em>2019 Salesforce equal pay update</em>. Salesforce. https://www.salesforce.com/blog/equal-pay-update-2019/</li>
+      <li>Salary Transparent Street. (2026a, May 31). <em>How much do you make? Jim Keyes, former CEO of 7-Eleven and Blockbuster</em> [Video]. YouTube. https://www.youtube.com/watch?v=ncIKKRINvEs</li>
+      <li>Salary Transparent Street. (2026b, July 26). <em>How much do the performers we interviewed make?</em> [Video]. YouTube. https://www.youtube.com/watch?v=b24T573yjao</li>
+      <li>Salary Transparent Street. (2026c, August 9). <em>These unconventional jobs actually exist... how much do they make?</em> [Video]. YouTube. https://www.youtube.com/watch?v=4gAmc8GPK0Q</li>
+      <li>Sanchez, J. I., &amp; Levine, E. L. (2012). The rise and fall of job analysis and the future of work analysis. <em>Annual Review of Psychology, 63</em>, 397–425. https://doi.org/10.1146/annurev-psych-120710-100401</li>
+      <li>Schreier, J. (2015, July 27). Quality assured: What it's really like to test games for a living. <em>Kotaku</em>. https://kotaku.com/quality-assured-what-it-s-really-like-to-play-games-fo-1720053842</li>
+      <li>Scripps News. (2026, December 14). Interactive: Oscar Mayer is hiring its next Wienermobile drivers. <em>ABC15 Arizona</em>. https://www.abc15.com/entertainment/interactive-oscar-mayer-is-hiring-its-next-wienermobile-drivers</li>
+      <li>Sears, J. (2015, June 16). Behind the magic: 15 secrets of Disney park characters. <em>Mental Floss</em>. https://www.mentalfloss.com/article/65048/behind-magic-15-secrets-disney-park-characters</li>
+      <li>Stabile, A. (2024, January 10). Oscar Mayer will pay Wienermobile drivers $35K to travel across US in a giant hot dog. <em>Fox Business</em>. https://www.foxbusiness.com/lifestyle/oscar-mayer-pay-wienermobile-drivers-35k-travel-us-giant-hot-dog</li>
+      <li>Stuhlmacher, A. F., &amp; Walters, A. E. (1999). Gender differences in negotiation outcome: A meta-analysis. <em>Personnel Psychology, 52</em>(3), 653–677.</li>
+      <li>Surrette, M. A., Aamodt, M. G., &amp; Johnson, D. L. (1990). Effects of analyst training and amount of available job related information on job analysis ratings. <em>Journal of Business and Psychology, 4</em>(4), 439–451.</li>
+      <li>U.S. Bureau of Labor Statistics. (n.d.). <em>Highlights of women's earnings in 2024</em>. Retrieved December 17, 2026, from https://www.bls.gov/opub/reports/womens-earnings/2024/home.htm</li>
+      <li>U.S. Bureau of Labor Statistics. (2026a, January 28). <em>Usual weekly earnings of wage and salary workers: 2025</em> [News release]. https://www.bls.gov/news.release/archives/wkyeng_01282026.htm</li>
+      <li>U.S. Bureau of Labor Statistics. (2026b). <em>Employed persons by detailed occupation, sex, race, and Hispanic or Latino ethnicity</em> [Table 11, Labor force statistics from the Current Population Survey, 2025 annual averages]. Retrieved December 18, 2026, from https://www.bls.gov/cps/cpsaat11.htm</li>
+      <li>U.S. Department of Labor. (n.d.). <em>O*NET data collection</em>. Employment and Training Administration. Retrieved December 17, 2026, from https://www.dol.gov/agencies/eta/onet/data-collection</li>
+      <li>U.S. Department of Labor. (1991). <em>Dictionary of occupational titles</em> (4th ed., rev.). U.S. Government Printing Office.</li>
+      <li>Wrzesniewski, A., &amp; Dutton, J. E. (2001). Crafting a job: Revisioning employees as active crafters of their work. <em>Academy of Management Review, 26</em>(2), 179–201.</li>
+    </ol>
+  </section>
+
+  <!-- ─── IMAGE CREDITS ─── -->
+  <section class="references-section image-credits" id="image-credits" aria-label="Image Credits">
+    <h2 class="references-title">Image Credits</h2>
+    <p class="image-credits-note">All images within this textbook were created with ChatGPT unless stated otherwise.</p>
+    <ul class="references-list">
+      <li><strong>Figures 2.4–2.7.</strong> Screenshots from O*NET OnLine and the O*NET Interest Profiler by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY 4.0 license.</li>
+      <li><strong>Figure 2.9.</strong> Chart drawn with Python (matplotlib) from the data in Table 2.8.</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">
+      <img src="https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png" alt="Creative Commons BY-NC-SA 4.0" class="cc-badge">
+    </a>
+    <p class="cc-text"><strong>Industrial/Organizational Psychology</strong> by Dr. Ross Avilla is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Free to share and adapt for non-commercial purposes with attribution.</p>
+  </div>
+</footer>
+
+<script src="../assets/textbook.js"></script>
+</body>
+</html>

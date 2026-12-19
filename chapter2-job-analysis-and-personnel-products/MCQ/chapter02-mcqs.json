@@ -1,0 +1,82 @@
+[
+  {
+    "n": 1,
+    "after": "s1-why",
+    "stem": "Marisol is the top-selling rep at a furniture store, so the owner promotes her to sales manager. Six months later, her team is selling less than it did before. Which idea from the chapter best explains what happened?",
+    "options": ["Job crafting", "The Peter Principle", "Comparable worth", "Exceptioning"],
+    "answer": "B",
+    "explanation": "The Peter Principle says employees get promoted until they reach a job they can't do well. Benson et al. (2019) found that the best salespeople were the most likely to be promoted, yet their teams tended to sell worse afterward, because managing is mostly coaching, not selling. A job analysis of the manager's job would point to promoting people for what the new job requires."
+  },
+  {
+    "n": 2,
+    "after": "s1-products",
+    "stem": "A hospital's job description says custodians clean patient rooms. In practice, many custodians time their cleaning around patients' needs and chat with patients and their families. This is an example of:",
+    "options": ["A bogus task", "External equity", "Job crafting", "A job specification"],
+    "answer": "C",
+    "explanation": "Job crafting is when employees change the tasks, relationships, or meaning of their work on their own initiative (Wrzesniewski & Dutton, 2001). It's one reason job descriptions go out of date: the job people actually do can be much bigger than the one on paper."
+  },
+  {
+    "n": 3,
+    "after": "s2-surveys",
+    "stem": "A task inventory for baristas includes the item \"Recalibrates the oat-milk flux valve.\" No such equipment exists. Why would the analyst include it?",
+    "options": ["To measure how often baristas use rarely needed equipment", "To test baristas' product knowledge before hiring", "To make the inventory long enough to be reliable", "To flag respondents who aren't reading carefully or who exaggerate their duties"],
+    "answer": "D",
+    "explanation": "This is a bogus task, like the mustard flux capacitor in the Hotdogger inventory. Anyone who claims to perform a task that doesn't exist gets flagged, and their ratings get a closer look or get thrown out."
+  },
+  {
+    "n": 4,
+    "after": "s2-observation",
+    "stem": "A job analyst plans to study accounting clerks by watching them work for one week in early April, at the peak of tax season. What is the biggest problem with her plan?",
+    "options": ["She is observing at an unrepresentative time, so tax work will look like the whole job", "Observation can't be used for office jobs at all", "She should interview the clerks' customers instead", "Observation produces too little detail to be useful"],
+    "answer": "A",
+    "explanation": "An observer needs to watch at representative times, or the results will be lopsided. Clerks watched only during tax season will look like people who do nothing but taxes. (Observation does work poorly for mental work, but that doesn't rule it out for every office job.)"
+  },
+  {
+    "n": 5,
+    "after": "s3-walkthrough",
+    "stem": "Jordan looks up a career on O*NET OnLine and sees that it's in Job Zone One. What does that tell Jordan?",
+    "options": ["The occupation is expected to grow quickly", "The occupation requires a graduate degree", "The occupation requires little or no preparation", "The occupation pays among the highest wages in the country"],
+    "answer": "C",
+    "explanation": "O*NET sorts occupations into 5 Job Zones by how much preparation they require, from Job Zone One (little or no preparation) to Job Zone Five (extensive preparation), where I/O psychology sits. Fast growth is shown by the separate Bright Outlook badge."
+  },
+  {
+    "n": 6,
+    "after": "s4-ksaos",
+    "stem": "A theme park teaches every new character performer to sign the character's official autograph during training. When screening applicants, the park should:",
+    "options": ["Reject applicants who can't already sign the autograph", "Screen only for KSAOs needed at hire, such as stamina and ease with young children", "Require 3 years of experience as a character performer", "Weight every KSAO equally, whether it's needed at hire or learned in training"],
+    "answer": "B",
+    "explanation": "Only the KSAOs needed at the time of hire should be used to screen applicants. If the park teaches the autograph in training, rejecting applicants who can't already sign it makes no sense. It's the same mistake as an entry-level posting that demands 3 years of experience."
+  },
+  {
+    "n": 7,
+    "after": "s4-fja",
+    "stem": "In a functional job analysis, Job A is rated 1 on the data scale and Job B is rated 5. What does this mean?",
+    "options": ["Job B works with data at a more complex level than Job A", "Job A spends less of the workday with data than Job B", "Job B should pay more than Job A", "Job A works with data at a more complex level than Job B"],
+    "answer": "D",
+    "explanation": "On the FJA scales, lower numbers mean more complex work: 0 is the most complex level. A 1 (Coordinating) is more complex than a 5 (Copying). The ratings describe the most complex thing the worker does, not how much time the worker spends on it."
+  },
+  {
+    "n": 8,
+    "after": "s4-cit",
+    "stem": "To build a performance evaluation for 911 dispatchers, an analyst asks experienced dispatchers to describe the best and worst calls they've seen a coworker handle, then sorts hundreds of these stories into categories. Which method is this, and what is one drawback?",
+    "options": ["The critical incidents technique; it tends to skip routine duties", "The Position Analysis Questionnaire; it needs a highly trained analyst", "Functional job analysis; it captures only the most complex function", "A task inventory; workers may claim bogus tasks"],
+    "answer": "A",
+    "explanation": "Collecting specific examples of especially good and bad performance and sorting them into dimensions is the critical incidents technique (Flanagan, 1954). Because it focuses on extreme examples, it tends to miss the routine duties that make up most of a workday, and its stories depend on people's memories."
+  },
+  {
+    "n": 9,
+    "after": "s5-points",
+    "stem": "A hospital's point system rates its nursing jobs and its IT security jobs about the same, but the hospital pays IT security analysts far above its wage trend line because banks and tech companies compete to hire them. This practice is called:",
+    "options": ["Comparable worth", "Devaluation", "Exceptioning", "A pay audit"],
+    "answer": "C",
+    "explanation": "Exceptioning is deliberately paying a job outside the organization's wage trend line because of the job market, like Soggy Waffle Studios paying its coders more than their points predict so it doesn't lose them to other employers."
+  },
+  {
+    "n": 10,
+    "after": "s5-pay-gap",
+    "stem": "A city finds that its library assistants (mostly women) and its maintenance workers (mostly men) earn the same number of job valuation points, but the maintenance workers are paid more. A council member proposes raising the library assistants' pay to match. This proposal is based on:",
+    "options": ["The Equal Pay Act", "Comparable worth", "External equity", "The Peter Principle"],
+    "answer": "B",
+    "explanation": "Comparable worth holds that jobs of equal value to an organization should be paid the same, even when the jobs are different. The Equal Pay Act only requires equal pay for substantially the same work, so it wouldn't cover 2 different jobs like these. Comparable worth isn't required by federal law."
+  }
+]
