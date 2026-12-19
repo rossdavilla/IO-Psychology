@@ -275,10 +275,11 @@ EXTRA_FIGS = [
              "So are these employees friendly, or just following the rules?"),
     dict(where="after", para="Examples like this turn up in businesses everywhere.",
          src="img/call-time-cartoon.webp", cls="",
-         alt="Illustration of a call-center agent happily pressing the hang-up button on a caller who is "
-             "saying, Hi, my internet keeps. Behind her, a wall screen titled Avg call time shows a plunging "
-             "line, and her grinning manager gives a thumbs-up beside a Top Performer ribbon pinned to her "
-             "cubicle.",
+         alt="Four-panel comic. Panel 1: a frustrated man beside a blinking router calls tech support, "
+             "saying, Hi, my internet keeps cutting out. Panel 2: a call-center agent in a headset points and"
+             " yells, Unplug it and plug it back in! Panel 3: grinning, she presses the hang-up button on her"
+             " desk phone. Panel 4: her beaming manager, with an arm around her in front of a wall chart of "
+             "plunging call times, says, This new call script is really increasing efficiency!",
          cap="When a call center grades its agents on average call time, the quickest way to a great number is "
              "to stop helping people."),
 ]
