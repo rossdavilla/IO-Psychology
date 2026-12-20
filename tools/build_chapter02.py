@@ -264,11 +264,11 @@ FIGS = {
             "valuation, recruitment, and selection. Under job analysis: job description and job specification. "
             "Under job valuation: pay ranges.", ""),
     "2.2": ("img/wienermobile.webp",
-            "Illustration of a giant hot dog on wheels parked at a sunny fair. A brand ambassador in a teal "
-            "hijab, round glasses, and a red-and-yellow uniform laughs while handing a toy hot dog whistle to "
-            "a lanky visitor with curly orange hair, who reaches for it openmouthed with delight. Around "
-            "them, a girl cheers with both arms up, a shy boy hides behind a parent, a teenager checks a "
-            "phone, and a grandmother shades her eyes from the sun.", ""),
+            "Photo of a promotional vehicle shaped like a giant hot dog parked at a sunny county fair. A driver "
+            "in a red polo leans forward, laughing, to hand a toy hot dog whistle to an older man in a straw "
+            "hat sitting on a hay bale, who reaches for it with a delighted grin. Behind them, a white-haired "
+            "man shades his eyes and squints at the vehicle, a girl cheers with both arms up, a small boy holds "
+            "his mother's hand, and a teenager looks at a phone.", ""),
     "2.3": ("img/job-description-anatomy.webp",
             "Sample one-page job description for Hotdogger (Wienermobile Brand Ambassador). Its eight sections, "
             "each marked by an icon and a teal label, are job title, summary, work activities, tools and "
@@ -301,76 +301,78 @@ FIGS = {
             "above the band, labeled above the line: paid more than its points predict.", ""),
 }
 HERO = ("img/hero-banner.webp",
-        "Illustrated banner of a job analyst with a clipboard squinting through a magnifying glass, "
-        "surrounded by four workers: a driver in a teal hijab waving and laughing beside a giant hot dog "
-        "vehicle, a video game tester concentrating with tongue out at a controller, a sweaty theme park "
-        "performer fanning their face with a brown bear costume head under one arm, and a barista with a "
-        "sly half-smile steaming milk, with a city skyline, a Ferris wheel, and big clouds behind them.")
+        "Banner photo at the edge of a summer fair, with a city skyline and a Ferris wheel behind: a job "
+        "analyst with a clipboard squints through a magnifying glass, one eye closed; a driver in a red "
+        "polo waves and laughs beside a giant hot dog vehicle; a costume performer in the bottom half of a "
+        "bear suit fans his sweaty face, the bear head under one arm; a video game tester grips a "
+        "controller with his tongue out in concentration; and a barista steaming milk gives a sly "
+        "half-smile.")
 # Figures the manuscript doesn't mark, each placed before or after the paragraph that opens with `para`.
 # Captions were written for the page (Ross to review). The images are scenes for visual interest.
 EXTRA_FIGS = [
     dict(where="after", para="Peter and Hull meant it as a joke", src="img/peter-principle.webp", cls="",
-         alt="Illustration of a gray-haired manager in a suit at a desk buried in paperwork and sticky notes, "
-             "eyes squeezed shut and teeth gritted, one hand clutching their hair and the other holding a "
-             "ringing phone at arm's length. Gold sales trophies line a shelf behind them. In the doorway, a "
-             "bearded coworker in a beanie waits with arms crossed and an eyebrow raised, beside an anxious "
-             "coworker clutching a stack of papers.",
+         alt="Photo of a manager in a navy suit and loosened tie at a desk buried in paperwork, eyes squeezed "
+             "shut, one hand pressed to his forehead and the other holding a phone handset out at arm's length. "
+             "Sales trophies sit on a shelf behind him. In the doorway, a heavyset coworker hugging a laptop "
+             "watches with raised eyebrows, beside a bearded coworker in a gray sweater who winces while holding "
+             "a folder.",
          cap="The company's best salesperson, promoted to manager: a job that calls for a completely different set "
              "of skills."),
     dict(where="after", para="Analysts usually interview several incumbents", src="img/analyst-interview.webp", cls="",
-         alt="Illustration of a job analyst with curly hair and a mustache listening hard, pen to lips, at a "
-             "folding table in a parking lot, while a brand ambassador in a teal hijab and a red-and-yellow "
-             "uniform describes the job with wide, animated gestures. Behind them, beside a giant hot dog "
-             "vehicle, a second ambassador yawns over a coffee cup and a supervisor checks a wristwatch with a "
-             "skeptical look.",
+         alt="Photo of a job analyst in a navy cardigan and lanyard listening intently, pen to her lips and "
+             "clipboard in hand, at a folding table in a fairground parking lot, while a driver in a red polo "
+             "describes the job with animated, two-handed gestures. Behind them, beside a giant hot dog vehicle, "
+             "a second driver yawns over a coffee cup and a gray-haired supervisor in a fleece checks his watch "
+             "with a skeptical look.",
          cap="Interviewing a Hotdogger. The analyst will talk with other Hotdoggers and their supervisor too, since "
              "one person's account of a job can be incomplete."),
     dict(where="after", para="In the participation method", src="img/undercover-boss.webp", cls="",
-         alt="Illustration of an undercover executive, an older woman with gray curls and red glasses in a "
-             "fast-food uniform and cap, grimacing in panic as a tray of drinks spills at a "
-             "drive-through window, a silk tie peeking out from the uniform collar. A young coworker with locs "
-             "steadies the tray with an amused smirk, and a silver-haired driver waits outside, chin in hand, "
-             "utterly unimpressed.",
+         alt="Photo of an undercover executive in a maroon crew shirt, cap, and wire glasses, a silk tie peeking "
+             "out from the collar, grimacing in panic as a tray of sodas tips and one cup spills across the "
+             "counter at a drive-through window. A young coworker in a headset grabs the spilling cup, biting "
+             "back a smirk, while the customer in the car outside rests her chin in her hand, utterly "
+             "unimpressed.",
          cap="A few days on the front line can teach an executive a lot about a job, starting with how hard it is."),
     dict(where="after", para="Landing this job is notoriously difficult", src="img/character-performer.webp", cls="",
-         alt="Illustration of a costumed performer dressed as a friendly raccoon in a cap, goggles, and teal "
-             "vest, kneeling to sign a starstruck little girl's autograph book at a sunny amusement park with "
-             "a Ferris wheel and a carousel. Behind a velvet rope, an elderly man mops his brow with a "
-             "handkerchief, a parent with a prosthetic leg squints into the sun while fanning with a park map, "
-             "and a teenager stands with arms crossed.",
+         alt="Photo of a costumed performer in a gray raccoon suit with a red cap and teal vest, kneeling to "
+             "sign a little girl's autograph book at a sunny amusement park with a Ferris wheel and a carousel "
+             "behind. The girl crouches and gazes up, starstruck, hands under her chin. Behind a velvet rope, an "
+             "older woman in a visor dabs her face with a handkerchief in the heat, a bearded man shades his "
+             "eyes with a park map, and a teenager in headphones stands with arms crossed.",
          cap="Signing an autograph in a giant furry glove, in character, in the summer heat, is harder than it looks."),
     dict(where="after", para="How long would it take you", src="img/paq-scroll.webp", cls="",
-         alt="Illustration of an office worker slumped back in a desk chair, jaw dropped and the "
-             "pencil slipping from their fingers, as an enormously long questionnaire full of checkboxes and "
-             "rating bubbles unrolls off the desk, across the floor, out the door, and down a long hallway, "
-             "while the sun sets outside the window.",
+         alt="Photo of an office worker slumped back in a desk chair, mouth hanging open and glasses pushed up "
+             "on his head, a pencil slipping from his fingers, as an enormously long printed questionnaire full "
+             "of checkboxes spills off the desk, across the carpet, out the door, and down a long hallway, while "
+             "the sun sets outside the window.",
          cap="With 194 items to rate, the PAQ is thorough, but it is not quick."),
     dict(where="after", para="For the Disney performer job, one incident", src="img/critical-incident-hug.webp", cls="",
-         alt="Illustration of the raccoon character performer kneeling to hug a beaming boy in a wheelchair at "
-             "an amusement park. Nearby, a man with locs presses a hand to his chest with tears in his eyes, a "
-             "stern silver-haired woman dabs a tear with a handkerchief, guests film on their phones, and a "
-             "little girl pouts with arms crossed.",
+         alt="Photo of the raccoon character performer kneeling to hug a beaming boy in a wheelchair at an "
+             "amusement park in warm evening light. Behind the wheelchair, the boy's dad presses a hand over his "
+             "mouth, eyes glistening. Nearby, a man in a denim jacket holds a hand to his chest, smiling through "
+             "tears, an older woman dabs her eyes with a tissue, guests film on their phones, and a little girl "
+             "pouts with arms crossed.",
          cap="One moment like this can become a critical incident: a concrete example of what separates a great "
              "performer from an average one."),
     dict(where="after", para="Since 2022, Hannah Williams", src="img/street-interview.webp", cls="",
-         alt="Illustration of a street interviewer with curly hair and a mustache eagerly holding a microphone "
-             "out to a nurse in teal scrubs, who laughs sheepishly with a hand behind her head, on a busy city "
-             "sidewalk. An older camera operator with gray curls squints into the viewfinder, a chef hurries "
-             "past with an annoyed glance, and a bearded construction worker in a hard hat and safety vest "
-             "cranes to see.",
+         alt="Photo of a street interviewer in a cream sweater eagerly holding a microphone out to a nurse in "
+             "teal scrubs, who laughs sheepishly and rubs the back of his neck, on a busy city sidewalk. A "
+             "camera operator films over her shoulder, a line cook in a chef's coat hurries past with a takeout "
+             "bag and an annoyed glance, and a construction worker in a hard hat and safety vest stops to look "
+             "on.",
          cap="Street interviews about pay give viewers a rare look at what people in different jobs actually earn."),
     dict(where="after", para="In December 2023, Shohei Ohtani", src="img/ballplayer-vs-surgeon.webp", cls="",
-         alt="Illustration of a giant brass balance scale in a city plaza. A smug baseball player blowing a "
-             "bubble-gum bubble lounges on a huge heap of money bags that pins one pan to the ground, while a "
-             "neurosurgeon in scrubs and surgical loupes sits on a few money bags in the raised pan, "
-             "scratching their head in confusion.",
+         alt="Staged photo of a giant brass balance scale in a city plaza. A smug baseball player blowing a "
+             "bubble-gum bubble lounges on a huge heap of money bags and cash that pins one pan to the ground, "
+             "while a neurosurgeon in scrubs, surgical loupes on her cap, sits beside a few small money bags in "
+             "the raised pan, scratching her head in confusion.",
          cap="Run both jobs through a point system and the neurosurgeon wins easily. The market pays the ballplayer "
              "far more anyway."),
     dict(where="after", para="There are 2 broadly different approaches", src="img/equal-pay.webp", cls="",
-         alt="Illustration of two construction workers in matching hard hats and safety vests holding tablets "
-             "at a building site. A bearded man holds up a paycheck so long it unrolls to the ground and "
-             "glances over with a guilty grimace, while an older woman with gray curls and round glasses holds "
-             "a much shorter one and gives him a flat, unimpressed side-eye.",
+         alt="Photo of two construction workers in matching hard hats, safety vests, and tool belts, each "
+             "holding a tablet at a building site. The man holds up a pay stub so long it unrolls to the ground "
+             "and glances over with a guilty grimace, while the woman holds up a much shorter one between two "
+             "fingers and gives him a flat, unimpressed side-eye.",
          cap="Same job, same site, same tools, different paychecks. Unless a legitimate factor such as seniority "
              "explains the difference, the Equal Pay Act makes this illegal."),
 ]

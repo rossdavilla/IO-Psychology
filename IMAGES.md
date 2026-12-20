@@ -38,7 +38,44 @@ converter these are `CREDITS_NOTE` and `CREDITS` (keyed by image file, so figure
 
 ## 2. House style
 
-**Since December 18, 2026, every scene is drawn in a hand-drawn Japanese animated-film style.** Ross
+**Since December 20, 2026, every scene is a photo-real image of real-looking people** (section 3e).
+Ross decided the anime look, while fun, distracted from the textbook. The anime versions are kept in
+each chapter's `img-anime/` folder in case we ever go back to them. Diagrams still keep the flat
+navy-and-teal look, and the call-center strip (Figure 1.6) is a drawn newspaper-style comic.
+
+Open every chapter's image conversation with this paragraph (typed as one paragraph), attaching the
+headshots each scene uses:
+
+> I'm illustrating a free college textbook on Industrial/Organizational Psychology with a set of
+> photographs. Every image must look like a real, unretouched documentary photograph taken by a
+> photojournalist on assignment, not like AI art or stock photography: shot on a full-frame camera
+> with a 35mm lens, natural available light, true-to-life muted color, realistic skin with pores,
+> blemishes, wrinkles and uneven tone, naturally asymmetric faces, stray hairs, ordinary bodies of
+> varied sizes, creased real clothing, everyday clutter, slightly imperfect framing, mild grain. No
+> airbrushed or waxy skin, no glossy HDR look, no cinematic color grading, no perfect symmetry, no
+> glowing rim light, no stock-photo posing, and nobody looking into the lens unless I say so. Wide
+> landscape 3:2. No readable text, logos or brand names anywhere (including laptops, phones and
+> clothing) unless I say otherwise. For each image I'll attach headshots of the people to use: match
+> each person's face, skin tone, age and hair to their headshot exactly, and dress, pose and position
+> them as I describe. Give each person the specific expression and body language I describe, so the
+> people look varied and natural, not all smiling. Check that every person has exactly two arms and
+> two hands, each attached to the correct shoulder, with five fingers.
+
+- **Faces come from Ross's headshots** in `chapter2-job-analysis-and-personnel-products/img/Models/`
+  (41 AI-generated faces, not real people; gitignored). Give each person in a prompt "PERSON A (first
+  headshot, the South Asian woman about 35 with a black bob)": the short description stops ChatGPT
+  from swapping faces in scenes with four or more people.
+- **Describe each person fully:** job and clothing, a specific expression, and what each hand is doing.
+- **Historical scenes** are "a carefully researched modern re-creation ... photographed like a still
+  from a high-quality period film", and their captions say "Illustration: a modern re-creation, not
+  a historical photograph."
+- **Comic gags become staged editorial photos** ("a staged conceptual photo, like a real editorial
+  photo shoot for a business magazine, built entirely from physical props"): the balance scale, the
+  questionnaire that runs down the hallway, the floor-length pay stub.
+
+### The anime style (December 18–19, 2026; now in `img-anime/`)
+
+**From December 18 to 20, 2026, every scene was drawn in a hand-drawn Japanese animated-film style.** Ross
 chose it from a reference sheet because the earlier flat vector look read as generic and AI-made. That
 same day, every scene in Chapters 1 and 2 was redrawn in the new style (section 3c). **Diagrams keep
 the flat navy-and-teal look**: flowcharts, infographics, the sample job description, rating scales
@@ -72,8 +109,8 @@ the images one at a time, ending each prompt with "Same style; no text, no words
 - **Always set ChatGPT's thinking effort to Medium, never Instant** (Ross's standing rule). It's the
   pill beside the microphone in the composer: click it and drag the slider to the middle stop. Check
   that it reads "Medium" before sending each prompt.
-- **People come from Ross's character model sheets.** Twenty original characters live in
-  `chapter2-job-analysis-and-personnel-products/img/Models/` (Amina, Aurora, Ben, Charlie, Evelyn,
+- **People came from Ross's character model sheets.** Twenty original characters live in
+  `chapter2-job-analysis-and-personnel-products/img-anime/Models/` (Amina, Aurora, Ben, Charlie, Evelyn,
   Frankie, Gabriel, Gladys, Hank, Janelle, Kenji, Malik, Marisol, Mateo, Mina, Priya, Rowan, Samir,
   Teresa, Winston), so the book's cast doesn't all share one face. Assign them to roles at random
   (section 3d), keep a character in a recurring role, and attach each sheet to the prompt that uses it.
@@ -235,6 +272,33 @@ was put in an ordinary office chair in the PAQ scene; and the O*NET classroom sc
 Chapter 2 altogether, so scene figures after 2.6 are one number lower than in section 3c. Check every
 person for arm count and which shoulder each arm leaves from, not just the hands. Fix files are
 `Cast2 <web-name>.png` in `img/Original/`.
+
+## 3e. The photo-real switch (December 20, 2026)
+
+Ross: "the anime idea is cute and fun, [but] it probably distracts from the textbook." All sixteen
+scenes were remade as photo-real images in one ChatGPT conversation (Chat mode, effort Medium),
+with Ross's 41 headshots assigned at random (seed 20261220) and the same person kept in a recurring
+role (the analyst and the driver across Figures 2.2, 2.5 and the banner; the raccoon performer in
+2.11 and 2.13). Ross's choices: AI-generated faces (not real people), historical scenes as labeled
+re-creations, the call-center strip as a traditional newspaper comic with original characters, and
+diagrams left alone. The anime files were copied first to `chapter1-.../img-anime/` and
+`chapter2-.../img-anime/`. Originals are `Photo <web-name>.png` in `img/Original/`.
+
+What needed fixing:
+
+- **Leftovers from the previous image.** The Chapter 1 banner came back with the warehouse worker
+  wearing the bear-costume legs from the Chapter 2 banner. Say "no costumes or leftovers from earlier
+  images" when the next scene changes setting.
+- **Extra hands** still happen (a stray hand behind the whiteboard presenter). Fixed by naming what
+  each of that person's two hands does.
+- **A costume worn, not standing beside him:** "he is clearly wearing the costume himself from the
+  waist down ... the separate bear head, empty, tucked under his left arm."
+- **Logos slip in on gear:** a swoosh-like mark on a cleat and a badge on a camera were painted out
+  with Pillow (sample the dark color just beside the mark and fill only the light pixels).
+- **Made-up writing:** the Hanoi poster's small print came back as fake Asian characters; asking for
+  "small, faded French-style printed text, as a 1902 colonial notice would have" fixed it.
+- **ChatGPT sometimes errors on a generation** ("The image generator encountered an error").
+  "Retry Image N" works without resending anything.
 
 ## 4. Downloading
 

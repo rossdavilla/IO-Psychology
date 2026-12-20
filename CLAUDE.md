@@ -214,9 +214,10 @@ comment in the script.
 
 See [`IMAGES.md`](IMAGES.md): figures are generated in ChatGPT in one house style, saved as
 originals in `img/Original/` (gitignored), and converted to `.webp` (longest edge 1600 px) with
-Python/Pillow. People in scenes are drawn from Ross's twenty character sheets in
-`chapter2-job-analysis-and-personnel-products/img/Models/` with varied expressions, and ChatGPT's effort
-is always set to Medium (`IMAGES.md` sections 2 and 3d). Confirm every `src` in the chapter exists
+Python/Pillow. Since December 20, 2026, scenes are photo-real, with faces from Ross's AI-generated
+headshots in `chapter2-job-analysis-and-personnel-products/img/Models/` (gitignored), varied expressions,
+and ChatGPT's effort always set to Medium (`IMAGES.md` sections 2 and 3e). The earlier anime versions
+are kept in each chapter's `img-anime/` folder; historical scenes are captioned as re-creations. Confirm every `src` in the chapter exists
 before publishing:
 
 ```bash

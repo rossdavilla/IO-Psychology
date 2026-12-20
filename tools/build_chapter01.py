@@ -224,13 +224,14 @@ FIGS = {
             "training, and performance evaluation. The Organizational column lists motivation, satisfaction, "
             "leadership, teams, and decision making."),
     "1.2": ("img/hawthorne-relay-room.webp",
-            "Sepia-toned illustration of five women in 1920s dresses and bobbed hair assembling telephone "
-             "relays at a long workbench in a sunlit factory test room, while a man in a three-piece suit "
-             "watches and takes notes on a clipboard."),
+            "Photo re-creation of five women in 1920s work dresses assembling telephone relays at a long "
+            "workbench in a factory test room. One works intently with tweezers, two share a laugh, one glances "
+            "warily over her shoulder, and one squints skeptically at a finished relay held up to the light, "
+            "while a man in a three-piece suit stands behind them taking notes on a clipboard."),
     "1.3": ("img/hanoi-rat-bounty.webp",
-            "Illustration of a smug, tailless rat with a bandaged stub strolling down a sunny street in "
-             "colonial Hanoi, past a rickshaw and street vendors, beside a wall poster that reads 1 cent per "
-             "rat tail."),
+            "Photo re-creation of a tailless rat with a healed stub trotting along a dusty street in colonial "
+            "Hanoi around 1902, past a resting rickshaw puller and a woman carrying baskets on a shoulder pole, "
+            "beside a weathered wall poster that reads 1 cent per rat tail."),
     "1.4": ("img/five-step-process.webp",
             "Flowchart of five steps: identify the problem, collect data, develop solutions with an "
             "implementation plan, implement and collect more data, and present to the company, with an arrow "
@@ -240,11 +241,11 @@ FIGS = {
             "Principles of Scientific Management in 1911 to New York City's AI hiring law in 2023."),
 }
 HERO = ("img/hero-banner.webp",
-        "Illustrated banner of a busy shared workspace: an elderly office worker squinting baffled at a "
-        "laptop, a warehouse worker in a teal hijab scanning a package, a flustered barista juggling a "
-        "tray of cups, and a team at a whiteboard of charts, where one laughs, one looks doubtful with "
-        "arms crossed, and one has a eureka moment, with a stopwatch, a clipboard checklist, and a bar "
-        "chart on a monitor hinting at measuring work.")
+        "Banner photo of a busy shared workspace in a converted warehouse: a warehouse worker in a safety "
+        "vest scans a package, a flustered barista balances a tray of wobbling coffee cups, an office "
+        "worker squints, baffled, at a laptop, and a team at a whiteboard of charts reacts, one laughing, "
+        "one doubtful with arms crossed, and one pointing with a eureka look. A stopwatch and a clipboard "
+        "checklist on the table hint at measuring work.")
 
 # Figures added after the manuscript (Dec 17, 2026), anchored to the opening words of a paragraph
 # and placed "before" or "after" it. Captions were written for the page; Ross to review.
@@ -269,20 +270,21 @@ EXTRA_FIGS = [
              "I/O psychology asks which of those processes actually work."),
     dict(where="after", para="The department store, Target, ran into exactly this problem.",
          src="img/target-greeting.webp", cls="",
-         alt="Illustration of two retail employees in red shirts and name lanyards greeting a bearded shopper "
-             "with a full cart at a checkout lane. One wears a huge, stiff, forced grin and waves like a "
-             "robot, the other laughs warmly, and the shopper leans back, unsure how to respond, while a "
+         alt="Photo of two store employees in red polo shirts and lanyards greeting a shopper with a full cart "
+             "at a checkout lane. One wears a huge, stiff, forced grin and waves robotically, the other laughs "
+             "warmly with a hand on the counter, and the shopper gives an awkward, unsure half-smile, while a "
              "coworker restocking shelves waves without looking up.",
          cap="Under Target's \"10-4\" program, smiling at shoppers is part of the job. "
              "So are these employees friendly, or just following the rules?"),
     dict(where="after", para="Examples like this turn up in businesses everywhere.",
          src="img/call-time-cartoon.webp", cls="",
-         alt="Four-panel comic. Panel 1: at home in a wheelchair beside a blinking router, a frustrated man "
-             "pinches the bridge of his nose and calls tech support, saying, Hi, my internet keeps cutting "
-             "out. Panel 2: a call-center agent in a headset points and yells, Unplug it and plug it back in! "
-             "Panel 3: with a smug smile, the agent presses the hang-up button on the desk phone. Panel 4: a "
-             "beaming elderly manager, with an arm around the agent in front of a wall chart of plunging call "
-             "times, says, This new call script is really increasing efficiency!",
+         alt="Four-panel newspaper-style comic strip. Panel 1: at home in a wheelchair beside a blinking router, "
+             "a frustrated man pinches the bridge of his nose and calls tech support, saying, Hi, my internet "
+             "keeps cutting out. Panel 2: a call-center agent in a headset points a finger in the air and yells, "
+             "Unplug it and plug it back in! Panel 3: with a smug smile, the agent presses the hang-up button on "
+             "the desk phone. Panel 4: a beaming older manager in a bow tie, with an arm around the agent in "
+             "front of a wall chart of plunging average call time, says, This new call script is really "
+             "increasing efficiency!",
          cap="When a call center grades its agents on average call time, the quickest way to a great number is "
              "to stop helping people."),
 ]
